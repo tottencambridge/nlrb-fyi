@@ -14,8 +14,8 @@
   "overture_retail_pins": 132,
   "historical_unlisted_pins": 0,
   "total_r_cases": 22,
-  "mapped_r_cases": 16,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 5,
   "union_breakdown": [
     [
       "Minnesota Nurses Association",
@@ -51,16 +51,15 @@
     ]
   ],
   "match_tiers": {
-    "A_coord_snap": 9,
-    "B_street_match": 1,
+    "A_coord_snap": 11,
     "C2_campus_city_match": 5,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 6
+    "D_unmapped_city_only": 5
   },
   "pin_states": {
-    "open:no_election": 122,
+    "open:no_election": 121,
     "open:voted_no_or_decert": 1,
-    "open:voted_yes": 9
+    "open:voted_yes": 10
   },
-  "json_gzip_bytes": 4063
+  "json_gzip_bytes": 4033
 }

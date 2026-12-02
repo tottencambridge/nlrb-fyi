@@ -12,10 +12,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 19892,
-  "historical_unlisted_pins": 61,
+  "historical_unlisted_pins": 78,
   "total_r_cases": 1112,
-  "mapped_r_cases": 909,
-  "unmapped_r_cases": 203,
+  "mapped_r_cases": 928,
+  "unmapped_r_cases": 184,
   "union_breakdown": [
     [
       "Workers United (SEIU)",
@@ -47,20 +47,20 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 64,
-    "A_coord_snap": 728,
-    "B_street_match": 89,
-    "C2_campus_city_match": 7,
-    "C_unique_city_match": 21,
-    "D_unmapped_city_only": 203
+    "A2_census_historical_pin": 82,
+    "A_coord_snap": 802,
+    "B_street_match": 20,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 19,
+    "D_unmapped_city_only": 184
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 11,
-    "closed_or_unlisted:voted_yes": 50,
+    "closed_or_unlisted:voted_no_or_decert": 14,
+    "closed_or_unlisted:voted_yes": 64,
     "open:no_election": 19130,
     "open:pending": 12,
-    "open:voted_no_or_decert": 154,
-    "open:voted_yes": 596
+    "open:voted_no_or_decert": 156,
+    "open:voted_yes": 594
   },
-  "json_gzip_bytes": 609628
+  "json_gzip_bytes": 609848
 }

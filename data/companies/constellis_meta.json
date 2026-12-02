@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 30,
-  "historical_unlisted_pins": 17,
+  "historical_unlisted_pins": 21,
   "total_r_cases": 80,
-  "mapped_r_cases": 21,
-  "unmapped_r_cases": 59,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 54,
   "union_breakdown": [
     [
       "International Union, Security, Police and Fire Professionals of America (SPFPA)",
@@ -52,13 +52,13 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 21,
-    "D_unmapped_city_only": 59
+    "A2_census_historical_pin": 26,
+    "D_unmapped_city_only": 54
   },
   "pin_states": {
     "closed_or_unlisted:voted_no_or_decert": 5,
-    "closed_or_unlisted:voted_yes": 12,
+    "closed_or_unlisted:voted_yes": 16,
     "open:no_election": 30
   },
-  "json_gzip_bytes": 4328
+  "json_gzip_bytes": 4456
 }

@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 132,
-  "historical_unlisted_pins": 38,
+  "historical_unlisted_pins": 43,
   "total_r_cases": 150,
-  "mapped_r_cases": 53,
-  "unmapped_r_cases": 97,
+  "mapped_r_cases": 60,
+  "unmapped_r_cases": 90,
   "union_breakdown": [
     [
       "UNITE HERE",
@@ -52,17 +52,17 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 39,
+    "A2_census_historical_pin": 46,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 97
+    "D_unmapped_city_only": 90
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 10,
-    "closed_or_unlisted:voted_yes": 28,
+    "closed_or_unlisted:voted_no_or_decert": 11,
+    "closed_or_unlisted:voted_yes": 32,
     "open:no_election": 122,
     "open:voted_no_or_decert": 3,
     "open:voted_yes": 7
   },
-  "json_gzip_bytes": 10137
+  "json_gzip_bytes": 10280
 }

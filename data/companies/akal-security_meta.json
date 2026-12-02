@@ -12,10 +12,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 7,
-  "historical_unlisted_pins": 7,
+  "historical_unlisted_pins": 9,
   "total_r_cases": 85,
-  "mapped_r_cases": 12,
-  "unmapped_r_cases": 73,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 71,
   "union_breakdown": [
     [
       "UNITED STATES COURT SECURITY OFFICERS",
@@ -51,16 +51,16 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 7,
+    "A2_census_historical_pin": 9,
     "C_unique_city_match": 5,
-    "D_unmapped_city_only": 73
+    "D_unmapped_city_only": 71
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 4,
-    "closed_or_unlisted:voted_yes": 3,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 4,
     "open:no_election": 4,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 2717
+  "json_gzip_bytes": 2774
 }

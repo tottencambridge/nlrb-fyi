@@ -24,8 +24,7 @@
     ]
   ],
   "match_tiers": {
-    "A_coord_snap": 1,
-    "B_street_match": 1,
+    "A_coord_snap": 2,
     "C_unique_city_match": 1
   },
   "pin_states": {

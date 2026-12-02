@@ -15,8 +15,8 @@
   "overture_retail_pins": 229,
   "historical_unlisted_pins": 3,
   "total_r_cases": 63,
-  "mapped_r_cases": 33,
-  "unmapped_r_cases": 30,
+  "mapped_r_cases": 34,
+  "unmapped_r_cases": 29,
   "union_breakdown": [
     [
       "SEIU",
@@ -53,9 +53,9 @@
   ],
   "match_tiers": {
     "A2_census_historical_pin": 3,
-    "A_coord_snap": 26,
-    "B_street_match": 4,
-    "D_unmapped_city_only": 30
+    "A_coord_snap": 28,
+    "B_street_match": 3,
+    "D_unmapped_city_only": 29
   },
   "pin_states": {
     "closed_or_unlisted:voted_no_or_decert": 1,
@@ -65,5 +65,5 @@
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 15
   },
-  "json_gzip_bytes": 7884
+  "json_gzip_bytes": 7870
 }

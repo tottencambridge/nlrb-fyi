@@ -12,7 +12,7 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 1576,
-  "historical_unlisted_pins": 2,
+  "historical_unlisted_pins": 3,
   "total_r_cases": 54,
   "mapped_r_cases": 41,
   "unmapped_r_cases": 13,
@@ -27,18 +27,18 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 2,
+    "A2_census_historical_pin": 3,
     "A_coord_snap": 14,
     "B_street_match": 3,
-    "C_unique_city_match": 22,
+    "C_unique_city_match": 21,
     "D_unmapped_city_only": 13
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 1545,
     "open:voted_no_or_decert": 22,
     "open:voted_yes": 9
   },
-  "json_gzip_bytes": 48503
+  "json_gzip_bytes": 48551
 }

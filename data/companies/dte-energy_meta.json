@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 76,
-  "historical_unlisted_pins": 1,
+  "historical_unlisted_pins": 2,
   "total_r_cases": 33,
-  "mapped_r_cases": 10,
-  "unmapped_r_cases": 23,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 22,
   "union_breakdown": [
     [
       "Local 223, Utility Workers Union of America (UWUA), AFL-CIO",
@@ -40,17 +40,17 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 3,
-    "A_coord_snap": 3,
-    "B_street_match": 3,
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 4,
+    "B_street_match": 2,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 23
+    "D_unmapped_city_only": 22
   },
   "pin_states": {
-    "closed_or_unlisted:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 71,
     "open:voted_no_or_decert": 3,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 3233
+  "json_gzip_bytes": 3257
 }

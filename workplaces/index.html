@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All US Workplaces | The Labor Board FYI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="notice"><b>Not a government site</b>nlrb.fyi is an independent project. It is not affiliated with, endorsed by, or operated by the National Labor Relations Board or any government agency. The Board's own site is at <a href="https://www.nlrb.gov">nlrb.gov</a>.</div>
+  <div class="runhead"><a href="../index.html">The Labor Board FYI</a><nav><a href="../index.html">Front</a><a href="../employers/index.html">Employers</a><a href="../companies/starbucks/index.html">Big chains (175)</a><a href="../unions/index.html">Unions</a><span class="here">All workplaces</span><a href="../sources.html">Sources</a></nav></div>
+  <div class="rule1"></div>
+  <h1>Every single-site and regional workplace</h1>
+  <div class="dateline" id="dateline">Loading coverage...</div>
+  <div class="headline-stat">
+    <span class="big" id="st-yes">...</span>
+    <span class="pend" id="st-pend">...</span>
+    <span class="denom" id="st-denom"></span>
+  </div>
+  <p class="union-note" id="union-note">Loading non-chain election tallies...</p>
+  <div class="lookup">
+    <div class="lookup-row">
+      <input id="q" type="text" placeholder="Search city, state (Boston, MA), ZIP, or employer name" aria-label="City, state, ZIP, or employer name">
+      <button id="go" type="button">Find</button>
+      <button id="reset" type="button" class="sec">Reset US view</button>
+    </div>
+    <div class="examples"><span>Try:</span><button type="button" data-q="Cambridge, MA">Cambridge, MA</button><button type="button" data-q="New York, NY">New York, NY</button><button type="button" data-q="Chicago, IL">Chicago, IL</button><button type="button" data-q="Los Angeles, CA">Los Angeles, CA</button><button type="button" data-q="Seattle, WA">Seattle, WA</button></div>
+  </div>
+  <div class="controls">
+    <div class="filters">
+      <button class="fbtn" data-state="voted_yes" aria-pressed="true"><span class="dot yes"></span>Voted yes</button>
+      <button class="fbtn" data-state="pending" aria-pressed="true"><span class="dot pending"></span>Election pending</button>
+      <button class="fbtn" data-state="voted_no_or_decert" aria-pressed="true"><span class="dot no"></span>Voted no / decertified</button>
+      <button class="fbtn" data-state="no_tally" aria-pressed="true"><span class="dot none"></span>Petition without ballot count</button>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="mapbox">
+      <canvas id="map-canvas" aria-label="Interactive map of US non-chain NLRB workplaces"></canvas>
+      <div class="zoombar"><button id="z-in" type="button">+</button><button id="z-out" type="button">-</button><button id="z-reset" type="button">R</button></div>
+      <div class="mapnote">Scroll to zoom · Drag to pan · Click any dot</div>
+    </div>
+    <div class="panel"><h3 id="panel-title">Most recent union votes</h3><div id="nearest-list"><p class="meta">Loading 35,600+ workplaces...</p></div></div>
+  </div>
+  <details class="unmapped-wrap">
+    <summary id="unmapped-summary">Petitions without a matched city or state on file</summary>
+    <p class="meta" style="margin-top:8px">These NLRB filings name a neighborhood, military base, or unincorporated place outside the Census Gazetteer list. Sorted newest first.</p>
+    <div class="unmapped-bar"><input id="unmapped-q" type="search" placeholder="Filter by employer, city, state, or case #"></div>
+    <div class="tw"><table><thead><tr><th>Case</th><th>Employer</th><th>Type</th><th>City, State</th><th>Filed</th><th>Latest tally</th></tr></thead><tbody id="unmapped-body"></tbody></table></div>
+  </details>
+  <div class="colophon">
+    <p>The Labor Board FYI is independent, and is not the Board or any government agency. Where a number here disagrees with the Board's, the Board is right: tell us at corrections@nlrb.fyi. <a href="../sources.html">Where this comes from</a>.</p>
+  </div>
+</div>
+<script src="map.js" defer></script>
+</body>
+</html>

@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 150,
-  "historical_unlisted_pins": 1,
+  "historical_unlisted_pins": 2,
   "total_r_cases": 54,
-  "mapped_r_cases": 22,
-  "unmapped_r_cases": 32,
+  "mapped_r_cases": 28,
+  "unmapped_r_cases": 26,
   "union_breakdown": [
     [
       "Oregon Nurses Association",
@@ -52,15 +52,15 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 3,
-    "A_coord_snap": 18,
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 23,
     "B_street_match": 1,
-    "D_unmapped_city_only": 32
+    "D_unmapped_city_only": 26
   },
   "pin_states": {
-    "closed_or_unlisted:voted_yes": 1,
-    "open:no_election": 143,
-    "open:voted_yes": 7
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 141,
+    "open:voted_yes": 9
   },
-  "json_gzip_bytes": 6249
+  "json_gzip_bytes": 6310
 }

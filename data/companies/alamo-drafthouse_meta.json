@@ -36,8 +36,7 @@
   ],
   "match_tiers": {
     "A2_census_historical_pin": 1,
-    "A_coord_snap": 3,
-    "B_street_match": 1,
+    "A_coord_snap": 4,
     "C_unique_city_match": 7,
     "D_unmapped_city_only": 4
   },

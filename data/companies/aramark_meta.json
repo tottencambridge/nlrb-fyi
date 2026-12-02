@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 386,
-  "historical_unlisted_pins": 23,
+  "historical_unlisted_pins": 25,
   "total_r_cases": 141,
-  "mapped_r_cases": 49,
-  "unmapped_r_cases": 92,
+  "mapped_r_cases": 51,
+  "unmapped_r_cases": 90,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -52,18 +52,18 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 26,
+    "A2_census_historical_pin": 28,
     "A_coord_snap": 2,
     "C_unique_city_match": 21,
-    "D_unmapped_city_only": 92
+    "D_unmapped_city_only": 90
   },
   "pin_states": {
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 8,
-    "closed_or_unlisted:voted_yes": 14,
+    "closed_or_unlisted:voted_yes": 16,
     "open:no_election": 372,
     "open:voted_no_or_decert": 11,
     "open:voted_yes": 3
   },
-  "json_gzip_bytes": 16824
+  "json_gzip_bytes": 16903
 }

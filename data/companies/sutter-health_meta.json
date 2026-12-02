@@ -53,8 +53,8 @@
   ],
   "match_tiers": {
     "A2_census_historical_pin": 5,
-    "A_coord_snap": 33,
-    "B_street_match": 8,
+    "A_coord_snap": 38,
+    "B_street_match": 3,
     "C2_campus_city_match": 5,
     "D_unmapped_city_only": 19
   },
@@ -65,5 +65,5 @@
     "open:voted_no_or_decert": 6,
     "open:voted_yes": 19
   },
-  "json_gzip_bytes": 17998
+  "json_gzip_bytes": 17994
 }

@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 6,
-  "historical_unlisted_pins": 61,
+  "historical_unlisted_pins": 63,
   "total_r_cases": 133,
-  "mapped_r_cases": 78,
-  "unmapped_r_cases": 55,
+  "mapped_r_cases": 80,
+  "unmapped_r_cases": 53,
   "union_breakdown": [
     [
       "SEIU",
@@ -52,15 +52,15 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 65,
+    "A2_census_historical_pin": 67,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 55
+    "D_unmapped_city_only": 53
   },
   "pin_states": {
     "closed_or_unlisted:voted_no_or_decert": 13,
-    "closed_or_unlisted:voted_yes": 48,
+    "closed_or_unlisted:voted_yes": 50,
     "open:no_election": 4,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 5778
+  "json_gzip_bytes": 5795
 }

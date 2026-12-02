@@ -12,10 +12,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 255,
-  "historical_unlisted_pins": 4,
+  "historical_unlisted_pins": 6,
   "total_r_cases": 43,
-  "mapped_r_cases": 40,
-  "unmapped_r_cases": 3,
+  "mapped_r_cases": 41,
+  "unmapped_r_cases": 2,
   "union_breakdown": [
     [
       "UFCW",
@@ -27,19 +27,19 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 4,
-    "A_coord_snap": 16,
-    "B_street_match": 4,
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 18,
+    "B_street_match": 2,
     "C2_campus_city_match": 4,
-    "C_unique_city_match": 12,
-    "D_unmapped_city_only": 3
+    "C_unique_city_match": 9,
+    "D_unmapped_city_only": 2
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 2,
-    "closed_or_unlisted:voted_yes": 2,
-    "open:no_election": 236,
-    "open:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 237,
+    "open:voted_no_or_decert": 7,
     "open:voted_yes": 11
   },
-  "json_gzip_bytes": 9924
+  "json_gzip_bytes": 9946
 }

@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 253,
-  "historical_unlisted_pins": 40,
+  "historical_unlisted_pins": 45,
   "total_r_cases": 152,
-  "mapped_r_cases": 62,
-  "unmapped_r_cases": 90,
+  "mapped_r_cases": 67,
+  "unmapped_r_cases": 85,
   "union_breakdown": [
     [
       "Teamsters",
@@ -52,18 +52,18 @@
     ]
   ],
   "match_tiers": {
-    "A2_census_historical_pin": 48,
+    "A2_census_historical_pin": 53,
     "A_coord_snap": 2,
     "B_street_match": 1,
     "C_unique_city_match": 11,
-    "D_unmapped_city_only": 90
+    "D_unmapped_city_only": 85
   },
   "pin_states": {
-    "closed_or_unlisted:voted_no_or_decert": 17,
-    "closed_or_unlisted:voted_yes": 23,
+    "closed_or_unlisted:voted_no_or_decert": 19,
+    "closed_or_unlisted:voted_yes": 26,
     "open:no_election": 240,
     "open:voted_no_or_decert": 8,
     "open:voted_yes": 5
   },
-  "json_gzip_bytes": 13671
+  "json_gzip_bytes": 13711
 }

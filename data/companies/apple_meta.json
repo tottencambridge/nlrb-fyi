@@ -15,8 +15,8 @@
   "overture_retail_pins": 286,
   "historical_unlisted_pins": 0,
   "total_r_cases": 7,
-  "mapped_r_cases": 2,
-  "unmapped_r_cases": 5,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 4,
   "union_breakdown": [
     [
       "CWA",
@@ -28,13 +28,13 @@
     ]
   ],
   "match_tiers": {
-    "A_coord_snap": 2,
-    "D_unmapped_city_only": 5
+    "A_coord_snap": 3,
+    "D_unmapped_city_only": 4
   },
   "pin_states": {
-    "open:no_election": 284,
-    "open:voted_no_or_decert": 1,
+    "open:no_election": 283,
+    "open:voted_no_or_decert": 2,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 9773
+  "json_gzip_bytes": 9776
 }

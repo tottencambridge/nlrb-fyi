@@ -14,8 +14,8 @@
   "overture_retail_pins": 28,
   "historical_unlisted_pins": 0,
   "total_r_cases": 22,
-  "mapped_r_cases": 4,
-  "unmapped_r_cases": 18,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 17,
   "union_breakdown": [
     [
       "1199SEIU United Healthcare Workers East",
@@ -43,14 +43,15 @@
     ]
   ],
   "match_tiers": {
+    "A_coord_snap": 1,
     "C2_campus_city_match": 3,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 18
+    "D_unmapped_city_only": 17
   },
   "pin_states": {
-    "open:no_election": 26,
+    "open:no_election": 25,
     "open:voted_no_or_decert": 1,
-    "open:voted_yes": 1
+    "open:voted_yes": 2
   },
-  "json_gzip_bytes": 1533
+  "json_gzip_bytes": 1554
 }

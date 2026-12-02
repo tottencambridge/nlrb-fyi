@@ -423,5 +423,14 @@
     "chipotle": 2,
     "burlington": 2,
     "stop-and-shop": 2
+  },
+  "workplaces_mapped": {
+    "non_chain_matched": 42937,
+    "non_chain_total": 44189,
+    "non_chain_pct": 97.17,
+    "combined_matched": 53393,
+    "combined_total": 54645,
+    "combined_pct": 97.71,
+    "workplace_pins": 35624
   }
 }

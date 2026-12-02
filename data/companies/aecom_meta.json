@@ -13,10 +13,10 @@
   },
   "overture_release": "2026-11-18.0",
   "overture_retail_pins": 38,
-  "historical_unlisted_pins": 0,
+  "historical_unlisted_pins": 2,
   "total_r_cases": 39,
-  "mapped_r_cases": 1,
-  "unmapped_r_cases": 38,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 36,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -40,12 +40,14 @@
     ]
   ],
   "match_tiers": {
+    "A2_census_historical_pin": 2,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 38
+    "D_unmapped_city_only": 36
   },
   "pin_states": {
+    "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 37,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 2878
+  "json_gzip_bytes": 2957
 }

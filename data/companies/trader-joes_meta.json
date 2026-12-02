@@ -36,8 +36,7 @@
     ]
   ],
   "match_tiers": {
-    "A_coord_snap": 5,
-    "B_street_match": 1,
+    "A_coord_snap": 6,
     "C_unique_city_match": 2,
     "D_unmapped_city_only": 1
   },
