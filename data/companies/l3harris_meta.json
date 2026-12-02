@@ -1,0 +1,51 @@
+{
+  "slug": "l3harris",
+  "company": "L3Harris Technologies",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 42,
+    "label": "US locations",
+    "as_of": "2026-01-01",
+    "source": "Xmap Location Intelligence",
+    "url": "https://www.xmap.ai/brand-location-intelligence-reports/number-of-l3harris-technologies-locations-in-the-united-states-of-america"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 59,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 67,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 56,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      31
+    ],
+    [
+      "UAW",
+      3
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "B_street_match": 2,
+    "C_unique_city_match": 4,
+    "D_unmapped_city_only": 56
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 54,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 4329
+}

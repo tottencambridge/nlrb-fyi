@@ -1,0 +1,36 @@
+{
+  "slug": "la-colombe",
+  "company": "La Colombe Coffee",
+  "unit_noun": "cafes",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 30,
+    "label": "US cafes",
+    "as_of": "2026-11-01",
+    "source": "Agenty / La Colombe",
+    "url": "https://agenty.com/marketplace/stores/la-colombe-locations-in-the-usa"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 50,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UFCW",
+      7
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 4,
+    "B_street_match": 3,
+    "D_unmapped_city_only": 2
+  },
+  "pin_states": {
+    "open:no_election": 44,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 1893
+}

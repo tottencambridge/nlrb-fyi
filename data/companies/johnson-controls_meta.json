@@ -1,0 +1,69 @@
+{
+  "slug": "johnson-controls",
+  "company": "Johnson Controls",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 2000,
+    "approx": true,
+    "label": "global locations (2,000+)",
+    "as_of": "2026-01-01",
+    "source": "Johnson Controls",
+    "url": "https://www.johnsoncontrols.com/about-us/our-company"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 237,
+  "historical_unlisted_pins": 13,
+  "total_r_cases": 44,
+  "mapped_r_cases": 27,
+  "unmapped_r_cases": 17,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "Pipefitters Local 597",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "Sprinkler Fitters Local 314 of the United Association of Journeymen and Apprentices of the Plumbing and Pipe Fitting Industry of the United States & Canada",
+      2
+    ],
+    [
+      "UNITED AUTOMOBILE, AEROSPACE & AGRICULTURAL IMPLEMENT WKRS. OF AMERICA INTL. UNION, AFL-CIO",
+      1
+    ],
+    [
+      "PLUMBERS AND PIPEFITTERS",
+      1
+    ],
+    [
+      "CONGRESO DE UNIONES INDUSTRIALES DE PUERTO RICO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 14,
+    "A_coord_snap": 5,
+    "C_unique_city_match": 8,
+    "D_unmapped_city_only": 17
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 228,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 10416
+}

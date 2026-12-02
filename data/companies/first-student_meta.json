@@ -1,0 +1,70 @@
+{
+  "slug": "first-student",
+  "company": "First Student",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 545,
+    "label": "US and Canada bus locations",
+    "as_of": "2026-12-01",
+    "source": "First Student",
+    "url": "https://jobs.firststudentinc.com/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 491,
+  "historical_unlisted_pins": 54,
+  "total_r_cases": 733,
+  "mapped_r_cases": 503,
+  "unmapped_r_cases": 230,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      236
+    ],
+    [
+      "ATU",
+      23
+    ],
+    [
+      "IAMAW (Machinists)",
+      18
+    ],
+    [
+      "USW (Steelworkers)",
+      8
+    ],
+    [
+      "AFSCME",
+      8
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "LIUNA (Laborers)",
+      4
+    ],
+    [
+      "SEIU",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 62,
+    "A_coord_snap": 106,
+    "B_street_match": 17,
+    "C2_campus_city_match": 22,
+    "C_unique_city_match": 296,
+    "D_unmapped_city_only": 230
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 13,
+    "closed_or_unlisted:voted_yes": 41,
+    "open:no_election": 256,
+    "open:pending": 2,
+    "open:voted_no_or_decert": 116,
+    "open:voted_yes": 117
+  },
+  "json_gzip_bytes": 31783
+}

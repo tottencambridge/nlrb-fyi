@@ -1,0 +1,52 @@
+{
+  "slug": "walgreens",
+  "company": "Walgreens",
+  "unit_noun": "pharmacies",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 8160,
+    "approx": true,
+    "label": "US retail pharmacy locations (Q3 FY25)",
+    "as_of": "2025-05-31",
+    "source": "Q3 FY2025 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618921/000161892125000056/wba-20250531.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9321,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 33,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "UFCW",
+      11
+    ],
+    [
+      "Pharmacy Workers United",
+      7
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "Pharmacy Guild / IAMAW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "A_coord_snap": 14,
+    "C_unique_city_match": 2,
+    "D_unmapped_city_only": 10
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "open:no_election": 9308,
+    "open:pending": 2,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 248185
+}

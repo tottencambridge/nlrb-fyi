@@ -1,0 +1,50 @@
+{
+  "slug": "trader-joes",
+  "company": "Trader Joe's",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 650,
+    "approx": true,
+    "label": "US grocery stores (approx.)",
+    "as_of": "2026-11-01",
+    "source": "Trader Joe's Store Directory",
+    "url": "https://locations.traderjoes.com/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 726,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Trader Joe's United",
+      4
+    ],
+    [
+      "Trader Joe\u2019s United",
+      2
+    ],
+    [
+      "TRADER JOE'S UNITED",
+      1
+    ],
+    [
+      "Trader Joe's East",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 5,
+    "B_street_match": 1,
+    "C_unique_city_match": 2,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "open:no_election": 719,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 22668
+}

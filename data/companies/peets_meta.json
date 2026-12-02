@@ -1,0 +1,46 @@
+{
+  "slug": "peets",
+  "company": "Peet's Coffee",
+  "unit_noun": "coffeebars",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 199,
+    "label": "US company-owned coffeebars",
+    "as_of": "2024-12-31",
+    "source": "Peet's Franchise Disclosure Summary",
+    "url": "https://www.peets.com/pages/franchise"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 561,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Industrial Workers of the World, San Francisco Bay Area General Membership Branch",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "The Industrial Workers of the World, San Francisco Bay Area General Membership Branch",
+      1
+    ],
+    [
+      "The Industrial Workers of the World, Portland Branch",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 6,
+    "D_unmapped_city_only": 2
+  },
+  "pin_states": {
+    "open:no_election": 555,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 16354
+}

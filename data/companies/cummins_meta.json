@@ -1,0 +1,57 @@
+{
+  "slug": "cummins",
+  "company": "Cummins",
+  "unit_noun": "territories",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 190,
+    "approx": true,
+    "label": "countries and territories with certified dealer locations (approx.)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 481,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 37,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 11,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      5
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "Diesel Workers Union",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 9,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 13,
+    "D_unmapped_city_only": 11
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 465,
+    "open:voted_no_or_decert": 12,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 16439
+}

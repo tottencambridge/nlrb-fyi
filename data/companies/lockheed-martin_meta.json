@@ -1,0 +1,62 @@
+{
+  "slug": "lockheed-martin",
+  "company": "Lockheed Martin",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 333,
+    "label": "locations primarily in the US",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 114,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 63,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 50,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      30
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "INTERNATIONAL UNION, SECURITY, POLICE & FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      1
+    ],
+    [
+      "CANNON ASSOCIATION OF FLIGHT SIMULATOR INSTRUCTORS (CAFSI)",
+      1
+    ],
+    [
+      "DYESS ASSOCIATION OF C130J FLIGHT SIMULATOR INSTRUCTORS",
+      1
+    ],
+    [
+      "Davis-Monthan Flight Simulator Association",
+      1
+    ],
+    [
+      "Emerald Coast Lightning Instructor Pilots Squadron at Eglin (ECLIPSE) Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "C_unique_city_match": 4,
+    "D_unmapped_city_only": 50
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 110,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 5881
+}

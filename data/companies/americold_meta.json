@@ -1,0 +1,61 @@
+{
+  "slug": "americold",
+  "company": "Americold",
+  "unit_noun": "warehouses",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 224,
+    "label": "temperature-controlled warehouses (global)",
+    "as_of": "2026-06-30",
+    "source": "Q2 2026 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1455863/000162828026054283/art-20260630.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 196,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 59,
+  "mapped_r_cases": 44,
+  "unmapped_r_cases": 15,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      24
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 12,
+    "B_street_match": 4,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 17,
+    "D_unmapped_city_only": 15
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 171,
+    "open:voted_no_or_decert": 12,
+    "open:voted_yes": 13
+  },
+  "json_gzip_bytes": 8183
+}

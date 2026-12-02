@@ -1,0 +1,45 @@
+{
+  "slug": "bobs-discount-furniture",
+  "company": "Bob's Discount Furniture",
+  "unit_noun": "showrooms",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 218,
+    "label": "US showrooms",
+    "as_of": "2026-06-28",
+    "source": "Q2 2026 Financial Results",
+    "url": "https://ir.mybobs.com/news-events/press-releases/detail/133/bobs-discount-furniture-announces-second-quarter-2026-financial-results"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 255,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 43,
+  "mapped_r_cases": 40,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "UFCW",
+      35
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 16,
+    "B_street_match": 4,
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 12,
+    "D_unmapped_city_only": 3
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 236,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 9924
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "amr",
+  "company": "American Medical Response (GMR)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 914,
+    "label": "US air and ground locations",
+    "as_of": "2026-01-01",
+    "source": "Global Medical Response",
+    "url": "https://www.globalmedicalresponse.com/about/overview"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 414,
+  "historical_unlisted_pins": 17,
+  "total_r_cases": 158,
+  "mapped_r_cases": 83,
+  "unmapped_r_cases": 75,
+  "union_breakdown": [
+    [
+      "SEIU",
+      19
+    ],
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "AFSCME",
+      6
+    ],
+    [
+      "International Association of EMT's and Paramedics (IAEP)",
+      4
+    ],
+    [
+      "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION (NEMSA OR NATIONAL EMS ASSOCIATION)",
+      3
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION",
+      2
+    ],
+    [
+      "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION (NEMSA)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 23,
+    "A_coord_snap": 3,
+    "B_street_match": 6,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 44,
+    "D_unmapped_city_only": 75
+  },
+  "pin_states": {
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 13,
+    "open:no_election": 377,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 22,
+    "open:voted_yes": 14
+  },
+  "json_gzip_bytes": 18527
+}

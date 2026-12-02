@@ -1,0 +1,36 @@
+{
+  "slug": "medxcel",
+  "company": "Medxcel Facilities Management",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 160,
+    "approx": true,
+    "label": "US hospitals managed (160+)",
+    "as_of": "2025-01-01",
+    "source": "Medxcel",
+    "url": "https://www.medxcel.com/getattachment/2460b5dd-5551-4d69-a788-d4c6c43f2cb8/Medxcel-General-Overview.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 9,
+  "total_r_cases": 11,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      9
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 10,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 996
+}

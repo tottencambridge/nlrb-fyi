@@ -1,0 +1,45 @@
+{
+  "slug": "cushman-wakefield",
+  "company": "Cushman & Wakefield",
+  "unit_noun": "offices",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 205,
+    "label": "Americas offices (372 globally)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1628369/000162836926000008/cwk-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 209,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 26,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      13
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 4,
+    "D_unmapped_city_only": 6
+  },
+  "pin_states": {
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 9,
+    "open:no_election": 201,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 8261
+}

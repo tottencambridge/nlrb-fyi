@@ -1,0 +1,44 @@
+{
+  "slug": "advocate-health",
+  "company": "Advocate Health",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 1069,
+    "approx": true,
+    "label": "US hospitals and care locations (69 hospitals, 1,000+ care locations)",
+    "as_of": "2026-01-01",
+    "source": "Advocate Health",
+    "url": "https://www.advocatehealth.org/news/14-advocate-health-hospitals-named-to-us-news-and-world-report-2026-best-hospitals-list"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 781,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Illinois Nurses Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 3,
+    "D_unmapped_city_only": 5
+  },
+  "pin_states": {
+    "open:no_election": 779,
+    "open:pending": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 22185
+}

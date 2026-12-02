@@ -1,0 +1,47 @@
+{
+  "slug": "hertz",
+  "company": "Hertz (Dollar Thrifty)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 11000,
+    "approx": true,
+    "label": "global rental locations (approx.)",
+    "as_of": "2026-03-31",
+    "source": "Q1 2026 Earnings Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/47129/000165785326000021/q12026earningsrelease.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5767,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 22,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 17,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "United Service Workers Union, Local 74, International Union of Journeymen and Allied Trades",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 3,
+    "C2_campus_city_match": 1,
+    "D_unmapped_city_only": 17
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 5763,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 177266
+}

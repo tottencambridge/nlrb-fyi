@@ -1,0 +1,43 @@
+{
+  "slug": "emcor",
+  "company": "EMCOR Group",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 100,
+    "approx": true,
+    "label": "operating subsidiaries (approx.)",
+    "as_of": "2026-02-26",
+    "source": "EMCOR Corporate Overview",
+    "url": "https://emcorgroup.com/application/files/4717/7211/6047/EME_Corporate_Overview_Presentation_February_2026_-_FINAL.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 35,
+  "historical_unlisted_pins": 8,
+  "total_r_cases": 41,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 29,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      23
+    ],
+    [
+      "STEAMFITTERS LOCAL UNION NO. 602",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "C_unique_city_match": 3,
+    "D_unmapped_city_only": 29
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 32,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 2911
+}

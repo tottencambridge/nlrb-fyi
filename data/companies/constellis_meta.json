@@ -1,0 +1,64 @@
+{
+  "slug": "constellis",
+  "company": "Constellis (Centerra / Triple Canopy)",
+  "unit_noun": "countries",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 40,
+    "approx": true,
+    "label": "countries of operation (40+)",
+    "as_of": "2026-01-01",
+    "source": "Constellis",
+    "url": "https://constellis.com/who-we-are/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 17,
+  "total_r_cases": 80,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 59,
+  "union_breakdown": [
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      5
+    ],
+    [
+      "United Career Professionals (UCP)",
+      3
+    ],
+    [
+      "United States Court Security Officers",
+      3
+    ],
+    [
+      "United Government Security Officers of America Local 310",
+      2
+    ],
+    [
+      "Protective Service Officers United",
+      2
+    ],
+    [
+      "International Union, Security, Police, and Fire Professionals of America (SPFPA)",
+      2
+    ],
+    [
+      "Security Officers Association of America",
+      2
+    ],
+    [
+      "Protective Service Officers United (PSOs United)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 21,
+    "D_unmapped_city_only": 59
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 12,
+    "open:no_election": 30
+  },
+  "json_gzip_bytes": 4328
+}

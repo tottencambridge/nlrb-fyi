@@ -1,0 +1,62 @@
+{
+  "slug": "sp-plus",
+  "company": "SP Plus (Metropolis)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 4200,
+    "label": "parking facility locations",
+    "as_of": "2024-05-16",
+    "source": "Wikipedia / SP Plus Corporation",
+    "url": "https://en.wikipedia.org/wiki/SP_Plus_Corporation"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3299,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 33,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 23,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      10
+    ],
+    [
+      "ATU",
+      3
+    ],
+    [
+      "AUTO. PETRO. CYL. & BOTTLED GAS CHEM. DRIVERS, HELPERS & ALLIED WORKERS & PUB. TRANSP., LOCAL NO. 92",
+      1
+    ],
+    [
+      "Teamster Local 986",
+      1
+    ],
+    [
+      "Transport Workers Union of Greater New York, Local 100",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "Transport Workers Union of America, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 5,
+    "C_unique_city_match": 2,
+    "D_unmapped_city_only": 23
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 3294,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 79352
+}

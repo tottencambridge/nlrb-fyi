@@ -1,0 +1,69 @@
+{
+  "slug": "allied-universal",
+  "company": "Allied Universal (AlliedBarton / G4S)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 350,
+    "approx": true,
+    "label": "North America branch locations (350+)",
+    "as_of": "2026-01-01",
+    "source": "Allied Universal",
+    "url": "https://www.aus.com/security-services/security-professionals/security-guards"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 372,
+  "historical_unlisted_pins": 88,
+  "total_r_cases": 369,
+  "mapped_r_cases": 196,
+  "unmapped_r_cases": 173,
+  "union_breakdown": [
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      38
+    ],
+    [
+      "United Security Officers of America, Local 821",
+      15
+    ],
+    [
+      "Union Rights for Security Officers (URSO)",
+      11
+    ],
+    [
+      "LOCAL 642, SECURITY ALLIANCE OF FEDERATED EMPLOYEES UNION",
+      8
+    ],
+    [
+      "Plant Protection Association National (PPAN)",
+      7
+    ],
+    [
+      "Federal Contract Guards of America (FCGOA)",
+      6
+    ],
+    [
+      "Special and Superior Officers Benevolent Association",
+      4
+    ],
+    [
+      "Philadelphia Security Officers Union",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 103,
+    "A_coord_snap": 1,
+    "C_unique_city_match": 92,
+    "D_unmapped_city_only": 173
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 32,
+    "closed_or_unlisted:voted_yes": 56,
+    "open:no_election": 349,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 15,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 24292
+}

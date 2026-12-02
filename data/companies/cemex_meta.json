@@ -1,0 +1,58 @@
+{
+  "slug": "cemex",
+  "company": "Cemex",
+  "unit_noun": "plants",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 306,
+    "label": "US ready-mix, cement, and aggregates sites",
+    "as_of": "2025-12-31",
+    "source": "Cemex About Us",
+    "url": "https://www.cemex.com/en/about-us"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 495,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 38,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 13,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "WASHINGTON AND NORTHERN IDAHO DISTRICT COUNCIL OF LABORERS, AFL-CIO",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "The International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmiths, Forgers and Helpers, AFL-CIO/CLC",
+      1
+    ],
+    [
+      "Uni\u00f3n General de Operadores, Afiliada a la Federaci\u00f3n Puertorrique\u00f1a de Trabajadores",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "A_coord_snap": 6,
+    "C_unique_city_match": 12,
+    "D_unmapped_city_only": 13
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 481,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 16000
+}

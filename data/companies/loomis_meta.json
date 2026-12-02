@@ -1,0 +1,69 @@
+{
+  "slug": "loomis",
+  "company": "Loomis",
+  "unit_noun": "branches",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 170,
+    "approx": true,
+    "label": "US cash management branches (170+)",
+    "as_of": "2026-01-01",
+    "source": "Loomis Corporate",
+    "url": "https://www.loomis.com/en/about-us/our-markets/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 292,
+  "historical_unlisted_pins": 15,
+  "total_r_cases": 53,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 21,
+  "union_breakdown": [
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      12
+    ],
+    [
+      "INTERNATIONAL UNION, SECURITY, POLICE & FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      1
+    ],
+    [
+      "SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      1
+    ],
+    [
+      "International Union, Security, Police, and Fire Professionals of America (SPFPA)",
+      1
+    ],
+    [
+      "UNITED SECURITY & POLICE OFFICERS OF AMERICA",
+      1
+    ],
+    [
+      "McCaffrey & Associates",
+      1
+    ],
+    [
+      "INTERNATIONAL UNION, SECURITY, POLICE, AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      1
+    ],
+    [
+      "UNITED FEDERATION OF SPECIAL POLICE AND SECURITY OFFICERS, INC.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 17,
+    "A_coord_snap": 6,
+    "B_street_match": 1,
+    "C_unique_city_match": 8,
+    "D_unmapped_city_only": 21
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 6,
+    "closed_or_unlisted:voted_yes": 9,
+    "open:no_election": 283,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 10833
+}

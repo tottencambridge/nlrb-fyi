@@ -1,0 +1,51 @@
+{
+  "slug": "alamo-drafthouse",
+  "company": "Alamo Drafthouse Cinema",
+  "unit_noun": "theaters",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 39,
+    "label": "US dine-in movie theaters",
+    "as_of": "2026-01-01",
+    "source": "Fandom / Alamo Drafthouse Cinema",
+    "url": "https://malls.fandom.com/wiki/Alamo_Drafthouse_Cinema"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 78,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 16,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "CWA",
+      6
+    ],
+    [
+      "UAW",
+      5
+    ],
+    [
+      "Moving Picture Machine Operators Local 169, I.A.T.S.E.",
+      1
+    ],
+    [
+      "Alamo Intermediate II Holdings, LLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 3,
+    "B_street_match": 1,
+    "C_unique_city_match": 7,
+    "D_unmapped_city_only": 4
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 72,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 3201
+}

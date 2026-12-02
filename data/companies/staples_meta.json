@@ -1,0 +1,46 @@
+{
+  "slug": "staples",
+  "company": "Staples",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 950,
+    "approx": true,
+    "label": "US retail stores (approx.)",
+    "as_of": "2026-01-01",
+    "source": "Staples Store Locator",
+    "url": "https://stores.staples.com/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1757,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 5,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1756,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 55110
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "akima",
+  "company": "Akima",
+  "unit_noun": "companies",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 39,
+    "label": "operating companies",
+    "as_of": "2026-01-01",
+    "source": "Akima",
+    "url": "https://www.akima.com/careers/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 38,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 36,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      6
+    ],
+    [
+      "United Government Security Officers of America International Union, & Its Local 823 (UGSOA)",
+      3
+    ],
+    [
+      "United States Court Security Officers",
+      3
+    ],
+    [
+      "Buffalo Detention Officers Union",
+      2
+    ],
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      2
+    ],
+    [
+      "Transport Worker of America, AFL-CIO, Local 527",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "International Union, United Government Security Officers of America and its Local 290",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 36
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 9,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1744
+}

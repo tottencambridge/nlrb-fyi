@@ -1,0 +1,59 @@
+{
+  "slug": "cbre",
+  "company": "CBRE",
+  "unit_noun": "offices",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 500,
+    "approx": true,
+    "label": "offices worldwide (500+)",
+    "as_of": "2026-01-01",
+    "source": "CBRE Offices",
+    "url": "https://www.cbre.co.il/offices"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 159,
+  "historical_unlisted_pins": 39,
+  "total_r_cases": 79,
+  "mapped_r_cases": 46,
+  "unmapped_r_cases": 33,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      62
+    ],
+    [
+      "STATIONARY ENGINEERS UNION LOCAL 39, AFL-CIO",
+      1
+    ],
+    [
+      "Pipe Fitters Association, Local 597 U.A.",
+      1
+    ],
+    [
+      "STATIONARY ENGINEERS LOCAL 39, AFL-CIO",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Local 333, United Association of Journeymen and Apprentices of the Plumbing and Pipe Fitting Industry of the United States and Canada, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 39,
+    "C_unique_city_match": 7,
+    "D_unmapped_city_only": 33
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 34,
+    "open:no_election": 152,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 9443
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "panera",
+  "company": "Panera Bread",
+  "unit_noun": "bakery-cafes",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 2100,
+    "approx": true,
+    "label": "US bakery-cafes (approx.)",
+    "as_of": "2026-01-01",
+    "source": "Panera Bread",
+    "url": "https://www.panerabread.com/en-us/home.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2789,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 0,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_unmapped_city_only": 8
+  },
+  "pin_states": {
+    "open:no_election": 2789
+  },
+  "json_gzip_bytes": 83297
+}

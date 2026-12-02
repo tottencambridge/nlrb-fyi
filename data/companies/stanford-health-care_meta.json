@@ -1,0 +1,43 @@
+{
+  "slug": "stanford-health-care",
+  "company": "Stanford Health Care",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 60,
+    "approx": true,
+    "label": "Bay Area locations (60+)",
+    "as_of": "2026-01-01",
+    "source": "Stanford Health Care",
+    "url": "https://stanfordhealthcare.org/stanford-health-care-now/2017/imagine/stopping-seizures-with-brain-pacemaker.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 54,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "SEIU",
+      9
+    ],
+    [
+      "Committee for Recognition of Nursing Achievement (CRONA)",
+      3
+    ],
+    [
+      "United Security Associates Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 6,
+    "D_unmapped_city_only": 8
+  },
+  "pin_states": {
+    "open:no_election": 50,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 2030
+}

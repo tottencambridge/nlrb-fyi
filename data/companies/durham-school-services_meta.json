@@ -1,0 +1,69 @@
+{
+  "slug": "durham-school-services",
+  "company": "Durham School Services / National Express",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 250,
+    "approx": true,
+    "label": "US customer service centers (approx.)",
+    "as_of": "2026-10-01",
+    "source": "Durham School Services",
+    "url": "https://www.durhamschoolservices.com/about/our-locations/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 108,
+  "historical_unlisted_pins": 26,
+  "total_r_cases": 148,
+  "mapped_r_cases": 80,
+  "unmapped_r_cases": 68,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      56
+    ],
+    [
+      "ATU",
+      16
+    ],
+    [
+      "LIUNA (Laborers)",
+      6
+    ],
+    [
+      "UFCW",
+      6
+    ],
+    [
+      "STAFF WORKERS UNION",
+      3
+    ],
+    [
+      "Unlisted",
+      2
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "Teamster Local No. 50",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 27,
+    "A_coord_snap": 22,
+    "B_street_match": 1,
+    "C_unique_city_match": 30,
+    "D_unmapped_city_only": 68
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 10,
+    "closed_or_unlisted:voted_yes": 16,
+    "open:no_election": 78,
+    "open:voted_no_or_decert": 16,
+    "open:voted_yes": 14
+  },
+  "json_gzip_bytes": 8682
+}

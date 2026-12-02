@@ -1,0 +1,64 @@
+{
+  "slug": "sherwin-williams",
+  "company": "Sherwin-Williams",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 4700,
+    "approx": true,
+    "label": "US and Canada paint stores (approx.)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5185,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 13,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES DISTRICT COUNCIL 36",
+      1
+    ],
+    [
+      "INTERNATIONAL BROTHERHOOD OF PAINTERS AND ALLIED TRADES, DISTRICT COUNCIL 88, LOCAL UNION 848",
+      1
+    ],
+    [
+      "Laborers Local Union No. 681",
+      1
+    ],
+    [
+      "International Union of Painters & Allied Trade, Local 1961",
+      1
+    ],
+    [
+      "International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmith, Forgers and Helpers",
+      1
+    ],
+    [
+      "International Brotherhood of Boilermakers Iron Ship Builders Blacksmith Forgers and Helpers",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 3,
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 4
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 5182,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 149007
+}

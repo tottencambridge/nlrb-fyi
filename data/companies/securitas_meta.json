@@ -1,0 +1,68 @@
+{
+  "slug": "securitas",
+  "company": "Securitas / Paragon Systems",
+  "unit_noun": "offices",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 228,
+    "label": "US offices",
+    "as_of": "2026-01-01",
+    "source": "Securitas USA",
+    "url": "https://www.securitasinc.com/contact-and-support/locations/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 451,
+  "historical_unlisted_pins": 46,
+  "total_r_cases": 309,
+  "mapped_r_cases": 183,
+  "unmapped_r_cases": 126,
+  "union_breakdown": [
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      19
+    ],
+    [
+      "Union Rights for Security Officers (URSO)",
+      7
+    ],
+    [
+      "Law Enforcement Officers Security Unions LEOSU-CA, LEOS-PBA",
+      6
+    ],
+    [
+      "United Federation LEOS-PBA Law Enforcement Officers Security & Police Benevolent Association",
+      6
+    ],
+    [
+      "Unlisted",
+      5
+    ],
+    [
+      "United Government Security Officers of America International Union (UGSOA)",
+      5
+    ],
+    [
+      "The Protection & Response Officers of America, Inc.",
+      5
+    ],
+    [
+      "Professional Security Personnel International Union of Hawaii",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 55,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 123,
+    "D_unmapped_city_only": 126
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 19,
+    "closed_or_unlisted:voted_yes": 27,
+    "open:no_election": 424,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 10,
+    "open:voted_yes": 16
+  },
+  "json_gzip_bytes": 23519
+}

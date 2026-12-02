@@ -1,0 +1,54 @@
+{
+  "slug": "keurig-dr-pepper",
+  "company": "Keurig Dr Pepper (American Bottling)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 120,
+    "approx": true,
+    "label": "North America plants, warehouses, and distribution centers (120+)",
+    "as_of": "2026-01-01",
+    "source": "Keurig Dr Pepper",
+    "url": "https://www.keurigdrpepper.com/keurig-dr-pepper-declares-quarterly-dividend-83/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 99,
+  "historical_unlisted_pins": 8,
+  "total_r_cases": 54,
+  "mapped_r_cases": 36,
+  "unmapped_r_cases": 18,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      37
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 10,
+    "A_coord_snap": 11,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 12,
+    "D_unmapped_city_only": 18
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 83,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 5443
+}

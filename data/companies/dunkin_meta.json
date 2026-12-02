@@ -1,0 +1,36 @@
+{
+  "slug": "dunkin",
+  "company": "Dunkin'",
+  "unit_noun": "restaurants",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 9600,
+    "approx": true,
+    "label": "US franchised restaurants (approx.)",
+    "as_of": "2026-01-01",
+    "source": "Dunkin' Locations",
+    "url": "https://www.dunkindonuts.com/locations/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 13045,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Unlisted",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 4
+  },
+  "pin_states": {
+    "open:no_election": 13043,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 360714
+}

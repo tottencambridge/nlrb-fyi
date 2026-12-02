@@ -1,0 +1,69 @@
+{
+  "slug": "compass-group",
+  "company": "Compass Group North America",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 55000,
+    "approx": true,
+    "label": "client locations globally (approx.)",
+    "as_of": "2017-12-31",
+    "source": "Compass Group PLC",
+    "url": "https://rspo.org/wp-content/uploads/compass%20group%20plc-ACOP2017.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 253,
+  "historical_unlisted_pins": 40,
+  "total_r_cases": 152,
+  "mapped_r_cases": 62,
+  "unmapped_r_cases": 90,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      17
+    ],
+    [
+      "SEIU",
+      15
+    ],
+    [
+      "UNITE HERE",
+      11
+    ],
+    [
+      "Workers United (SEIU)",
+      9
+    ],
+    [
+      "UFCW",
+      9
+    ],
+    [
+      "Local 459, Office and Professional Employees International Union (OPEIU), AFL-CIO",
+      5
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 48,
+    "A_coord_snap": 2,
+    "B_street_match": 1,
+    "C_unique_city_match": 11,
+    "D_unmapped_city_only": 90
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 17,
+    "closed_or_unlisted:voted_yes": 23,
+    "open:no_election": 240,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 13671
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "pge",
+  "company": "PG&E (Pacific Gas & Electric)",
+  "unit_noun": "substations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 660,
+    "label": "electric transmission and distribution substations (59 transmission, 601 distribution)",
+    "as_of": "2025-12-31",
+    "source": "PG&E 2025 Joint Annual Report",
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001004980/e6d8e9bf-bcaa-419c-b610-39ed63048fa6.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 76,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 56,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 37,
+  "union_breakdown": [
+    [
+      "IBEW",
+      16
+    ],
+    [
+      "Engineers and Scientists of California, Local 20 IFPTE",
+      4
+    ],
+    [
+      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, IFPTE, AFL-CIO, CLC",
+      3
+    ],
+    [
+      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, IFPTE, AFL-CIO/CLC",
+      3
+    ],
+    [
+      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, INTERNATIONAL FEDERATION OF PROFESSIONAL ENGINEERS, AFL-CIO & CLC",
+      2
+    ],
+    [
+      "Engineers and Scientists of California, Local 20 IFPTE, AFL-CIO & CLC",
+      2
+    ],
+    [
+      "Engineers and Scientists of California, Local 20, IFPTE, AFL-CIO & CLC",
+      2
+    ],
+    [
+      "INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "C_unique_city_match": 8,
+    "D_unmapped_city_only": 37
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 73,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 3849
+}

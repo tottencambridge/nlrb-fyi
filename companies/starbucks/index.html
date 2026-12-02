@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Starbucks Store Map | The Labor Board FYI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="notice"><b>Not a government site</b>nlrb.fyi is an independent project. It is not affiliated with, endorsed by, or operated by the National Labor Relations Board or any government agency. The Board's own site is at <a href="https://www.nlrb.gov">nlrb.gov</a>.</div>
+  <div class="runhead"><a href="../../index.html">The Labor Board FYI</a><nav><a href="../../index.html">Front</a><a href="../../groups/starbucks.html">Starbucks cases</a><span class="here">Starbucks store map</span><a href="../../sources.html">Sources</a></nav></div>
+  <div class="rule1"></div>
+  <h1>Starbucks: Which US stores are unionized?</h1>
+  <div class="dateline" id="dateline">Updated Nov 30, 2026</div>
+  <div class="headline-stat">
+    <span class="big" id="st-yes">...</span>
+    <span class="pend" id="st-pend">...</span>
+    <span class="denom" id="st-denom"></span>
+  </div>
+  <p class="union-note">Nearly all unionized stores (99.5% of Starbucks tallies) are represented by <b>Workers United (SEIU)</b>.</p>
+  <div class="lookup">
+    <div class="lookup-row">
+      <input id="q" type="text" placeholder="Enter a 5-digit ZIP code or city, state (example: 02138 or Seattle, WA)" aria-label="ZIP code or city">
+      <button id="go" type="button">Find nearby stores</button>
+      <button id="reset" type="button" class="sec">Reset US view</button>
+    </div>
+    <div class="examples"><span>Try:</span><button type="button" data-q="02138">02138 Cambridge</button><button type="button" data-q="14225">14225 Buffalo</button><button type="button" data-q="98101">98101 Seattle</button><button type="button" data-q="10001">10001 New York</button><button type="button" data-q="94103">94103 San Francisco</button><button type="button" data-q="78701">78701 Austin</button></div>
+  </div>
+  <div class="controls">
+    <div class="filters">
+      <button class="fbtn" data-state="voted_yes" aria-pressed="true"><span class="dot yes"></span>Voted yes</button>
+      <button class="fbtn" data-state="pending" aria-pressed="true"><span class="dot pending"></span>Election pending</button>
+      <button class="fbtn" data-state="voted_no_or_decert" aria-pressed="true"><span class="dot no"></span>Voted no / decertified</button>
+      <button class="fbtn" data-state="no_election" aria-pressed="true"><span class="dot none"></span>No NLRB election on record</button>
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="chk-lic" checked> Show likely licensed kiosks</label>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="mapbox">
+      <canvas id="map-canvas" aria-label="Interactive map of US Starbucks stores"></canvas>
+      <div class="zoombar"><button id="z-in" type="button">+</button><button id="z-out" type="button">-</button><button id="z-reset" type="button">R</button></div>
+      <div class="mapnote">Scroll to zoom · Drag to pan · Click any dot</div>
+    </div>
+    <div class="panel"><h3 id="panel-title">Most recent union votes</h3><div id="nearest-list"><p class="meta">Loading...</p></div></div>
+  </div>
+  <details class="unmapped-wrap">
+    <summary id="unmapped-summary">Petitions without a street address on file</summary>
+    <p class="meta" style="margin-top:8px">These NLRB filings list only a city and state (many closed or withdrew before a vote) or an address that did not match open store listings. Sorted newest first.</p>
+    <div class="unmapped-bar"><input id="unmapped-q" type="search" placeholder="Filter by city, state, or case #"></div>
+    <div class="tw"><table><thead><tr><th>Case</th><th>Type</th><th>City, State</th><th>Filed</th><th>Latest tally</th><th>Status</th></tr></thead><tbody id="unmapped-body"></tbody></table></div>
+  </details>
+  <div class="colophon">
+    <p>The Labor Board FYI is an independent resource designed to increase the accessibility and transparency of the National Labor Relations Board. This effort is entirely unaffiliated with the NLRB or any government agency.</p>
+    <p class="meta">Legal information, not legal advice. Corrections: corrections@nlrb.fyi.</p>
+  </div>
+</div>
+<script src="map.js" defer></script>
+</body>
+</html>

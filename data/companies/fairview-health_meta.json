@@ -1,0 +1,46 @@
+{
+  "slug": "fairview-health",
+  "company": "Fairview Health Services",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 90,
+    "approx": true,
+    "label": "Minnesota hospitals and clinics (10 hospitals, 80+ clinics)",
+    "as_of": "2026-04-06",
+    "source": "S&P Global Ratings",
+    "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101678557"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2149,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 17,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "SEIU",
+      12
+    ],
+    [
+      "Minnesota Nurses Association",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 7,
+    "D_unmapped_city_only": 7
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 2144,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 57598
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "dte-energy",
+  "company": "DTE Energy",
+  "unit_noun": "substations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 700,
+    "approx": true,
+    "label": "electric substations (700+)",
+    "as_of": "2026-01-01",
+    "source": "DTE Energy",
+    "url": "https://www.dteenergy.com/us/en/business/community-and-news/environment/environmental-policies.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 76,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 33,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 23,
+  "union_breakdown": [
+    [
+      "Local 223, Utility Workers Union of America (UWUA), AFL-CIO",
+      10
+    ],
+    [
+      "LOCAL 223, UTILITY WORKERS UNION OF AMERICA (UWUA), AFL-CIO",
+      2
+    ],
+    [
+      "Local 223, Utility Workers Union Of America (UWUA), AFL-CIO",
+      2
+    ],
+    [
+      "Local 223, Utility Workers Union of America, AFL-CIO",
+      2
+    ],
+    [
+      "Local 223, Utility Workers of America (UWUA), AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 3,
+    "B_street_match": 3,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 23
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 71,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3233
+}

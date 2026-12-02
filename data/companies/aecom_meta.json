@@ -1,0 +1,51 @@
+{
+  "slug": "aecom",
+  "company": "AECOM",
+  "unit_noun": "countries",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 150,
+    "approx": true,
+    "label": "countries with AECOM offices (150+)",
+    "as_of": "2024-02-10",
+    "source": "ArchitectureLab / AECOM",
+    "url": "https://www.architecturelab.net/architecture/firm/aecom/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 38,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 39,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 38,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      15
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "National Association of Transportation Supervisors, Local 352",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 38
+  },
+  "pin_states": {
+    "open:no_election": 37,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2878
+}

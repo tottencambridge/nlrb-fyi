@@ -1,0 +1,70 @@
+{
+  "slug": "american-red-cross",
+  "company": "American Red Cross",
+  "unit_noun": "chapters",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 230,
+    "approx": true,
+    "label": "US chapters (about 230)",
+    "as_of": "2026-01-01",
+    "source": "American Red Cross",
+    "url": "https://www.redcross.org/about-us/who-we-are/mission-and-values.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1508,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 69,
+  "mapped_r_cases": 37,
+  "unmapped_r_cases": 32,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      20
+    ],
+    [
+      "USW (Steelworkers)",
+      9
+    ],
+    [
+      "CWA",
+      5
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "UNITED FOOD AND COMMERICAL WORKERS UNION LOCAL NO. 1059",
+      1
+    ],
+    [
+      "1199SEIU UNITED HEALTHCARE WORKERS EAST",
+      1
+    ],
+    [
+      "OFFICE & PROFESSIONAL EMPLOYEES INTERNATIONAL UNION LOCAL 29, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 18,
+    "B_street_match": 1,
+    "C_unique_city_match": 14,
+    "D_unmapped_city_only": 32
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 1486,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 15
+  },
+  "json_gzip_bytes": 47728
+}

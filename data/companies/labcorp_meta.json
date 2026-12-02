@@ -1,0 +1,68 @@
+{
+  "slug": "labcorp",
+  "company": "Labcorp",
+  "unit_noun": "centers",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 2000,
+    "approx": true,
+    "label": "US patient service centers (2,000+)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000111/lh-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3487,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 38,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "UFCW",
+      15
+    ],
+    [
+      "Oregon Federation of Nurses and Health Professionals, Local 5017, American Federation of Teachers, AFL-CIO",
+      8
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "International Union of Painters and Allied Trades, District Council No. 77",
+      1
+    ],
+    [
+      "International Union of Painters and Allied Trades, District Council 77",
+      1
+    ],
+    [
+      "Oregon Federation of Nurses and Health Professionals, AFT, AFL-CIO",
+      1
+    ],
+    [
+      "Oregon Federation of Nurses and Health Professionals, Local 5017, AFT, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 6,
+    "A_coord_snap": 18,
+    "B_street_match": 5,
+    "D_unmapped_city_only": 9
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 3470,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 109035
+}

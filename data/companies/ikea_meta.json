@@ -1,0 +1,51 @@
+{
+  "slug": "ikea",
+  "company": "IKEA",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 97,
+    "approx": true,
+    "label": "US stores and plan-and-order points",
+    "as_of": "2026-11-01",
+    "source": "IKEA US",
+    "url": "https://www.ikea.com/us/en/stores/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 155,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 15,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "United Maintenance Technicians of Tejon",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 10
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 153,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 5780
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "dxc-technology",
+  "company": "DXC Technology",
+  "unit_noun": "centers",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 25,
+    "approx": true,
+    "label": "global delivery centers (25+)",
+    "as_of": "2026-01-01",
+    "source": "DXC Technology",
+    "url": "https://dxc.com/solutions/cybersecurity/digital-identity"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 33,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 35,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 27,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      19
+    ],
+    [
+      "KENTUCKY LABORERS DISTRICT COUNCIL",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "TRANSPORT WORKERS UNION OF AMERICA, AFL-CIO, LOCAL 527",
+      1
+    ],
+    [
+      "Transport Workers Union of America, AFL-CIO Local 527",
+      1
+    ],
+    [
+      "International Association of Mechinists and Aerospace Workers, AFL-CIO, Local Lodge 698",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "C_unique_city_match": 4,
+    "D_unmapped_city_only": 27
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 30,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2629
+}

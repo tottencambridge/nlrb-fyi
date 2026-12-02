@@ -1,0 +1,65 @@
+{
+  "slug": "tenet-healthcare",
+  "company": "Tenet Healthcare",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 741,
+    "label": "US hospitals, outpatient facilities, and surgery centers",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/70318/000007031826000012/thc-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 85,
+  "historical_unlisted_pins": 10,
+  "total_r_cases": 33,
+  "mapped_r_cases": 28,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "National Nurses United",
+      12
+    ],
+    [
+      "SEIU",
+      10
+    ],
+    [
+      "SOUTHERN REGION UNITED WORKERS",
+      2
+    ],
+    [
+      "1199SEIU/FLORIDA-UNITED HEALTH CARE WORKERS EAST",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "Pennsylvania Association of Staff Nurses and Allied Professionals",
+      1
+    ],
+    [
+      "Pennsylvania Association of Staff Nurses and Allied Professionals (PASNAP)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 23,
+    "A_coord_snap": 5,
+    "D_unmapped_city_only": 5
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 8,
+    "open:no_election": 83,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 4466
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "hca-healthcare",
+  "company": "HCA Healthcare",
+  "unit_noun": "sites",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 2789,
+    "approx": true,
+    "label": "hospitals and ambulatory sites of care (approx.)",
+    "as_of": "2026-03-31",
+    "source": "Q1 2026 Earnings Release EX-99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526174933/hca-ex99_1.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 759,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 11,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "National Nurses United",
+      4
+    ],
+    [
+      "1199SEIU UNITED HEALTHCARE WORKERS EAST",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 6,
+    "C2_campus_city_match": 1,
+    "D_unmapped_city_only": 3
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 755,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 21043
+}

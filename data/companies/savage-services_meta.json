@@ -1,0 +1,47 @@
+{
+  "slug": "savage-services",
+  "company": "Savage Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 200,
+    "approx": true,
+    "label": "supply chain and logistics locations (200+)",
+    "as_of": "2022-01-13",
+    "source": "Savage Services",
+    "url": "https://savageco.com/press-release/savage-appoints-amy-smedley-as-evp-general-counsel-and-corporate-secretary/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 33,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 14,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "USW (Steelworkers)",
+      4
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "A_coord_snap": 1,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 7
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 32,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2015
+}

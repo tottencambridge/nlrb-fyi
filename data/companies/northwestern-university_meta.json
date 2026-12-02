@@ -1,0 +1,64 @@
+{
+  "slug": "northwestern-university",
+  "company": "Northwestern University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 3,
+    "label": "primary campuses (Evanston, Chicago, Doha)",
+    "as_of": "2026-01-01",
+    "source": "Northwestern University",
+    "url": "https://www.northwestern.edu/global/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 60,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 12,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "Workers United (SEIU)",
+      4
+    ],
+    [
+      "Northwestern University Police Benevolent Association",
+      2
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "United Electrical, Radio and Machine Workers of America (UE) - Graduate Students United",
+      1
+    ],
+    [
+      "Illinois Council of Police",
+      1
+    ],
+    [
+      "UE Union/Northwestern University Postdoc Union (NUPU-UE)",
+      1
+    ],
+    [
+      "United Academics of Northwestern University, IFT-AFT, AAUP",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "C2_campus_city_match": 1,
+    "D_unmapped_city_only": 9
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 59,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1842
+}

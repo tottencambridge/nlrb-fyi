@@ -1,0 +1,69 @@
+{
+  "slug": "sta",
+  "company": "Student Transportation of America",
+  "unit_noun": "districts",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 375,
+    "approx": true,
+    "label": "North America school districts served (375+)",
+    "as_of": "2014-08-14",
+    "source": "Student Transportation of America",
+    "url": "https://ridesta.com/student-transportation-inc-mobile-app-puts-real-time-school-bus-information-in-the-palm-of-your-hand/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 9,
+  "total_r_cases": 63,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 42,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      25
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "FREIGHT, CONSTRUCTION, GENERAL DRIVERS, WAREHOUSEMEN & HELPERS LOCAL NO. 287",
+      1
+    ],
+    [
+      "INTERNATIONAL UNION OF JOURNEYMAN & ALLITED TRADES",
+      1
+    ],
+    [
+      "ATU",
+      1
+    ],
+    [
+      "International Brotherhood of Teamters Local 33 of New Hampshire",
+      1
+    ],
+    [
+      "Truck Drivers Local Union No. 449",
+      1
+    ],
+    [
+      "International Association of Sheet Metal, Air, Rail and Transportation Workers, Transportation Division (\"SMART-TD\")",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "A_coord_snap": 4,
+    "C_unique_city_match": 8,
+    "D_unmapped_city_only": 42
+  },
+  "pin_states": {
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 35,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 4002
+}

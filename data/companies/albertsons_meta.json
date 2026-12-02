@@ -1,0 +1,62 @@
+{
+  "slug": "albertsons",
+  "company": "Albertsons / Safeway",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 2244,
+    "label": "US retail stores across 22 banners",
+    "as_of": "2026-02-28",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4477,
+  "historical_unlisted_pins": 10,
+  "total_r_cases": 239,
+  "mapped_r_cases": 143,
+  "unmapped_r_cases": 96,
+  "union_breakdown": [
+    [
+      "UFCW",
+      80
+    ],
+    [
+      "Teamsters",
+      24
+    ],
+    [
+      "BCTGM",
+      6
+    ],
+    [
+      "Pharmacy Guild / IAMAW",
+      6
+    ],
+    [
+      "BAKERY, CONFECTIONERY, TOBACCO WORKERS, & GRAIN MILLERS LOCAL UNION 114",
+      1
+    ],
+    [
+      "School Transportation Employees Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 18,
+    "A_coord_snap": 72,
+    "B_street_match": 4,
+    "C2_campus_city_match": 21,
+    "C_unique_city_match": 28,
+    "D_unmapped_city_only": 96
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 7,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 4387,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 50,
+    "open:voted_yes": 39
+  },
+  "json_gzip_bytes": 134315
+}

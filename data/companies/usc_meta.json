@@ -1,0 +1,65 @@
+{
+  "slug": "usc",
+  "company": "University of Southern California / Keck Medicine",
+  "unit_noun": "sites",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 104,
+    "approx": true,
+    "label": "Southern California hospitals and clinics (4 hospitals, 100+ clinics)",
+    "as_of": "2026-01-01",
+    "source": "Keck Medicine of USC",
+    "url": "https://abilityjobs.com/keck-medicine-of-usc-2/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 69,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 55,
+  "mapped_r_cases": 48,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      25
+    ],
+    [
+      "National Union of Healthcare Workers [NUHW]",
+      7
+    ],
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "National Union of Healthcare Workers",
+      5
+    ],
+    [
+      "UAW",
+      4
+    ],
+    [
+      "National Nurses United",
+      1
+    ],
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 39,
+    "B_street_match": 1,
+    "D_unmapped_city_only": 7
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 61,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 3497
+}

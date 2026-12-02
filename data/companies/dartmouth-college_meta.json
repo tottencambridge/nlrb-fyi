@@ -1,0 +1,56 @@
+{
+  "slug": "dartmouth-college",
+  "company": "Dartmouth College",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 1,
+    "label": "primary campus in Hanover, New Hampshire",
+    "as_of": "2026-01-01",
+    "source": "Dartmouth College",
+    "url": "https://home.dartmouth.edu/about"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 23,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 11,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "Cohen Weiss & Simon LLP",
+      2
+    ],
+    [
+      "Student Workers Collective at Dartmouth",
+      2
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "Service Employee International Union Local 560",
+      1
+    ],
+    [
+      "Graduate Organized Laborers of Dartmouth-United Electrical, Radio and Machine Workers of America (UE)",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 1,
+    "D_unmapped_city_only": 9
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 22,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1070
+}

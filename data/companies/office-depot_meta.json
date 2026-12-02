@@ -1,0 +1,30 @@
+{
+  "slug": "office-depot",
+  "company": "Office Depot / OfficeMax",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 850,
+    "approx": true,
+    "label": "US retail stores (approx.)",
+    "as_of": "2025-09-27",
+    "source": "ODP Q3 2025 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/800240/000119312525266241/odp-20250927.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1964,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "open:no_election": 1963,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 65353
+}

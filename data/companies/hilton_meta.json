@@ -1,0 +1,68 @@
+{
+  "slug": "hilton",
+  "company": "Hilton Worldwide",
+  "unit_noun": "properties",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 9453,
+    "label": "properties worldwide",
+    "as_of": "2026-06-30",
+    "source": "Q2 2026 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000043/hlt-20260630.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8460,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 75,
+  "mapped_r_cases": 39,
+  "unmapped_r_cases": 36,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      12
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "RWDSU (UFCW)",
+      3
+    ],
+    [
+      "UNION OF NEEDLETRADES, INDUSTRIAL AND TEXTILE EMPLOYEES/HOTEL EMPLOYEES, RESTAURANT EMPLOYEES, LOCAL 9",
+      1
+    ],
+    [
+      "Workers United (SEIU)",
+      1
+    ],
+    [
+      "United Service Workers Union, Local 74, International Union of Journeymen and Allied Trades",
+      1
+    ],
+    [
+      "PIL II, L.P., and Crescent Hotels & Resorts, LLC, d/b/a Hilton Suites Magnificent Mile",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 16,
+    "B_street_match": 5,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 7,
+    "D_unmapped_city_only": 36
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "open:no_election": 8434,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 15
+  },
+  "json_gzip_bytes": 244503
+}

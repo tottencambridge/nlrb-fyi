@@ -1,0 +1,34 @@
+{
+  "slug": "national-audubon-society",
+  "company": "National Audubon Society",
+  "unit_noun": "centers",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 43,
+    "label": "Audubon centers and sanctuaries",
+    "as_of": "2026-01-01",
+    "source": "Initiative 20x20 / National Audubon Society",
+    "url": "https://initiative20x20.org/partners/national-audubon-society"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 64,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "CWA",
+      12
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_unmapped_city_only": 8
+  },
+  "pin_states": {
+    "open:no_election": 60,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 2664
+}

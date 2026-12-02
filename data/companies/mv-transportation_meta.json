@@ -1,0 +1,69 @@
+{
+  "slug": "mv-transportation",
+  "company": "MV Transportation",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 200,
+    "approx": true,
+    "label": "US transit locations (approx.)",
+    "as_of": "2026-10-01",
+    "source": "MV Transportation",
+    "url": "https://mvtransit.com/capabilities/school-transport/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 72,
+  "historical_unlisted_pins": 35,
+  "total_r_cases": 189,
+  "mapped_r_cases": 129,
+  "unmapped_r_cases": 60,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      62
+    ],
+    [
+      "ATU",
+      33
+    ],
+    [
+      "IAMAW (Machinists)",
+      7
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "WHOLESALE DELIVERY DRIVERS, GENERAL TRUCK DRIVERS, CHAUFFEURS, WAREHOUSE, SALES, INDUSTRIAL AND ALLI",
+      2
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "WHOLESALE DELIVERY DRIVERS, GENERAL TRUCK DRIVERS, CHAUFFEURS, WAREHOUSE, SALES, AND INDUSTRIAL ALL",
+      1
+    ],
+    [
+      "OFFICE & PROFESSIONAL EMPLOYEES INTERNATIONAL UNION, LOCAL 2",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 42,
+    "A_coord_snap": 26,
+    "B_street_match": 9,
+    "C_unique_city_match": 52,
+    "D_unmapped_city_only": 60
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 6,
+    "closed_or_unlisted:voted_yes": 29,
+    "open:no_election": 38,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 23
+  },
+  "json_gzip_bytes": 8226
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "new-seasons-market",
+  "company": "New Seasons Market",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 22,
+    "label": "Oregon and Washington grocery stores",
+    "as_of": "2026-11-27",
+    "source": "StoreLocators",
+    "url": "https://www.storelocators.com/store-lists/new_seasons_market"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 29,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "New Seasons Labor Union",
+      13
+    ],
+    [
+      "UFCW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 13,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "open:no_election": 17,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 1453
+}

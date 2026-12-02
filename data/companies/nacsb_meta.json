@@ -1,0 +1,56 @@
+{
+  "slug": "nacsb",
+  "company": "North America Central School Bus (Illinois Central)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 50,
+    "label": "North America school bus locations",
+    "as_of": "2026-01-01",
+    "source": "North America Central School Bus",
+    "url": "https://northamericacentral.com/about-nacsb/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 10,
+  "total_r_cases": 29,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "ATU",
+      4
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "A_coord_snap": 4,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_unmapped_city_only": 10
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 9,
+    "open:no_election": 23,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 2418
+}

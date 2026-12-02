@@ -1,0 +1,53 @@
+{
+  "slug": "clean-harbors",
+  "company": "Clean Harbors",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 900,
+    "approx": true,
+    "label": "North America service locations (approx.)",
+    "as_of": "2026-01-01",
+    "source": "Clean Harbors",
+    "url": "https://www.cleanharbors.com/about-us/history"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 91,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 22,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 11,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "International Union of Painters and Allied Trades",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "B_street_match": 1,
+    "C_unique_city_match": 3,
+    "D_unmapped_city_only": 11
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 87,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 4249
+}

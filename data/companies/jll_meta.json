@@ -1,0 +1,69 @@
+{
+  "slug": "jll",
+  "company": "JLL (Jones Lang LaSalle)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 300,
+    "approx": true,
+    "label": "corporate offices globally (nearly 300)",
+    "as_of": "2017-09-30",
+    "source": "JLL Newsroom",
+    "url": "https://www.jll.com/en-us/newsroom/jll-leaders-provide-insights-from-davos"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 183,
+  "historical_unlisted_pins": 37,
+  "total_r_cases": 108,
+  "mapped_r_cases": 66,
+  "unmapped_r_cases": 42,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      67
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "PLUMBERS & PIPEFITTERS LOCAL 74",
+      1
+    ],
+    [
+      "Jones Lang LaSalle, Inc.",
+      1
+    ],
+    [
+      "UTILITY WORKERS UNION OF AMERICA, LOCAL 369",
+      1
+    ],
+    [
+      "AREA TRADES COUNCIL",
+      1
+    ],
+    [
+      "Plumbers and Steamfitters Local 486 affiliated with United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 46,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 14,
+    "D_unmapped_city_only": 42
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 13,
+    "closed_or_unlisted:voted_yes": 24,
+    "open:no_election": 173,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 9964
+}

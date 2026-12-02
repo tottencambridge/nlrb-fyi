@@ -1,0 +1,45 @@
+{
+  "slug": "brightside-academy",
+  "company": "Brightside Academy",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 32,
+    "label": "Pennsylvania childcare and early education locations",
+    "as_of": "2026-11-19",
+    "source": "Brightside Academy",
+    "url": "https://brightsideacademy.com/child-care/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 47,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 17,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      15
+    ],
+    [
+      "DISTRICT COUNCIL 1707, AMERICAN FEDERATION OF STATE, COUNTY & MUNICIPAL EMPLOYEES, AFL-CIO",
+      2
+    ],
+    [
+      "Brightside Academy",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 6,
+    "D_unmapped_city_only": 3
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 41,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 2119
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "xpo",
+  "company": "XPO",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 592,
+    "label": "global freight locations",
+    "as_of": "2025-12-31",
+    "source": "2026 Proxy Statement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926040425/tm261502-1_def14a.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 513,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 32,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      25
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 10,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 7,
+    "D_unmapped_city_only": 8
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 497,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 17013
+}

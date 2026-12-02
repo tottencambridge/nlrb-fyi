@@ -1,0 +1,68 @@
+{
+  "slug": "sodexo",
+  "company": "Sodexo",
+  "unit_noun": "sites",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 13000,
+    "approx": true,
+    "label": "US and Canada client sites (approx.)",
+    "as_of": "2026-01-01",
+    "source": "Sodexo North America",
+    "url": "https://csrwire.com/press-release/students-leading-sustained-and-innovative-hunger-fighting-solutions-can-apply-for-10-000-from-the-sodexo-stop-hunger-foundation/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 132,
+  "historical_unlisted_pins": 38,
+  "total_r_cases": 150,
+  "mapped_r_cases": 53,
+  "unmapped_r_cases": 97,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      25
+    ],
+    [
+      "SEIU",
+      18
+    ],
+    [
+      "Workers United (SEIU)",
+      13
+    ],
+    [
+      "AFSCME",
+      13
+    ],
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "AMERICAN FEDERATION OF STATE AND COUNTY MUNICIPAL EMPLOYEES, COUNCIL 5, AFL-CIO",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 39,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 13,
+    "D_unmapped_city_only": 97
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 10,
+    "closed_or_unlisted:voted_yes": 28,
+    "open:no_election": 122,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 10137
+}

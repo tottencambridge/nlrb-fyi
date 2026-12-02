@@ -1,0 +1,35 @@
+{
+  "slug": "burlington",
+  "company": "Burlington",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 1100,
+    "approx": true,
+    "label": "US off-price retail stores (approx.)",
+    "as_of": "2026-01-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526116001/burl-20260131.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1694,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 1
+  },
+  "pin_states": {
+    "open:no_election": 1693,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 57207
+}

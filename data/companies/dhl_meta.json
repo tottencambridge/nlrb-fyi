@@ -1,0 +1,56 @@
+{
+  "slug": "dhl",
+  "company": "DHL",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 521,
+    "label": "US supply chain warehouses and offices",
+    "as_of": "2026-01-01",
+    "source": "DHL Supply Chain USA",
+    "url": "https://www.dhl.com/us-en/microsites/supply-chain/fulfillment-network/our-network/fulfillment-in-the-united-states-of-america.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 592,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 53,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 39,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 2,
+    "B_street_match": 1,
+    "C_unique_city_match": 3,
+    "D_unmapped_city_only": 39
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 587,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 19802
+}

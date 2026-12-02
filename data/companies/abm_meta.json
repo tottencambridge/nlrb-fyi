@@ -1,0 +1,67 @@
+{
+  "slug": "abm",
+  "company": "ABM Industries",
+  "unit_noun": "offices",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 350,
+    "approx": true,
+    "label": "offices in the US and internationally (350+)",
+    "as_of": "2024-02-28",
+    "source": "ABM Industries",
+    "url": "https://www.abm.com/news-events/abm-announces-leadership-appointments"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 446,
+  "historical_unlisted_pins": 30,
+  "total_r_cases": 87,
+  "mapped_r_cases": 49,
+  "unmapped_r_cases": 38,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      18
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "Levy Ratner, P.C.",
+      3
+    ],
+    [
+      "LIUNA (Laborers)",
+      2
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "Local 947 United Service Workers Union, International Union of Journeymen and Allied Trades",
+      2
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 32,
+    "C_unique_city_match": 17,
+    "D_unmapped_city_only": 38
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_yes": 22,
+    "open:no_election": 439,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 17434
+}

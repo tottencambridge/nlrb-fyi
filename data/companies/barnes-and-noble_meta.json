@@ -1,0 +1,49 @@
+{
+  "slug": "barnes-and-noble",
+  "company": "Barnes & Noble",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 745,
+    "approx": true,
+    "label": "US bookstores (745+)",
+    "as_of": "2026-11-18",
+    "source": "Barnes & Noble Press Release",
+    "url": "https://www.barnesandnobleinc.com/press-release/barnes-noble-open-new-bookstore-east-brunswick-nj/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1440,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 15,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "UFCW",
+      7
+    ],
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "LOCAL 116",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 5,
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_unmapped_city_only": 3
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 1430,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 46641
+}

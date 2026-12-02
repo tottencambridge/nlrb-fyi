@@ -1,0 +1,69 @@
+{
+  "slug": "pepsico",
+  "company": "PepsiCo / Pepsi Beverages",
+  "unit_noun": "plants",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 60,
+    "approx": true,
+    "label": "US bottling plants (60+)",
+    "as_of": "2026-05-12",
+    "source": "Manufacturing Digital",
+    "url": "https://manufacturingdigital.com/articles/pepsicos-manufacturing-footprint-farms-factories-people"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 449,
+  "historical_unlisted_pins": 24,
+  "total_r_cases": 135,
+  "mapped_r_cases": 74,
+  "unmapped_r_cases": 61,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      83
+    ],
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      5
+    ],
+    [
+      "General Drivers Warehousemen and Helpers Local Union No. 509",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Truck Drivers and Helpers Local 687",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 41,
+    "A_coord_snap": 12,
+    "C_unique_city_match": 21,
+    "D_unmapped_city_only": 61
+  },
+  "pin_states": {
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 17,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 424,
+    "open:voted_no_or_decert": 15,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 19092
+}

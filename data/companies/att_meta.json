@@ -1,0 +1,53 @@
+{
+  "slug": "att",
+  "company": "AT&T",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 5000,
+    "approx": true,
+    "label": "US retail stores (approx.)",
+    "as_of": "2026-01-01",
+    "source": "AT&T Store Locator",
+    "url": "https://www.att.com/stores/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6665,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 39,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 33,
+  "union_breakdown": [
+    [
+      "CWA",
+      6
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "International Alliance of Theatrical Stage Employees, Moving Picture Technicians, Artists and Allied Crafts of the United States, its Territories and Canada, AFL-CIO, CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 33
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 6662,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 203234
+}

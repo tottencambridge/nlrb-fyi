@@ -1,0 +1,67 @@
+{
+  "slug": "mount-sinai",
+  "company": "Mount Sinai Health System",
+  "unit_noun": "sites",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 407,
+    "approx": true,
+    "label": "New York hospitals and outpatient practices (7 hospitals, 400+ practices)",
+    "as_of": "2026-01-01",
+    "source": "Mount Sinai Health System",
+    "url": "https://www.mountsinai.org/about/facts"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 349,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 52,
+  "mapped_r_cases": 27,
+  "unmapped_r_cases": 25,
+  "union_breakdown": [
+    [
+      "1199SEIU United Healthcare Workers East",
+      15
+    ],
+    [
+      "New York State Nurses Association",
+      3
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "UAW",
+      3
+    ],
+    [
+      "1199SEIU UNITED HEALTHCARE WORKERS EAST",
+      2
+    ],
+    [
+      "Special and Superior Officers Benevolent Association",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Committee of Interns and Residents, Service Employees Union, Local 1957",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 21,
+    "C2_campus_city_match": 5,
+    "D_unmapped_city_only": 25
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 338,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 10946
+}

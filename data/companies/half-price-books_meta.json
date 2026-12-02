@@ -1,0 +1,39 @@
+{
+  "slug": "half-price-books",
+  "company": "Half Price Books",
+  "unit_noun": "stores",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 115,
+    "approx": true,
+    "label": "US bookstores (115+)",
+    "as_of": "2026-11-01",
+    "source": "Half Price Books",
+    "url": "https://www.hpb.com/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 145,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      15
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "A_coord_snap": 8,
+    "B_street_match": 1,
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 134,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 5327
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "naes",
+  "company": "NAES Corporation",
+  "unit_noun": "plants",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 150,
+    "approx": true,
+    "label": "North American power plants operated (150+)",
+    "as_of": "2026-01-01",
+    "source": "NAES Corporation",
+    "url": "https://www.naes.com/power-plant-operations-maintenance/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 16,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "IBEW",
+      7
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      5
+    ],
+    [
+      "Michigan State Utility Workers Council, an affiliate of the Utility Workers Union of America (UWUA), AFL-CIO and its Local 150",
+      1
+    ],
+    [
+      "International Brotherhood of Electrical Worker, Local No. 340",
+      1
+    ],
+    [
+      "Inlandboatmen's Union of the Pacific",
+      1
+    ],
+    [
+      "Utility Workers Union of America, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "C_unique_city_match": 1,
+    "D_unmapped_city_only": 8
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1347
+}

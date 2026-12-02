@@ -1,0 +1,66 @@
+{
+  "slug": "serco",
+  "company": "Serco Inc.",
+  "unit_noun": "sites",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 100,
+    "approx": true,
+    "label": "North America sites (100+)",
+    "as_of": "2026-01-01",
+    "source": "Serco North America",
+    "url": "https://www.serco.com/na/about-serco-north-america"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 53,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 36,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 27,
+  "union_breakdown": [
+    [
+      "PROFESSIONAL AIR TRAFFIC CONTROLLERS ORGANIZATION, INC. (PATCO)",
+      7
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION, AFL-CIO (NATCA)",
+      2
+    ],
+    [
+      "National Air Traffic Controllers Association, AFL-CIO (NATCA)",
+      2
+    ],
+    [
+      "National Air Traffic Controllers Association, Inc., AFL-CIO (NATCA)",
+      2
+    ],
+    [
+      "National Air Traffic Controllers Association AFL-CIO",
+      2
+    ],
+    [
+      "PROFESSIONAL AIR TRAFFIC CONTROLLERS ORGANIZATION, INC.",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 1,
+    "D_unmapped_city_only": 27
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 52,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3705
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "parsec",
+  "company": "Parsec",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 20,
+    "approx": true,
+    "label": "North America intermodal rail terminals (20+)",
+    "as_of": "2026-03-02",
+    "source": "Plant Closing Report",
+    "url": "https://www.plantclosing.report/closures/pcr-20260302-06"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 22,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 15,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Truck Drivers, Chauffeurs, Warehousemen & Helpers Union, Local 707, National Production Workers Union",
+      1
+    ],
+    [
+      "National Production Workers Union, Local 707",
+      1
+    ],
+    [
+      "Truck Drivers Local 707",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "A_coord_snap": 2,
+    "D_unmapped_city_only": 15
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 21,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1967
+}

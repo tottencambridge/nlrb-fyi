@@ -1,0 +1,43 @@
+{
+  "slug": "all-star-transportation",
+  "company": "All-Star Transportation",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 18,
+    "label": "Connecticut school bus terminals",
+    "as_of": "2026-01-01",
+    "source": "All-Star Transportation",
+    "url": "https://all-startransportation.com/services/student-transportation/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 21,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 12,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      13
+    ],
+    [
+      "UNITED PROFESSIONAL & SERVICE EMPLOYEES UNION, LOCAL 1222",
+      1
+    ],
+    [
+      "United Service Workers Union, Local 355, IUJAT",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 9,
+    "D_unmapped_city_only": 12
+  },
+  "pin_states": {
+    "open:no_election": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 1076
+}

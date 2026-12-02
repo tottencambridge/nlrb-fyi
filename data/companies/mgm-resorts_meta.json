@@ -1,0 +1,67 @@
+{
+  "slug": "mgm-resorts",
+  "company": "MGM Resorts International",
+  "unit_noun": "properties",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 31,
+    "label": "unique hotels and casinos worldwide",
+    "as_of": "2026-01-01",
+    "source": "MGM Resorts International",
+    "url": "https://www.mgmresorts.com/en.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 86,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 75,
+  "mapped_r_cases": 30,
+  "unmapped_r_cases": 45,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      17
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      11
+    ],
+    [
+      "UAW",
+      5
+    ],
+    [
+      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      4
+    ],
+    [
+      "International Alliance of Theatrical Stages Local 720",
+      3
+    ],
+    [
+      "UNITE HERE",
+      3
+    ],
+    [
+      "Southwest Regional Council of Carpenters, Local 1780, a/w United Brotherhood of Carpenters and Joiners of America",
+      2
+    ],
+    [
+      "Union Rights for Security Officers (URSO)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 13,
+    "A_coord_snap": 12,
+    "C_unique_city_match": 5,
+    "D_unmapped_city_only": 45
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 81,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 4762
+}

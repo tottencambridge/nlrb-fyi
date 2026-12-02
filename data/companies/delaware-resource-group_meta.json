@@ -1,0 +1,48 @@
+{
+  "slug": "delaware-resource-group",
+  "company": "Delaware Resource Group",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 40,
+    "approx": true,
+    "label": "locations worldwide (40+)",
+    "as_of": "2026-01-01",
+    "source": "Delaware Resource Group",
+    "url": "https://www.drgok.com/about-us"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 35,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 29,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      28
+    ],
+    [
+      "P-8A INTEGRATED TRAINING CENTER PROFESSIONALS",
+      1
+    ],
+    [
+      "Lowcountry Contract Instructor Pilots Association",
+      1
+    ],
+    [
+      "Marine Aircrew Group Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 6,
+    "D_unmapped_city_only": 29
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 1809
+}

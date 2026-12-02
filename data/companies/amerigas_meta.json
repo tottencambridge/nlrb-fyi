@@ -1,0 +1,57 @@
+{
+  "slug": "amerigas",
+  "company": "AmeriGas",
+  "unit_noun": "locations",
+  "built_at": "2026-12-01",
+  "denominator": {
+    "count": 1390,
+    "approx": true,
+    "label": "US retail propane locations (approx.)",
+    "as_of": "2025-09-30",
+    "source": "UGI / AmeriGas Offering Memorandum",
+    "url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000028/ex992-offeringmay112026.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 789,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 60,
+  "mapped_r_cases": 41,
+  "unmapped_r_cases": 19,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      23
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "IBEW",
+      3
+    ],
+    [
+      "INTERNATIONAL BROTHERHOOD OFTEAMSTERS LOCAL 769",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 12,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 24,
+    "D_unmapped_city_only": 19
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "open:no_election": 757,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 19
+  },
+  "json_gzip_bytes": 25262
+}
