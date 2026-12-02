@@ -3,20 +3,20 @@
   "total_r_cases": 54645,
   "chain_r_cases": 10456,
   "non_chain_r_cases": 44189,
-  "mapped_non_chain_r_cases": 42937,
-  "unmapped_non_chain_r_cases": 1252,
-  "non_chain_mapped_pct": 97.17,
-  "combined_mapped_r_cases": 53393,
-  "combined_mapped_pct": 97.71,
-  "workplace_count": 35624,
+  "mapped_non_chain_r_cases": 44132,
+  "unmapped_non_chain_r_cases": 57,
+  "non_chain_mapped_pct": 99.87,
+  "combined_mapped_r_cases": 54588,
+  "combined_mapped_pct": 99.9,
+  "workplace_count": 36658,
   "street_level_workplaces": 128,
   "pin_states": {
-    "no_tally": 17957,
-    "pending": 426,
-    "voted_no_or_decert": 6172,
-    "voted_yes": 11069
+    "no_tally": 18435,
+    "pending": 435,
+    "voted_no_or_decert": 6360,
+    "voted_yes": 11428
   },
-  "non_chain_wins_mapped": 12935,
+  "non_chain_wins_mapped": 13334,
   "non_chain_wins_total": 13353,
   "union_breakdown": [
     [
@@ -68,6 +68,6 @@
       316
     ]
   ],
-  "json_bytes": 10661120,
-  "json_gzip_bytes": 2485357
+  "json_bytes": 10741051,
+  "json_gzip_bytes": 2516797
 }

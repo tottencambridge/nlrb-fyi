@@ -2,7 +2,7 @@
   "slug": "united-rentals",
   "company": "United Rentals",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1768,
     "label": "rental locations (US, Canada, Europe, Australia)",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 1576,
   "historical_unlisted_pins": 3,
   "total_r_cases": 54,
-  "mapped_r_cases": 41,
-  "unmapped_r_cases": 13,
+  "mapped_r_cases": 54,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -31,14 +31,17 @@
     "A_coord_snap": 14,
     "B_street_match": 3,
     "C_unique_city_match": 21,
-    "D_unmapped_city_only": 13
+    "D_city_centroid_fallback": 13
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 1545,
     "open:voted_no_or_decert": 22,
     "open:voted_yes": 9
   },
-  "json_gzip_bytes": 48551
+  "json_gzip_bytes": 48602
 }

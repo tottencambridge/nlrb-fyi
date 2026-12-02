@@ -2,7 +2,7 @@
   "slug": "emerson-college",
   "company": "Emerson College",
   "unit_noun": "campuses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 3,
     "label": "campuses (Boston, Los Angeles, Netherlands)",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 12,
   "historical_unlisted_pins": 0,
   "total_r_cases": 19,
-  "mapped_r_cases": 18,
-  "unmapped_r_cases": 1,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
@@ -34,18 +34,19 @@
       1
     ],
     [
-      "Office & Professional Employees Int\u2019l Union, Local 153",
+      "OPEIU (Office & Professional)",
       1
     ]
   ],
   "match_tiers": {
     "A_coord_snap": 3,
     "C2_campus_city_match": 15,
-    "D_unmapped_city_only": 1
+    "D_city_centroid_fallback": 1
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "open:no_election": 10,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 1086
+  "json_gzip_bytes": 1066
 }

@@ -2,7 +2,7 @@
   "slug": "yale-university",
   "company": "Yale University",
   "unit_noun": "campuses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1,
     "label": "primary campus in New Haven, Connecticut",
@@ -14,15 +14,15 @@
   "overture_retail_pins": 64,
   "historical_unlisted_pins": 0,
   "total_r_cases": 14,
-  "mapped_r_cases": 0,
-  "unmapped_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UNITE HERE",
       10
     ],
     [
-      "INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       2
     ],
     [
@@ -31,10 +31,12 @@
     ]
   ],
   "match_tiers": {
-    "D_unmapped_city_only": 14
+    "D_city_centroid_fallback": 14
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
     "open:no_election": 64
   },
-  "json_gzip_bytes": 1564
+  "json_gzip_bytes": 1633
 }

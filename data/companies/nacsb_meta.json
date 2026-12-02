@@ -2,7 +2,7 @@
   "slug": "nacsb",
   "company": "North America Central School Bus (Illinois Central)",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 50,
     "label": "North America school bus locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 30,
   "historical_unlisted_pins": 12,
   "total_r_cases": 29,
-  "mapped_r_cases": 20,
-  "unmapped_r_cases": 9,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -43,14 +43,16 @@
     "A_coord_snap": 4,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 2,
-    "D_unmapped_city_only": 9
+    "D_city_centroid_fallback": 9
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 4,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 11,
     "open:no_election": 24,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 4
   },
-  "json_gzip_bytes": 2449
+  "json_gzip_bytes": 2490
 }

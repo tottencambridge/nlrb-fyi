@@ -2,7 +2,7 @@
   "slug": "lockheed-martin",
   "company": "Lockheed Martin",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 333,
     "label": "locations primarily in the US",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 114,
   "historical_unlisted_pins": 6,
   "total_r_cases": 63,
-  "mapped_r_cases": 13,
-  "unmapped_r_cases": 50,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -26,7 +26,7 @@
       2
     ],
     [
-      "INTERNATIONAL UNION, SECURITY, POLICE & FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       1
     ],
     [
@@ -49,14 +49,16 @@
   "match_tiers": {
     "A2_census_historical_pin": 9,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 50
+    "D_city_centroid_fallback": 50
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 14,
     "closed_or_unlisted:voted_no_or_decert": 5,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 110,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 5881
+  "json_gzip_bytes": 6221
 }

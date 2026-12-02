@@ -2,7 +2,7 @@
   "slug": "advance-auto",
   "company": "Advance Auto Parts",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4066,
     "label": "US company-operated stores",
@@ -35,5 +35,5 @@
     "open:no_election": 4900,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 135773
+  "json_gzip_bytes": 135774
 }

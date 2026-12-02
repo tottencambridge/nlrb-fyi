@@ -2,7 +2,7 @@
   "slug": "essentia-health",
   "company": "Essentia Health",
   "unit_noun": "facilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 94,
     "label": "hospitals and clinics (14 hospitals, 80 clinics)",
@@ -14,12 +14,12 @@
   "overture_retail_pins": 132,
   "historical_unlisted_pins": 0,
   "total_r_cases": 22,
-  "mapped_r_cases": 17,
-  "unmapped_r_cases": 5,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Minnesota Nurses Association",
-      9
+      10
     ],
     [
       "USW (Steelworkers)",
@@ -30,15 +30,11 @@
       2
     ],
     [
-      "NATIONAL ASSOCIATION OF GOVERNMENT EMPLOYEES",
+      "NAGE / IAEP",
       1
     ],
     [
-      "THE MINNESOTA NURSES ASSOCIATION",
-      1
-    ],
-    [
-      "INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       1
     ],
     [
@@ -48,18 +44,24 @@
     [
       "SEIU",
       1
+    ],
+    [
+      "UFCW",
+      1
     ]
   ],
   "match_tiers": {
     "A_coord_snap": 11,
     "C2_campus_city_match": 5,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 5
+    "D_city_centroid_fallback": 5
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
     "open:no_election": 121,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 10
   },
-  "json_gzip_bytes": 4033
+  "json_gzip_bytes": 3988
 }

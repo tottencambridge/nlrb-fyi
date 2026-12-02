@@ -2,7 +2,7 @@
   "slug": "first-student",
   "company": "First Student",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 545,
     "label": "US and Canada bus locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 491,
   "historical_unlisted_pins": 62,
   "total_r_cases": 733,
-  "mapped_r_cases": 504,
-  "unmapped_r_cases": 229,
+  "mapped_r_cases": 733,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -42,11 +42,11 @@
       5
     ],
     [
-      "LIUNA (Laborers)",
+      "AFT (Teachers)",
       4
     ],
     [
-      "SEIU",
+      "LIUNA (Laborers)",
       4
     ]
   ],
@@ -56,9 +56,12 @@
     "B_street_match": 7,
     "C2_campus_city_match": 20,
     "C_unique_city_match": 292,
-    "D_unmapped_city_only": 229
+    "D_city_centroid_fallback": 229
   },
   "pin_states": {
+    "city_approx:pending": 3,
+    "city_approx:voted_no_or_decert": 98,
+    "city_approx:voted_yes": 54,
     "closed_or_unlisted:voted_no_or_decert": 14,
     "closed_or_unlisted:voted_yes": 48,
     "open:no_election": 259,
@@ -66,5 +69,5 @@
     "open:voted_no_or_decert": 117,
     "open:voted_yes": 113
   },
-  "json_gzip_bytes": 31962
+  "json_gzip_bytes": 33370
 }

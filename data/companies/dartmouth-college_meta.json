@@ -2,7 +2,7 @@
   "slug": "dartmouth-college",
   "company": "Dartmouth College",
   "unit_noun": "campuses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1,
     "label": "primary campus in Hanover, New Hampshire",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 23,
   "historical_unlisted_pins": 1,
   "total_r_cases": 11,
-  "mapped_r_cases": 2,
-  "unmapped_r_cases": 9,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Cohen Weiss & Simon LLP",
@@ -34,7 +34,7 @@
       1
     ],
     [
-      "Graduate Organized Laborers of Dartmouth-United Electrical, Radio and Machine Workers of America (UE)",
+      "UE (United Electrical)",
       1
     ],
     [
@@ -45,12 +45,13 @@
   "match_tiers": {
     "A2_census_historical_pin": 1,
     "A_coord_snap": 1,
-    "D_unmapped_city_only": 9
+    "D_city_centroid_fallback": 9
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 22,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 1070
+  "json_gzip_bytes": 1111
 }

@@ -2,7 +2,7 @@
   "slug": "cvs",
   "company": "CVS",
   "unit_noun": "pharmacies",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 9000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 10853,
   "historical_unlisted_pins": 8,
   "total_r_cases": 83,
-  "mapped_r_cases": 69,
-  "unmapped_r_cases": 14,
+  "mapped_r_cases": 83,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -45,9 +45,12 @@
     "B_street_match": 1,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 10,
-    "D_unmapped_city_only": 14
+    "D_city_centroid_fallback": 14
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_no_or_decert": 5,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 10799,
@@ -55,5 +58,5 @@
     "open:voted_no_or_decert": 27,
     "open:voted_yes": 25
   },
-  "json_gzip_bytes": 304546
+  "json_gzip_bytes": 304580
 }

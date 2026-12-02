@@ -2,7 +2,7 @@
   "slug": "books-a-million",
   "company": "Books-A-Million",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 200,
     "approx": true,
@@ -30,5 +30,5 @@
     "open:no_election": 374,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 11907
+  "json_gzip_bytes": 11909
 }

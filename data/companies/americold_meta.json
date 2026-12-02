@@ -2,7 +2,7 @@
   "slug": "americold",
   "company": "Americold",
   "unit_noun": "warehouses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 224,
     "label": "temperature-controlled warehouses (global)",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 196,
   "historical_unlisted_pins": 7,
   "total_r_cases": 59,
-  "mapped_r_cases": 44,
-  "unmapped_r_cases": 15,
+  "mapped_r_cases": 59,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -47,14 +47,16 @@
     "A_coord_snap": 16,
     "C2_campus_city_match": 3,
     "C_unique_city_match": 17,
-    "D_unmapped_city_only": 15
+    "D_city_centroid_fallback": 15
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_no_or_decert": 4,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 171,
     "open:voted_no_or_decert": 12,
     "open:voted_yes": 13
   },
-  "json_gzip_bytes": 8183
+  "json_gzip_bytes": 8190
 }

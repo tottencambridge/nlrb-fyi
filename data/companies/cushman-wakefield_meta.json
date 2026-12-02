@@ -2,7 +2,7 @@
   "slug": "cushman-wakefield",
   "company": "Cushman & Wakefield",
   "unit_noun": "offices",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 205,
     "label": "Americas offices (372 globally)",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 209,
   "historical_unlisted_pins": 12,
   "total_r_cases": 26,
-  "mapped_r_cases": 20,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -31,9 +31,11 @@
     "A_coord_snap": 1,
     "C2_campus_city_match": 4,
     "C_unique_city_match": 3,
-    "D_unmapped_city_only": 6
+    "D_city_centroid_fallback": 6
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 9,
@@ -41,5 +43,5 @@
     "open:voted_no_or_decert": 5,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 8280
+  "json_gzip_bytes": 8276
 }

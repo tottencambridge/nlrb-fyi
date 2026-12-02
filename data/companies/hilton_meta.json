@@ -2,7 +2,7 @@
   "slug": "hilton",
   "company": "Hilton Worldwide",
   "unit_noun": "properties",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 9453,
     "label": "properties worldwide",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 8460,
   "historical_unlisted_pins": 5,
   "total_r_cases": 75,
-  "mapped_r_cases": 39,
-  "unmapped_r_cases": 36,
+  "mapped_r_cases": 75,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UNITE HERE",
@@ -55,13 +55,15 @@
     "A_coord_snap": 20,
     "C2_campus_city_match": 7,
     "C_unique_city_match": 7,
-    "D_unmapped_city_only": 36
+    "D_city_centroid_fallback": 36
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 7,
     "closed_or_unlisted:voted_no_or_decert": 5,
     "open:no_election": 8435,
     "open:voted_no_or_decert": 10,
     "open:voted_yes": 15
   },
-  "json_gzip_bytes": 244524
+  "json_gzip_bytes": 244817
 }

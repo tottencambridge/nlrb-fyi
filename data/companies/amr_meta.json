@@ -2,7 +2,7 @@
   "slug": "amr",
   "company": "American Medical Response (GMR)",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 914,
     "label": "US air and ground locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 414,
   "historical_unlisted_pins": 19,
   "total_r_cases": 158,
-  "mapped_r_cases": 84,
-  "unmapped_r_cases": 74,
+  "mapped_r_cases": 157,
+  "unmapped_r_cases": 1,
   "union_breakdown": [
     [
       "SEIU",
@@ -30,8 +30,12 @@
       6
     ],
     [
-      "International Association of EMT's and Paramedics (IAEP)",
-      4
+      "IAFF (Fire Fighters)",
+      5
+    ],
+    [
+      "NAGE / IAEP",
+      5
     ],
     [
       "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION (NEMSA OR NATIONAL EMS ASSOCIATION)",
@@ -44,10 +48,6 @@
     [
       "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION",
       2
-    ],
-    [
-      "NATIONAL EMERGENCY MEDICAL SERVICES ASSOCIATION (NEMSA)",
-      2
     ]
   ],
   "match_tiers": {
@@ -56,9 +56,12 @@
     "B_street_match": 4,
     "C2_campus_city_match": 7,
     "C_unique_city_match": 44,
-    "D_unmapped_city_only": 74
+    "D_city_centroid_fallback": 73,
+    "E_unmapped_no_city": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 19,
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 4,
     "closed_or_unlisted:voted_yes": 14,
@@ -67,5 +70,5 @@
     "open:voted_no_or_decert": 22,
     "open:voted_yes": 13
   },
-  "json_gzip_bytes": 18569
+  "json_gzip_bytes": 18873
 }

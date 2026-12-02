@@ -2,7 +2,7 @@
   "slug": "allied-universal",
   "company": "Allied Universal (AlliedBarton / G4S)",
   "unit_noun": "branches",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 350,
     "approx": true,
@@ -15,49 +15,52 @@
   "overture_retail_pins": 372,
   "historical_unlisted_pins": 119,
   "total_r_cases": 369,
-  "mapped_r_cases": 214,
-  "unmapped_r_cases": 155,
+  "mapped_r_cases": 369,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
-      38
+      "SPFPA (Security, Police & Fire)",
+      58
     ],
     [
       "United Security Officers of America, Local 821",
       15
     ],
     [
-      "Union Rights for Security Officers (URSO)",
-      11
+      "FCGOA (Contract Guards)",
+      14
+    ],
+    [
+      "UGSOA (Government Security)",
+      13
+    ],
+    [
+      "URSO (Security Officers)",
+      12
     ],
     [
       "LOCAL 642, SECURITY ALLIANCE OF FEDERATED EMPLOYEES UNION",
       8
     ],
     [
-      "Plant Protection Association National (PPAN)",
+      "LEOS-PBA (Law Enforcement Security)",
       7
     ],
     [
-      "Federal Contract Guards of America (FCGOA)",
-      6
-    ],
-    [
-      "Special and Superior Officers Benevolent Association",
-      4
-    ],
-    [
-      "Philadelphia Security Officers Union",
-      4
+      "Plant Protection Association National (PPAN)",
+      7
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 136,
     "A_coord_snap": 1,
     "C_unique_city_match": 77,
-    "D_unmapped_city_only": 155
+    "D_city_centroid_fallback": 155
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 43,
+    "city_approx:voted_yes": 31,
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 42,
     "closed_or_unlisted:voted_yes": 76,
@@ -66,5 +69,5 @@
     "open:voted_no_or_decert": 15,
     "open:voted_yes": 7
   },
-  "json_gzip_bytes": 24783
+  "json_gzip_bytes": 25071
 }

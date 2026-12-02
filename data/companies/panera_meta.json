@@ -2,7 +2,7 @@
   "slug": "panera",
   "company": "Panera Bread",
   "unit_noun": "bakery-cafes",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2100,
     "approx": true,
@@ -15,14 +15,16 @@
   "overture_retail_pins": 2789,
   "historical_unlisted_pins": 0,
   "total_r_cases": 8,
-  "mapped_r_cases": 0,
-  "unmapped_r_cases": 8,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 1,
   "union_breakdown": [],
   "match_tiers": {
-    "D_unmapped_city_only": 8
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
     "open:no_election": 2789
   },
-  "json_gzip_bytes": 83297
+  "json_gzip_bytes": 83362
 }

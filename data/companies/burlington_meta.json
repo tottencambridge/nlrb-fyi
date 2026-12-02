@@ -2,7 +2,7 @@
   "slug": "burlington",
   "company": "Burlington",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1100,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 1694,
   "historical_unlisted_pins": 0,
   "total_r_cases": 2,
-  "mapped_r_cases": 1,
-  "unmapped_r_cases": 1,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -25,11 +25,12 @@
   ],
   "match_tiers": {
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 1
+    "D_city_centroid_fallback": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
     "open:no_election": 1693,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 57207
+  "json_gzip_bytes": 57220
 }

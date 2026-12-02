@@ -2,7 +2,7 @@
   "slug": "securitas",
   "company": "Securitas / Paragon Systems",
   "unit_noun": "offices",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 228,
     "label": "US offices",
@@ -14,31 +14,27 @@
   "overture_retail_pins": 451,
   "historical_unlisted_pins": 71,
   "total_r_cases": 309,
-  "mapped_r_cases": 187,
-  "unmapped_r_cases": 122,
+  "mapped_r_cases": 306,
+  "unmapped_r_cases": 3,
   "union_breakdown": [
     [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
-      19
+      "UGSOA (Government Security)",
+      39
     ],
     [
-      "Union Rights for Security Officers (URSO)",
-      7
+      "SPFPA (Security, Police & Fire)",
+      30
     ],
     [
-      "Law Enforcement Officers Security Unions LEOSU-CA, LEOS-PBA",
-      6
+      "LEOS-PBA (Law Enforcement Security)",
+      24
     ],
     [
-      "United Federation LEOS-PBA Law Enforcement Officers Security & Police Benevolent Association",
-      6
+      "URSO (Security Officers)",
+      8
     ],
     [
       "Unlisted",
-      5
-    ],
-    [
-      "United Government Security Officers of America International Union (UGSOA)",
       5
     ],
     [
@@ -48,15 +44,23 @@
     [
       "Professional Security Personnel International Union of Hawaii",
       5
+    ],
+    [
+      "NLJSP (Justice & Security)",
+      3
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 95,
     "C2_campus_city_match": 3,
     "C_unique_city_match": 89,
-    "D_unmapped_city_only": 122
+    "D_city_centroid_fallback": 119,
+    "E_unmapped_no_city": 3
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 32,
+    "city_approx:voted_yes": 39,
     "closed_or_unlisted:voted_no_or_decert": 32,
     "closed_or_unlisted:voted_yes": 39,
     "open:no_election": 426,
@@ -64,5 +68,5 @@
     "open:voted_no_or_decert": 9,
     "open:voted_yes": 15
   },
-  "json_gzip_bytes": 23972
+  "json_gzip_bytes": 24469
 }

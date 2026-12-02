@@ -2,7 +2,7 @@
   "slug": "amentum",
   "company": "Amentum (URS / DynCorp)",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 317,
     "label": "leased and owned locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 21,
   "historical_unlisted_pins": 14,
   "total_r_cases": 158,
-  "mapped_r_cases": 28,
-  "unmapped_r_cases": 130,
+  "mapped_r_cases": 153,
+  "unmapped_r_cases": 5,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -53,14 +53,17 @@
   "match_tiers": {
     "A2_census_historical_pin": 15,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 130
+    "D_city_centroid_fallback": 125,
+    "E_unmapped_no_city": 5
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 29,
+    "city_approx:voted_yes": 53,
     "closed_or_unlisted:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_yes": 11,
     "open:no_election": 17,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 5719
+  "json_gzip_bytes": 6793
 }

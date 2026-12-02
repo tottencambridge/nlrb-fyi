@@ -2,7 +2,7 @@
   "slug": "ikea",
   "company": "IKEA",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 97,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 155,
   "historical_unlisted_pins": 2,
   "total_r_cases": 15,
-  "mapped_r_cases": 5,
-  "unmapped_r_cases": 10,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -39,13 +39,15 @@
     "A2_census_historical_pin": 2,
     "C2_campus_city_match": 2,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 10
+    "D_city_centroid_fallback": 10
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 6,
     "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 153,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 5780
+  "json_gzip_bytes": 5833
 }

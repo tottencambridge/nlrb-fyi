@@ -2,7 +2,7 @@
   "slug": "stanford-health-care",
   "company": "Stanford Health Care",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 60,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 54,
   "historical_unlisted_pins": 1,
   "total_r_cases": 14,
-  "mapped_r_cases": 10,
-  "unmapped_r_cases": 4,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
@@ -34,12 +34,14 @@
   "match_tiers": {
     "A2_census_historical_pin": 1,
     "A_coord_snap": 9,
-    "D_unmapped_city_only": 4
+    "D_city_centroid_fallback": 4
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 50,
     "open:voted_yes": 4
   },
-  "json_gzip_bytes": 2038
+  "json_gzip_bytes": 2026
 }

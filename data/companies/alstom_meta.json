@@ -2,7 +2,7 @@
   "slug": "alstom",
   "company": "Alstom (Bombardier Transportation)",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 63,
     "label": "manufacturing and engineering locations worldwide (Bombardier Transportation)",
@@ -14,9 +14,13 @@
   "overture_retail_pins": 80,
   "historical_unlisted_pins": 6,
   "total_r_cases": 45,
-  "mapped_r_cases": 34,
-  "unmapped_r_cases": 11,
+  "mapped_r_cases": 45,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
+    [
+      "SMART (Sheet Metal)",
+      12
+    ],
     [
       "American Train Dispatchers Association",
       6
@@ -26,19 +30,11 @@
       6
     ],
     [
-      "International Association of Sheet Metal, Air, Rail & Transportation Workers, AFL-CIO",
-      5
-    ],
-    [
       "IBEW",
       2
     ],
     [
-      "International Association of Sheet Metal, Air, Rail and Transportation Workers (SMART)",
-      2
-    ],
-    [
-      "(SMART) SHEET METAL, AIR, RAIL & TRANSPORTATION WORKERS AFL-CIO",
+      "UBC (Carpenters)",
       2
     ],
     [
@@ -48,20 +44,27 @@
     [
       "Brotherhood of Railroad Signalmen, AFL-CIO",
       2
+    ],
+    [
+      "SHEET METAL WORKERS' INTERNATIONAL ASSOCIATION LOCAL UNION NO. 170",
+      1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 19,
     "A_coord_snap": 9,
     "C_unique_city_match": 6,
-    "D_unmapped_city_only": 11
+    "D_city_centroid_fallback": 11
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_yes": 6,
     "open:no_election": 76,
     "open:pending": 1,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 4757
+  "json_gzip_bytes": 4618
 }

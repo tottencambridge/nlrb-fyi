@@ -2,7 +2,7 @@
   "slug": "georgetown-university",
   "company": "Georgetown University",
   "unit_noun": "campuses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4,
     "label": "campuses in Washington, D.C. (plus Qatar)",
@@ -14,33 +14,34 @@
   "overture_retail_pins": 46,
   "historical_unlisted_pins": 0,
   "total_r_cases": 11,
-  "mapped_r_cases": 4,
-  "unmapped_r_cases": 7,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
       2
     ],
     [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       2
     ],
     [
-      "Law Enforcement Officers Security Unions LEOSU-DC, LEOS-PBA",
+      "LEOS-PBA (Law Enforcement Security)",
       1
     ],
     [
-      "Office & Professional Employees International Union Local 153, AFL-CIO",
+      "OPEIU (Office & Professional)",
       1
     ]
   ],
   "match_tiers": {
     "A_coord_snap": 4,
-    "D_unmapped_city_only": 7
+    "D_city_centroid_fallback": 7
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "open:no_election": 44,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 1548
+  "json_gzip_bytes": 1504
 }

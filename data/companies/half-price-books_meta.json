@@ -2,7 +2,7 @@
   "slug": "half-price-books",
   "company": "Half Price Books",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 115,
     "approx": true,
@@ -34,5 +34,5 @@
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 10
   },
-  "json_gzip_bytes": 5327
+  "json_gzip_bytes": 5326
 }

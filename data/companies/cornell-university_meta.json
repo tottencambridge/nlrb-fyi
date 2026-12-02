@@ -2,7 +2,7 @@
   "slug": "cornell-university",
   "company": "Cornell University",
   "unit_noun": "campuses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4,
     "label": "campuses (Ithaca main campus and 3 satellite campuses)",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 85,
   "historical_unlisted_pins": 0,
   "total_r_cases": 15,
-  "mapped_r_cases": 2,
-  "unmapped_r_cases": 13,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -34,7 +34,7 @@
       1
     ],
     [
-      "United Electrical, Radio & Machine Workers of America (UE) - Graduate Students United",
+      "UE (United Electrical)",
       1
     ],
     [
@@ -44,11 +44,12 @@
   ],
   "match_tiers": {
     "C_unique_city_match": 2,
-    "D_unmapped_city_only": 13
+    "D_city_centroid_fallback": 13
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "open:no_election": 84,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 2630
+  "json_gzip_bytes": 2628
 }

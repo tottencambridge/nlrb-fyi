@@ -2,7 +2,7 @@
   "slug": "ups",
   "company": "UPS",
   "unit_noun": "facilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 1252,
   "historical_unlisted_pins": 17,
   "total_r_cases": 79,
-  "mapped_r_cases": 46,
-  "unmapped_r_cases": 33,
+  "mapped_r_cases": 79,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -40,14 +40,16 @@
     "A_coord_snap": 6,
     "C2_campus_city_match": 3,
     "C_unique_city_match": 19,
-    "D_unmapped_city_only": 33
+    "D_city_centroid_fallback": 33
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 25,
     "closed_or_unlisted:voted_no_or_decert": 11,
     "closed_or_unlisted:voted_yes": 6,
     "open:no_election": 1232,
     "open:voted_no_or_decert": 17,
     "open:voted_yes": 3
   },
-  "json_gzip_bytes": 41474
+  "json_gzip_bytes": 41619
 }

@@ -2,7 +2,7 @@
   "slug": "akima",
   "company": "Akima",
   "unit_noun": "companies",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 39,
     "label": "operating companies",
@@ -14,19 +14,19 @@
   "overture_retail_pins": 10,
   "historical_unlisted_pins": 2,
   "total_r_cases": 38,
-  "mapped_r_cases": 3,
-  "unmapped_r_cases": 35,
+  "mapped_r_cases": 38,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
       6
     ],
     [
-      "United Government Security Officers of America International Union, & Its Local 823 (UGSOA)",
-      3
+      "UGSOA (Government Security)",
+      5
     ],
     [
-      "United States Court Security Officers",
+      "USCSO (Court Security)",
       3
     ],
     [
@@ -34,7 +34,7 @@
       2
     ],
     [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       2
     ],
     [
@@ -46,19 +46,22 @@
       1
     ],
     [
-      "International Union, United Government Security Officers of America and its Local 290",
+      "Federal Contractors United of Puerto Rico (FCUPR)",
       1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 2,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 35
+    "D_city_centroid_fallback": 35
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 14,
     "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 9,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 1838
+  "json_gzip_bytes": 2164
 }

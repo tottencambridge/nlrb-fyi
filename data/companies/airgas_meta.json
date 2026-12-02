@@ -2,7 +2,7 @@
   "slug": "airgas",
   "company": "Airgas",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1400,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 1242,
   "historical_unlisted_pins": 13,
   "total_r_cases": 106,
-  "mapped_r_cases": 86,
-  "unmapped_r_cases": 20,
+  "mapped_r_cases": 106,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -31,7 +31,7 @@
       1
     ],
     [
-      "International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmiths, Forgers and Helpers, AFL-CIO/CLC, Local 627",
+      "Boilermakers",
       1
     ]
   ],
@@ -41,9 +41,11 @@
     "B_street_match": 1,
     "C2_campus_city_match": 4,
     "C_unique_city_match": 30,
-    "D_unmapped_city_only": 20
+    "D_city_centroid_fallback": 20
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 4,
     "closed_or_unlisted:voted_no_or_decert": 6,
     "closed_or_unlisted:voted_yes": 7,
     "open:no_election": 1193,
@@ -51,5 +53,5 @@
     "open:voted_no_or_decert": 35,
     "open:voted_yes": 13
   },
-  "json_gzip_bytes": 41539
+  "json_gzip_bytes": 41495
 }

@@ -2,7 +2,7 @@
   "slug": "savage-services",
   "company": "Savage Services",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 200,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 33,
   "historical_unlisted_pins": 4,
   "total_r_cases": 14,
-  "mapped_r_cases": 8,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -35,13 +35,15 @@
     "A2_census_historical_pin": 6,
     "A_coord_snap": 1,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 6
+    "D_city_centroid_fallback": 6
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 32,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 2046
+  "json_gzip_bytes": 2032
 }

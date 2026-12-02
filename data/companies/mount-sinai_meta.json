@@ -2,7 +2,7 @@
   "slug": "mount-sinai",
   "company": "Mount Sinai Health System",
   "unit_noun": "sites",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 407,
     "approx": true,
@@ -15,31 +15,27 @@
   "overture_retail_pins": 349,
   "historical_unlisted_pins": 2,
   "total_r_cases": 52,
-  "mapped_r_cases": 28,
-  "unmapped_r_cases": 24,
+  "mapped_r_cases": 52,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
-      "1199SEIU United Healthcare Workers East",
-      15
+      "1199SEIU",
+      19
     ],
     [
       "New York State Nurses Association",
-      3
-    ],
-    [
-      "SEIU",
-      3
+      4
     ],
     [
       "UAW",
       3
     ],
     [
-      "1199SEIU UNITED HEALTHCARE WORKERS EAST",
+      "Special and Superior Officers Benevolent Association",
       2
     ],
     [
-      "Special and Superior Officers Benevolent Association",
+      "SEIU",
       2
     ],
     [
@@ -49,20 +45,27 @@
     [
       "Committee of Interns and Residents, Service Employees Union, Local 1957",
       1
+    ],
+    [
+      "Alphabet Plaza LLC a/k/a The Adele Building",
+      1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 2,
     "A_coord_snap": 23,
     "C2_campus_city_match": 3,
-    "D_unmapped_city_only": 24
+    "D_city_centroid_fallback": 24
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 337,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 11
   },
-  "json_gzip_bytes": 10962
+  "json_gzip_bytes": 10931
 }

@@ -2,7 +2,7 @@
   "slug": "usc",
   "company": "University of Southern California / Keck Medicine",
   "unit_noun": "sites",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 104,
     "approx": true,
@@ -15,23 +15,15 @@
   "overture_retail_pins": 69,
   "historical_unlisted_pins": 5,
   "total_r_cases": 55,
-  "mapped_r_cases": 49,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 55,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "National Union of Healthcare Workers (NUHW)",
-      25
-    ],
-    [
-      "National Union of Healthcare Workers [NUHW]",
-      7
+      37
     ],
     [
       "SEIU",
-      5
-    ],
-    [
-      "National Union of Healthcare Workers",
       5
     ],
     [
@@ -43,7 +35,7 @@
       1
     ],
     [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
+      "SPFPA (Security, Police & Fire)",
       1
     ]
   ],
@@ -51,9 +43,10 @@
     "A2_census_historical_pin": 8,
     "A_coord_snap": 40,
     "B_street_match": 1,
-    "D_unmapped_city_only": 6
+    "D_city_centroid_fallback": 6
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 60,
@@ -61,5 +54,5 @@
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 7
   },
-  "json_gzip_bytes": 3548
+  "json_gzip_bytes": 3453
 }

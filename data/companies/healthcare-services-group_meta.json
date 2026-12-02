@@ -2,7 +2,7 @@
   "slug": "healthcare-services-group",
   "company": "Healthcare Services Group",
   "unit_noun": "facilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2300,
     "approx": true,
@@ -15,12 +15,16 @@
   "overture_retail_pins": 6,
   "historical_unlisted_pins": 63,
   "total_r_cases": 133,
-  "mapped_r_cases": 80,
-  "unmapped_r_cases": 53,
+  "mapped_r_cases": 133,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
-      61
+      53
+    ],
+    [
+      "1199SEIU",
+      17
     ],
     [
       "UFCW",
@@ -31,15 +35,7 @@
       6
     ],
     [
-      "1199SEIU United Healthcare Workers East",
-      4
-    ],
-    [
       "USW (Steelworkers)",
-      3
-    ],
-    [
-      "1199SEIU UNITED HEALTHCARE WORKERS EAST",
       3
     ],
     [
@@ -49,18 +45,24 @@
     [
       "HEALTHCARE SERVICES GROUP, INC.",
       1
+    ],
+    [
+      "District 1199C",
+      1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 67,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 53
+    "D_city_centroid_fallback": 53
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 27,
+    "city_approx:voted_yes": 17,
     "closed_or_unlisted:voted_no_or_decert": 13,
     "closed_or_unlisted:voted_yes": 50,
     "open:no_election": 4,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 5795
+  "json_gzip_bytes": 6118
 }

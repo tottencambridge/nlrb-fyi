@@ -2,7 +2,7 @@
   "slug": "delaware-resource-group",
   "company": "Delaware Resource Group",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 40,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 2,
   "historical_unlisted_pins": 7,
   "total_r_cases": 35,
-  "mapped_r_cases": 7,
-  "unmapped_r_cases": 28,
+  "mapped_r_cases": 35,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -37,12 +37,14 @@
   ],
   "match_tiers": {
     "A2_census_historical_pin": 7,
-    "D_unmapped_city_only": 28
+    "D_city_centroid_fallback": 28
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 24,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 5,
     "open:no_election": 2
   },
-  "json_gzip_bytes": 1825
+  "json_gzip_bytes": 2123
 }

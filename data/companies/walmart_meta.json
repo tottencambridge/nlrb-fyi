@@ -2,7 +2,7 @@
   "slug": "walmart",
   "company": "Walmart",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4611,
     "label": "US Walmart stores",
@@ -14,18 +14,19 @@
   "overture_retail_pins": 5600,
   "historical_unlisted_pins": 1,
   "total_r_cases": 6,
-  "mapped_r_cases": 3,
-  "unmapped_r_cases": 3,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
   "union_breakdown": [],
   "match_tiers": {
     "A2_census_historical_pin": 1,
     "A_coord_snap": 2,
-    "D_unmapped_city_only": 3
+    "D_city_centroid_fallback": 3
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "open:no_election": 5598,
     "open:voted_no_or_decert": 2
   },
-  "json_gzip_bytes": 172439
+  "json_gzip_bytes": 172431
 }

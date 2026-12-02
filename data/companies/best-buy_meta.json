@@ -2,7 +2,7 @@
   "slug": "best-buy",
   "company": "Best Buy",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 926,
     "label": "US domestic retail stores",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 1570,
   "historical_unlisted_pins": 0,
   "total_r_cases": 3,
-  "mapped_r_cases": 1,
-  "unmapped_r_cases": 2,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "LIUNA (Laborers)",
@@ -24,11 +24,12 @@
   ],
   "match_tiers": {
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 2
+    "D_city_centroid_fallback": 2
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
     "open:no_election": 1569,
     "open:pending": 1
   },
-  "json_gzip_bytes": 51380
+  "json_gzip_bytes": 51419
 }

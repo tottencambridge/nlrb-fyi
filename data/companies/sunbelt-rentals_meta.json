@@ -2,7 +2,7 @@
   "slug": "sunbelt-rentals",
   "company": "Sunbelt Rentals",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1600,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 1387,
   "historical_unlisted_pins": 2,
   "total_r_cases": 69,
-  "mapped_r_cases": 59,
-  "unmapped_r_cases": 10,
+  "mapped_r_cases": 69,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -27,7 +27,7 @@
       1
     ],
     [
-      "United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada, Local 74, AFL-CIO",
+      "UA (Plumbers & Pipefitters)",
       1
     ],
     [
@@ -41,13 +41,16 @@
     "B_street_match": 1,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 25,
-    "D_unmapped_city_only": 10
+    "D_city_centroid_fallback": 10
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 1346,
     "open:voted_no_or_decert": 15,
     "open:voted_yes": 26
   },
-  "json_gzip_bytes": 44097
+  "json_gzip_bytes": 44035
 }

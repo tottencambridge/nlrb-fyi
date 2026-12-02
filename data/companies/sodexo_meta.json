@@ -2,7 +2,7 @@
   "slug": "sodexo",
   "company": "Sodexo",
   "unit_noun": "sites",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 13000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 132,
   "historical_unlisted_pins": 43,
   "total_r_cases": 150,
-  "mapped_r_cases": 60,
-  "unmapped_r_cases": 90,
+  "mapped_r_cases": 150,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UNITE HERE",
@@ -43,26 +43,28 @@
       5
     ],
     [
-      "IUOE (Operating Engineers)",
+      "National Union of Healthcare Workers (NUHW)",
       4
     ],
     [
-      "AMERICAN FEDERATION OF STATE AND COUNTY MUNICIPAL EMPLOYEES, COUNCIL 5, AFL-CIO",
-      2
+      "IUOE (Operating Engineers)",
+      4
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 46,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 90
+    "D_city_centroid_fallback": 90
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 35,
+    "city_approx:voted_yes": 34,
     "closed_or_unlisted:voted_no_or_decert": 11,
     "closed_or_unlisted:voted_yes": 32,
     "open:no_election": 122,
     "open:voted_no_or_decert": 3,
     "open:voted_yes": 7
   },
-  "json_gzip_bytes": 10280
+  "json_gzip_bytes": 10999
 }

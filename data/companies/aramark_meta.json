@@ -2,7 +2,7 @@
   "slug": "aramark",
   "company": "Aramark",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 80000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 386,
   "historical_unlisted_pins": 25,
   "total_r_cases": 141,
-  "mapped_r_cases": 51,
-  "unmapped_r_cases": 90,
+  "mapped_r_cases": 141,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -43,21 +43,23 @@
       3
     ],
     [
-      "UFCW",
+      "OPEIU (Office & Professional)",
       3
     ],
     [
-      "AFSCME",
-      2
+      "UFCW",
+      3
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 28,
     "A_coord_snap": 2,
     "C_unique_city_match": 21,
-    "D_unmapped_city_only": 90
+    "D_city_centroid_fallback": 90
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 37,
+    "city_approx:voted_yes": 28,
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 8,
     "closed_or_unlisted:voted_yes": 16,
@@ -65,5 +67,5 @@
     "open:voted_no_or_decert": 11,
     "open:voted_yes": 3
   },
-  "json_gzip_bytes": 16903
+  "json_gzip_bytes": 17684
 }

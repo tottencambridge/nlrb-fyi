@@ -2,7 +2,7 @@
   "slug": "sherwin-williams",
   "company": "Sherwin-Williams",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4700,
     "approx": true,
@@ -15,16 +15,16 @@
   "overture_retail_pins": 5185,
   "historical_unlisted_pins": 3,
   "total_r_cases": 13,
-  "mapped_r_cases": 10,
-  "unmapped_r_cases": 3,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
-      "INTERNATIONAL UNION OF PAINTERS & ALLIED TRADES DISTRICT COUNCIL 36",
-      1
+      "IUPAT (Painters)",
+      2
     ],
     [
-      "INTERNATIONAL BROTHERHOOD OF PAINTERS AND ALLIED TRADES, DISTRICT COUNCIL 88, LOCAL UNION 848",
-      1
+      "Boilermakers",
+      2
     ],
     [
       "Laborers Local Union No. 681",
@@ -32,14 +32,6 @@
     ],
     [
       "International Union of Painters & Allied Trade, Local 1961",
-      1
-    ],
-    [
-      "International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmith, Forgers and Helpers",
-      1
-    ],
-    [
-      "International Brotherhood of Boilermakers Iron Ship Builders Blacksmith Forgers and Helpers",
       1
     ],
     [
@@ -52,14 +44,15 @@
     "A_coord_snap": 4,
     "B_street_match": 1,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 3
+    "D_city_centroid_fallback": 3
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 5181,
     "open:voted_no_or_decert": 3,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 149076
+  "json_gzip_bytes": 148875
 }

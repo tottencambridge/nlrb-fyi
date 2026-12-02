@@ -2,7 +2,7 @@
   "slug": "dxc-technology",
   "company": "DXC Technology",
   "unit_noun": "centers",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 25,
     "approx": true,
@@ -15,12 +15,16 @@
   "overture_retail_pins": 33,
   "historical_unlisted_pins": 4,
   "total_r_cases": 35,
-  "mapped_r_cases": 8,
-  "unmapped_r_cases": 27,
+  "mapped_r_cases": 35,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
       19
+    ],
+    [
+      "TWU (Transport Workers)",
+      2
     ],
     [
       "KENTUCKY LABORERS DISTRICT COUNCIL",
@@ -39,14 +43,6 @@
       1
     ],
     [
-      "TRANSPORT WORKERS UNION OF AMERICA, AFL-CIO, LOCAL 527",
-      1
-    ],
-    [
-      "Transport Workers Union of America, AFL-CIO Local 527",
-      1
-    ],
-    [
       "International Association of Mechinists and Aerospace Workers, AFL-CIO, Local Lodge 698",
       1
     ]
@@ -54,13 +50,15 @@
   "match_tiers": {
     "A2_census_historical_pin": 4,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 27
+    "D_city_centroid_fallback": 27
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 15,
     "closed_or_unlisted:voted_yes": 4,
     "open:no_election": 30,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 2629
+  "json_gzip_bytes": 2936
 }

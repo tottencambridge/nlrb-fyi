@@ -2,7 +2,7 @@
   "slug": "blue-bottle",
   "company": "Blue Bottle Coffee",
   "unit_noun": "cafes",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 75,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 99,
   "historical_unlisted_pins": 0,
   "total_r_cases": 5,
-  "mapped_r_cases": 1,
-  "unmapped_r_cases": 4,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Blue Bottle Independent Union (B.B.I.U.)",
@@ -33,11 +33,13 @@
   ],
   "match_tiers": {
     "A_coord_snap": 1,
-    "D_unmapped_city_only": 4
+    "D_city_centroid_fallback": 4
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_yes": 1,
     "open:no_election": 98,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 3127
+  "json_gzip_bytes": 3141
 }

@@ -2,7 +2,7 @@
   "slug": "all-star-transportation",
   "company": "All-Star Transportation",
   "unit_noun": "terminals",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 18,
     "label": "Connecticut school bus terminals",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 6,
   "historical_unlisted_pins": 0,
   "total_r_cases": 21,
-  "mapped_r_cases": 9,
-  "unmapped_r_cases": 12,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -32,12 +32,14 @@
   ],
   "match_tiers": {
     "C_unique_city_match": 9,
-    "D_unmapped_city_only": 12
+    "D_city_centroid_fallback": 12
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 8,
     "open:no_election": 1,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 4
   },
-  "json_gzip_bytes": 1076
+  "json_gzip_bytes": 1160
 }

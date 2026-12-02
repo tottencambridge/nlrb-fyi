@@ -2,7 +2,7 @@
   "slug": "commonspirit",
   "company": "CommonSpirit / Dignity Health",
   "unit_noun": "care sites",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2600,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 417,
   "historical_unlisted_pins": 15,
   "total_r_cases": 160,
-  "mapped_r_cases": 117,
-  "unmapped_r_cases": 43,
+  "mapped_r_cases": 160,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
@@ -31,15 +31,15 @@
       7
     ],
     [
+      "IFPTE (Professional & Technical)",
+      2
+    ],
+    [
       "National Union of Healthcare Workers (NUHW)",
       2
     ],
     [
       "Service Employee International Union UNITED HEALTHCARE WORKERS",
-      1
-    ],
-    [
-      "Engineers and Scientists of California, Local 20 IFPTE, AFL-CIO/CLC",
       1
     ],
     [
@@ -57,14 +57,17 @@
     "B_street_match": 1,
     "C2_campus_city_match": 2,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 43
+    "D_city_centroid_fallback": 43
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 12,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 14,
     "open:no_election": 378,
     "open:voted_no_or_decert": 3,
     "open:voted_yes": 36
   },
-  "json_gzip_bytes": 15603
+  "json_gzip_bytes": 15593
 }

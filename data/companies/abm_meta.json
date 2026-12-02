@@ -2,7 +2,7 @@
   "slug": "abm",
   "company": "ABM Industries",
   "unit_noun": "offices",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 350,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 446,
   "historical_unlisted_pins": 35,
   "total_r_cases": 87,
-  "mapped_r_cases": 52,
-  "unmapped_r_cases": 35,
+  "mapped_r_cases": 87,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -54,14 +54,16 @@
   "match_tiers": {
     "A2_census_historical_pin": 37,
     "C_unique_city_match": 15,
-    "D_unmapped_city_only": 35
+    "D_city_centroid_fallback": 35
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 8,
     "closed_or_unlisted:voted_no_or_decert": 11,
     "closed_or_unlisted:voted_yes": 24,
     "open:no_election": 440,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 4
   },
-  "json_gzip_bytes": 17458
+  "json_gzip_bytes": 17596
 }

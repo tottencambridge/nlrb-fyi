@@ -2,7 +2,7 @@
   "slug": "akal-security",
   "company": "Akal Security",
   "unit_noun": "courthouses",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 112,
     "label": "federal courthouses protected across 12 states",
@@ -14,28 +14,20 @@
   "overture_retail_pins": 7,
   "historical_unlisted_pins": 9,
   "total_r_cases": 85,
-  "mapped_r_cases": 14,
-  "unmapped_r_cases": 71,
+  "mapped_r_cases": 84,
+  "unmapped_r_cases": 1,
   "union_breakdown": [
     [
-      "UNITED STATES COURT SECURITY OFFICERS",
-      7
+      "USCSO (Court Security)",
+      14
     ],
     [
-      "United States Court Security Officers",
-      7
+      "UGSOA (Government Security)",
+      2
     ],
     [
-      "UGSOA, LOCAL 171",
-      1
-    ],
-    [
-      "INTERNATIONAL UNION, UNITED GOVERNMENT SECURITY OFFICERS OF AMERICA",
-      1
-    ],
-    [
-      "INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA",
-      1
+      "SPFPA (Security, Police & Fire)",
+      2
     ],
     [
       "THE EASTERN ARKANSAS COURT SECURITY OFFICERS ASSOCIATION",
@@ -46,21 +38,32 @@
       1
     ],
     [
-      "United Federation LEOS-PBA Hawaii, Guam, Saipan & American Samoa, and United Federation LEOS-PBA Law Enforcement Officers Security & Police Benevolent Assn.",
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ],
+    [
+      "CSO/SSO National",
+      1
+    ],
+    [
+      "Buffalo Detention Officers Union",
       1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 9,
     "C_unique_city_match": 5,
-    "D_unmapped_city_only": 71
+    "D_city_centroid_fallback": 70,
+    "E_unmapped_no_city": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 33,
+    "city_approx:voted_yes": 13,
     "closed_or_unlisted:voted_no_or_decert": 5,
     "closed_or_unlisted:voted_yes": 4,
     "open:no_election": 4,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 2774
+  "json_gzip_bytes": 3373
 }

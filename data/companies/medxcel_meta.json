@@ -2,7 +2,7 @@
   "slug": "medxcel",
   "company": "Medxcel Facilities Management",
   "unit_noun": "hospitals",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 160,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 4,
   "historical_unlisted_pins": 9,
   "total_r_cases": 11,
-  "mapped_r_cases": 10,
-  "unmapped_r_cases": 1,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IUOE (Operating Engineers)",
@@ -25,12 +25,13 @@
   ],
   "match_tiers": {
     "A2_census_historical_pin": 10,
-    "D_unmapped_city_only": 1
+    "D_city_centroid_fallback": 1
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 7,
     "open:no_election": 4
   },
-  "json_gzip_bytes": 996
+  "json_gzip_bytes": 977
 }

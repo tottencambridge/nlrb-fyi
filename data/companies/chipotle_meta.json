@@ -2,7 +2,7 @@
   "slug": "chipotle",
   "company": "Chipotle",
   "unit_noun": "restaurants",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 3938,
     "label": "US company-owned restaurants",
@@ -31,5 +31,5 @@
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 130143
+  "json_gzip_bytes": 130146
 }

@@ -2,7 +2,7 @@
   "slug": "trinity-health",
   "company": "Trinity Health",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 193,
     "label": "US hospitals and continuing care locations",
@@ -14,23 +14,19 @@
   "overture_retail_pins": 403,
   "historical_unlisted_pins": 1,
   "total_r_cases": 9,
-  "mapped_r_cases": 3,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
       2
     ],
     [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
       "AFSCME",
-      1
-    ],
-    [
-      "International Union, Security, Police, and Fire Professionals of America (SPFPA)",
-      1
-    ],
-    [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
       1
     ]
   ],
@@ -38,12 +34,14 @@
     "A2_census_historical_pin": 1,
     "A_coord_snap": 1,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 6
+    "D_city_centroid_fallback": 6
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 401,
     "open:voted_no_or_decert": 2
   },
-  "json_gzip_bytes": 11111
+  "json_gzip_bytes": 11086
 }

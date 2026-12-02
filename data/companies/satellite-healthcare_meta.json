@@ -2,7 +2,7 @@
   "slug": "satellite-healthcare",
   "company": "Satellite Healthcare",
   "unit_noun": "centers",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 90,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 88,
   "historical_unlisted_pins": 1,
   "total_r_cases": 23,
-  "mapped_r_cases": 20,
-  "unmapped_r_cases": 3,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
@@ -27,14 +27,16 @@
     "A2_census_historical_pin": 2,
     "A_coord_snap": 14,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 3
+    "D_city_centroid_fallback": 3
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 72,
     "open:pending": 1,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 14
   },
-  "json_gzip_bytes": 3576
+  "json_gzip_bytes": 3562
 }

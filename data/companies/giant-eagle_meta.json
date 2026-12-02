@@ -2,7 +2,7 @@
   "slug": "giant-eagle",
   "company": "Giant Eagle",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 215,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 439,
   "historical_unlisted_pins": 0,
   "total_r_cases": 6,
-  "mapped_r_cases": 2,
-  "unmapped_r_cases": 4,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -26,11 +26,12 @@
   "match_tiers": {
     "C2_campus_city_match": 1,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 4
+    "D_city_centroid_fallback": 4
   },
   "pin_states": {
+    "city_approx:voted_yes": 1,
     "open:no_election": 437,
     "open:voted_no_or_decert": 2
   },
-  "json_gzip_bytes": 11245
+  "json_gzip_bytes": 11215
 }

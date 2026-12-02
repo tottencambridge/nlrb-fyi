@@ -2,7 +2,7 @@
   "slug": "legends-global",
   "company": "Legends Global (ASM Global / SMG)",
   "unit_noun": "venues",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 350,
     "approx": true,
@@ -15,12 +15,16 @@
   "overture_retail_pins": 4,
   "historical_unlisted_pins": 4,
   "total_r_cases": 18,
-  "mapped_r_cases": 7,
-  "unmapped_r_cases": 11,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
       4
+    ],
+    [
+      "IATSE (Stage Employees)",
+      3
     ],
     [
       "IUOE (Operating Engineers)",
@@ -29,28 +33,18 @@
     [
       "SEIU",
       2
-    ],
-    [
-      "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES AND MOVING PICTURE TECHNICIANS, ARTISTS AND ALLIED CRAFTS OF THE UNITED STATES AND CANADA, AFL-CIO, CLC (IATSE), LOCAL UNION NO. 12",
-      1
-    ],
-    [
-      "Treasurers & Ticket Sellers Local 868, IATSE",
-      1
-    ],
-    [
-      "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES, MOVING PICTURE TECHNICIANS, ARTISTS AND ALLIED CRAFTS OF THE UNITED STATES, ITS TERRITORIES AND CANADA, LOCAL 59",
-      1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 7,
-    "D_unmapped_city_only": 11
+    "D_city_centroid_fallback": 11
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 4
   },
-  "json_gzip_bytes": 1274
+  "json_gzip_bytes": 1181
 }

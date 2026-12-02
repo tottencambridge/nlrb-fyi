@@ -2,7 +2,7 @@
   "slug": "vestis",
   "company": "Vestis (Aramark Uniform)",
   "unit_noun": "facilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 325,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 373,
   "historical_unlisted_pins": 1,
   "total_r_cases": 76,
-  "mapped_r_cases": 62,
-  "unmapped_r_cases": 14,
+  "mapped_r_cases": 76,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -47,7 +47,7 @@
       1
     ],
     [
-      "United Electrical, Radio, and Machine Workers (UE) Local 1121",
+      "UE (United Electrical)",
       1
     ]
   ],
@@ -56,13 +56,15 @@
     "A_coord_snap": 33,
     "B_street_match": 2,
     "C_unique_city_match": 26,
-    "D_unmapped_city_only": 14
+    "D_city_centroid_fallback": 14
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 3,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 327,
     "open:voted_no_or_decert": 24,
     "open:voted_yes": 22
   },
-  "json_gzip_bytes": 13786
+  "json_gzip_bytes": 13785
 }

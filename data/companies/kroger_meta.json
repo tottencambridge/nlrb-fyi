@@ -2,7 +2,7 @@
   "slug": "kroger",
   "company": "Kroger",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2697,
     "label": "US supermarkets across Kroger banners",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 3615,
   "historical_unlisted_pins": 11,
   "total_r_cases": 102,
-  "mapped_r_cases": 65,
-  "unmapped_r_cases": 37,
+  "mapped_r_cases": 102,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -26,7 +26,7 @@
       8
     ],
     [
-      "LOCAL 636, UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING AND PIPE FITTING INDUSTRY OF THE UNITED STATES AND CANADA (UA), AFL-CIO",
+      "UA (Plumbers & Pipefitters)",
       2
     ],
     [
@@ -40,14 +40,17 @@
     "B_street_match": 3,
     "C2_campus_city_match": 6,
     "C_unique_city_match": 15,
-    "D_unmapped_city_only": 37
+    "D_city_centroid_fallback": 37
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 6,
     "closed_or_unlisted:voted_no_or_decert": 4,
     "closed_or_unlisted:voted_yes": 7,
     "open:no_election": 3574,
     "open:voted_no_or_decert": 22,
     "open:voted_yes": 19
   },
-  "json_gzip_bytes": 106483
+  "json_gzip_bytes": 106537
 }

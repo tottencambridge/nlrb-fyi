@@ -2,7 +2,7 @@
   "slug": "t-mobile",
   "company": "T-Mobile",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 3000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 7611,
   "historical_unlisted_pins": 1,
   "total_r_cases": 7,
-  "mapped_r_cases": 6,
-  "unmapped_r_cases": 1,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "CWA",
@@ -27,13 +27,14 @@
     "A2_census_historical_pin": 1,
     "A_coord_snap": 1,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 1
+    "D_city_centroid_fallback": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "open:no_election": 7608,
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 220966
+  "json_gzip_bytes": 220948
 }

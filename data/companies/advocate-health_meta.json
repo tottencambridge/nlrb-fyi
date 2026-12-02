@@ -2,7 +2,7 @@
   "slug": "advocate-health",
   "company": "Advocate Health",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1069,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 781,
   "historical_unlisted_pins": 0,
   "total_r_cases": 8,
-  "mapped_r_cases": 3,
-  "unmapped_r_cases": 5,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -33,12 +33,14 @@
   ],
   "match_tiers": {
     "A_coord_snap": 3,
-    "D_unmapped_city_only": 5
+    "D_city_centroid_fallback": 5
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
     "open:no_election": 779,
     "open:pending": 1,
     "open:voted_yes": 1
   },
-  "json_gzip_bytes": 22185
+  "json_gzip_bytes": 22254
 }

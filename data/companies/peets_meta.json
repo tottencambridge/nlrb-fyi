@@ -2,7 +2,7 @@
   "slug": "peets",
   "company": "Peet's Coffee",
   "unit_noun": "coffeebars",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 199,
     "label": "US company-owned coffeebars",
@@ -14,33 +14,26 @@
   "overture_retail_pins": 561,
   "historical_unlisted_pins": 0,
   "total_r_cases": 8,
-  "mapped_r_cases": 6,
-  "unmapped_r_cases": 2,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
-      "Industrial Workers of the World, San Francisco Bay Area General Membership Branch",
-      3
+      "IWW",
+      5
     ],
     [
       "SEIU",
-      1
-    ],
-    [
-      "The Industrial Workers of the World, San Francisco Bay Area General Membership Branch",
-      1
-    ],
-    [
-      "The Industrial Workers of the World, Portland Branch",
       1
     ]
   ],
   "match_tiers": {
     "A_coord_snap": 6,
-    "D_unmapped_city_only": 2
+    "D_city_centroid_fallback": 2
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
     "open:no_election": 555,
     "open:voted_yes": 6
   },
-  "json_gzip_bytes": 16354
+  "json_gzip_bytes": 16307
 }

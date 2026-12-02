@@ -2,7 +2,7 @@
   "slug": "lowes",
   "company": "Lowe's",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 1759,
     "label": "US stores and outlets",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 2256,
   "historical_unlisted_pins": 0,
   "total_r_cases": 3,
-  "mapped_r_cases": 1,
-  "unmapped_r_cases": 2,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "RWDSU (UFCW)",
@@ -24,11 +24,12 @@
   ],
   "match_tiers": {
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 2
+    "D_city_centroid_fallback": 2
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
     "open:no_election": 2255,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 70200
+  "json_gzip_bytes": 70195
 }

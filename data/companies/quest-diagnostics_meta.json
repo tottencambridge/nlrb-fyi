@@ -2,7 +2,7 @@
   "slug": "quest-diagnostics",
   "company": "Quest Diagnostics",
   "unit_noun": "centers",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 3445,
   "historical_unlisted_pins": 3,
   "total_r_cases": 20,
-  "mapped_r_cases": 15,
-  "unmapped_r_cases": 5,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "UFCW",
@@ -33,13 +33,15 @@
     "B_street_match": 1,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 3,
-    "D_unmapped_city_only": 5
+    "D_city_centroid_fallback": 5
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_no_or_decert": 3,
     "open:no_election": 3436,
     "open:voted_no_or_decert": 7,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 108894
+  "json_gzip_bytes": 108872
 }

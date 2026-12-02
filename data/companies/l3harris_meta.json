@@ -2,7 +2,7 @@
   "slug": "l3harris",
   "company": "L3Harris Technologies",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 42,
     "label": "US locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 59,
   "historical_unlisted_pins": 6,
   "total_r_cases": 67,
-  "mapped_r_cases": 11,
-  "unmapped_r_cases": 56,
+  "mapped_r_cases": 64,
+  "unmapped_r_cases": 3,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -37,14 +37,17 @@
   "match_tiers": {
     "A2_census_historical_pin": 7,
     "C_unique_city_match": 4,
-    "D_unmapped_city_only": 56
+    "D_city_centroid_fallback": 53,
+    "E_unmapped_no_city": 3
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 25,
     "closed_or_unlisted:voted_no_or_decert": 2,
     "closed_or_unlisted:voted_yes": 4,
     "open:no_election": 55,
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 2
   },
-  "json_gzip_bytes": 4350
+  "json_gzip_bytes": 4757
 }

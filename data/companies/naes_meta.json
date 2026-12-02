@@ -2,7 +2,7 @@
   "slug": "naes",
   "company": "NAES Corporation",
   "unit_noun": "plants",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 150,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 7,
   "historical_unlisted_pins": 7,
   "total_r_cases": 16,
-  "mapped_r_cases": 10,
-  "unmapped_r_cases": 6,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IBEW",
@@ -27,8 +27,8 @@
       5
     ],
     [
-      "Michigan State Utility Workers Council, an affiliate of the Utility Workers Union of America (UWUA), AFL-CIO and its Local 150",
-      1
+      "UWUA (Utility Workers)",
+      2
     ],
     [
       "International Brotherhood of Electrical Worker, Local No. 340",
@@ -37,22 +37,19 @@
     [
       "Inlandboatmen's Union of the Pacific",
       1
-    ],
-    [
-      "Utility Workers Union of America, AFL-CIO",
-      1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 9,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 6
+    "D_city_centroid_fallback": 6
   },
   "pin_states": {
+    "city_approx:voted_yes": 5,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 6,
     "open:no_election": 6,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 1370
+  "json_gzip_bytes": 1440
 }

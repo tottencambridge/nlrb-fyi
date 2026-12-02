@@ -2,7 +2,7 @@
   "slug": "wells-fargo",
   "company": "Wells Fargo",
   "unit_noun": "branches",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 4068,
     "label": "US retail bank branches",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 5552,
   "historical_unlisted_pins": 12,
   "total_r_cases": 42,
-  "mapped_r_cases": 38,
-  "unmapped_r_cases": 4,
+  "mapped_r_cases": 42,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Wells Fargo Workers United (CWA)",
@@ -30,9 +30,10 @@
     "A2_census_historical_pin": 15,
     "A_coord_snap": 22,
     "C_unique_city_match": 1,
-    "D_unmapped_city_only": 4
+    "D_city_centroid_fallback": 4
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
     "closed_or_unlisted:pending": 2,
     "closed_or_unlisted:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_yes": 7,
@@ -40,5 +41,5 @@
     "open:voted_no_or_decert": 2,
     "open:voted_yes": 18
   },
-  "json_gzip_bytes": 159164
+  "json_gzip_bytes": 159163
 }

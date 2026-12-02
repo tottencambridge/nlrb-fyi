@@ -2,7 +2,7 @@
   "slug": "sta",
   "company": "Student Transportation of America",
   "unit_noun": "districts",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 375,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 44,
   "historical_unlisted_pins": 10,
   "total_r_cases": 63,
-  "mapped_r_cases": 22,
-  "unmapped_r_cases": 41,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -47,7 +47,7 @@
       1
     ],
     [
-      "International Association of Sheet Metal, Air, Rail and Transportation Workers, Transportation Division (\"SMART-TD\")",
+      "SMART (Sheet Metal)",
       1
     ]
   ],
@@ -55,9 +55,12 @@
     "A2_census_historical_pin": 10,
     "A_coord_snap": 4,
     "C_unique_city_match": 8,
-    "D_unmapped_city_only": 41
+    "D_city_centroid_fallback": 41
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 10,
     "closed_or_unlisted:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 4,
     "closed_or_unlisted:voted_yes": 5,
@@ -65,5 +68,5 @@
     "open:voted_no_or_decert": 4,
     "open:voted_yes": 5
   },
-  "json_gzip_bytes": 4020
+  "json_gzip_bytes": 4254
 }

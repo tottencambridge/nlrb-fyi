@@ -2,7 +2,7 @@
   "slug": "waste-management",
   "company": "WM (Waste Management)",
   "unit_noun": "facilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 761,
     "label": "US and Canada landfills, transfer stations, and recycling facilities",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 1521,
   "historical_unlisted_pins": 18,
   "total_r_cases": 208,
-  "mapped_r_cases": 122,
-  "unmapped_r_cases": 86,
+  "mapped_r_cases": 208,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -56,9 +56,11 @@
     "B_street_match": 3,
     "C2_campus_city_match": 10,
     "C_unique_city_match": 52,
-    "D_unmapped_city_only": 86
+    "D_city_centroid_fallback": 86
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 49,
+    "city_approx:voted_yes": 7,
     "closed_or_unlisted:voted_no_or_decert": 9,
     "closed_or_unlisted:voted_yes": 9,
     "open:no_election": 1459,
@@ -66,5 +68,5 @@
     "open:voted_no_or_decert": 49,
     "open:voted_yes": 12
   },
-  "json_gzip_bytes": 50826
+  "json_gzip_bytes": 51161
 }

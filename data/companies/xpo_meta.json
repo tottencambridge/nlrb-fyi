@@ -2,7 +2,7 @@
   "slug": "xpo",
   "company": "XPO",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 592,
     "label": "global freight locations",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 513,
   "historical_unlisted_pins": 5,
   "total_r_cases": 32,
-  "mapped_r_cases": 24,
-  "unmapped_r_cases": 8,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -35,14 +35,16 @@
     "A_coord_snap": 11,
     "B_street_match": 1,
     "C_unique_city_match": 7,
-    "D_unmapped_city_only": 8
+    "D_city_centroid_fallback": 8
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
     "closed_or_unlisted:voted_no_or_decert": 4,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 498,
     "open:voted_no_or_decert": 12,
     "open:voted_yes": 3
   },
-  "json_gzip_bytes": 17037
+  "json_gzip_bytes": 16968
 }

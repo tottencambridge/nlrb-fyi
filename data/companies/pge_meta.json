@@ -2,7 +2,7 @@
   "slug": "pge",
   "company": "PG&E (Pacific Gas & Electric)",
   "unit_noun": "substations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 660,
     "label": "electric transmission and distribution substations (59 transmission, 601 distribution)",
@@ -14,52 +14,42 @@
   "overture_retail_pins": 76,
   "historical_unlisted_pins": 7,
   "total_r_cases": 56,
-  "mapped_r_cases": 19,
-  "unmapped_r_cases": 37,
+  "mapped_r_cases": 56,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
+    [
+      "IFPTE (Professional & Technical)",
+      17
+    ],
     [
       "IBEW",
       16
-    ],
-    [
-      "Engineers and Scientists of California, Local 20 IFPTE",
-      4
-    ],
-    [
-      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, IFPTE, AFL-CIO, CLC",
-      3
-    ],
-    [
-      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, IFPTE, AFL-CIO/CLC",
-      3
     ],
     [
       "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, INTERNATIONAL FEDERATION OF PROFESSIONAL ENGINEERS, AFL-CIO & CLC",
       2
     ],
     [
-      "Engineers and Scientists of California, Local 20 IFPTE, AFL-CIO & CLC",
-      2
+      "SPFPA (Security, Police & Fire)",
+      1
     ],
     [
-      "Engineers and Scientists of California, Local 20, IFPTE, AFL-CIO & CLC",
-      2
-    ],
-    [
-      "INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",
+      "Engineers and Scientists of California, Local 20 lFPTE",
       1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 12,
     "C_unique_city_match": 7,
-    "D_unmapped_city_only": 37
+    "D_city_centroid_fallback": 37
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 3,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 6,
     "open:no_election": 73,
     "open:voted_yes": 3
   },
-  "json_gzip_bytes": 3869
+  "json_gzip_bytes": 3854
 }

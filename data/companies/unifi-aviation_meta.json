@@ -2,7 +2,7 @@
   "slug": "unifi-aviation",
   "company": "Unifi Aviation",
   "unit_noun": "airports",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 23,
     "label": "UK, Ireland, and Jersey airports (plus US hubs)",
@@ -14,25 +14,26 @@
   "overture_retail_pins": 0,
   "historical_unlisted_pins": 9,
   "total_r_cases": 13,
-  "mapped_r_cases": 11,
-  "unmapped_r_cases": 2,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
       8
     ],
     [
-      "National Association of Government Employees",
+      "NAGE / IAEP",
       1
     ]
   ],
   "match_tiers": {
     "A2_census_historical_pin": 11,
-    "D_unmapped_city_only": 2
+    "D_city_centroid_fallback": 2
   },
   "pin_states": {
+    "city_approx:pending": 1,
     "closed_or_unlisted:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_yes": 6
   },
-  "json_gzip_bytes": 944
+  "json_gzip_bytes": 900
 }

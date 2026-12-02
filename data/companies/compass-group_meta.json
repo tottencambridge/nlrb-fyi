@@ -2,7 +2,7 @@
   "slug": "compass-group",
   "company": "Compass Group North America",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 55000,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 253,
   "historical_unlisted_pins": 45,
   "total_r_cases": 152,
-  "mapped_r_cases": 67,
-  "unmapped_r_cases": 85,
+  "mapped_r_cases": 152,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -24,7 +24,7 @@
     ],
     [
       "SEIU",
-      15
+      14
     ],
     [
       "UNITE HERE",
@@ -39,15 +39,15 @@
       9
     ],
     [
-      "Local 459, Office and Professional Employees International Union (OPEIU), AFL-CIO",
-      5
+      "OPEIU (Office & Professional)",
+      6
     ],
     [
-      "AFSCME",
+      "National Union of Healthcare Workers (NUHW)",
       2
     ],
     [
-      "UAW",
+      "1199SEIU",
       2
     ]
   ],
@@ -56,14 +56,17 @@
     "A_coord_snap": 2,
     "B_street_match": 1,
     "C_unique_city_match": 11,
-    "D_unmapped_city_only": 85
+    "D_city_centroid_fallback": 85
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 45,
+    "city_approx:voted_yes": 16,
     "closed_or_unlisted:voted_no_or_decert": 19,
     "closed_or_unlisted:voted_yes": 26,
     "open:no_election": 240,
     "open:voted_no_or_decert": 8,
     "open:voted_yes": 5
   },
-  "json_gzip_bytes": 13711
+  "json_gzip_bytes": 14104
 }

@@ -19,6 +19,7 @@
     activeStates: { voted_yes: true, pending: true, voted_no_or_decert: true, no_election: true },
     showLic: true,
     showHist: false,
+    showApprox: true,
     selectedIdx: -1,
     hoverIdx: -1,
     searchPt: null,
@@ -216,7 +217,7 @@
   function buildStoreCard(s, idx, distMi) {
     var card = el('div', 'store-card' + (idx === STATE.selectedIdx ? ' active' : ''));
     var top = el('div', 'store-top');
-    top.appendChild(el('div', 'store-addr', s.a || 'Address not listed'));
+    top.appendChild(el('div', 'store-addr', s.a || (s.approx ? 'City-level filing (no street address)' : 'Address not listed')));
     if (distMi != null) {
       top.appendChild(el('div', 'store-dist', (distMi < 10 ? distMi.toFixed(1) : Math.round(distMi)) + ' mi'));
     }
@@ -233,6 +234,7 @@
     if (s.prd) notes.push('RD decertification pending');
     if (s.lic) notes.push('likely licensed');
     if (s.hist) notes.push('historical');
+    if (s.approx) notes.push('city-level centroid');
     if (notes.length) {
       stLine.appendChild(el('span', 'st-note', '\u00b7 ' + notes.join(' \u00b7 ')));
     }
@@ -420,6 +422,7 @@
         if (s.s !== kind) continue;
         if (s.lic && !STATE.showLic) continue;
         if (s.hist && !STATE.showHist) continue;
+        if (s.approx && !STATE.showApprox) continue;
         var sx = ox + (s.px - STATE.vx) * scale;
         var sy = oy + (s.py - STATE.vy) * scale;
         if (sx < -12 || sx > w + 12 || sy < -12 || sy > h + 12) continue;
@@ -539,6 +542,7 @@
       if (!STATE.activeStates[s.s]) continue;
       if (s.lic && !STATE.showLic) continue;
       if (s.hist && !STATE.showHist) continue;
+      if (s.approx && !STATE.showApprox) continue;
       var px = ox + (s.px - STATE.vx) * scale;
       var py = oy + (s.py - STATE.vy) * scale;
       var d2 = (px - sx) * (px - sx) + (py - sy) * (py - sy);
@@ -604,6 +608,7 @@
       var s = STATE.stores[i];
       if (s.lic && !STATE.showLic) continue;
       if (s.hist && !STATE.showHist) continue;
+      if (s.approx && !STATE.showApprox) continue;
       var d = haversineMi(lat, lon, s.lat, s.lon);
       if (d <= 50) cands.push([d, i, s]);
     }
@@ -816,6 +821,8 @@
     });
   });
   document.getElementById('chk-lic').addEventListener('change', function (e) { STATE.showLic = e.target.checked; draw(); });
+  var chkApprox = document.getElementById('chk-approx');
+  if (chkApprox) chkApprox.addEventListener('change', function (e) { STATE.showApprox = e.target.checked; draw(); });
   var chkHist = document.getElementById('chk-hist');
   if (chkHist) chkHist.addEventListener('change', function (e) { STATE.showHist = e.target.checked; draw(); });
   var uq = document.getElementById('unmapped-q');

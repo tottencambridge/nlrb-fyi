@@ -2,7 +2,7 @@
   "slug": "sutter-health",
   "company": "Sutter Health",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 220,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 629,
   "historical_unlisted_pins": 3,
   "total_r_cases": 70,
-  "mapped_r_cases": 51,
-  "unmapped_r_cases": 19,
+  "mapped_r_cases": 70,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "National Union of Healthcare Workers (NUHW)",
@@ -27,27 +27,27 @@
       10
     ],
     [
+      "IFPTE (Professional & Technical)",
+      10
+    ],
+    [
       "SEIU",
       8
     ],
     [
-      "OFFICE & PROFESSIONAL EMPLOYEES INTERNATIONAL UNION, LOCAL 29, AFL-CIO",
-      2
+      "OPEIU (Office & Professional)",
+      8
     ],
     [
-      "Engineers and Scientists of California, Local 20 IFPTE",
-      2
+      "California Pacific Medical Center",
+      1
     ],
     [
-      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20, INTERNATIONAL FEDERATION OF PROFESSIONAL AND TECHNICAL ENGINEERS, AFL CIO & CLC",
-      2
+      "Teamsters",
+      1
     ],
     [
-      "OFFICE AND PROFESSIONAL EMPLOYEES INTERNATIONAL UNION, LOCAL 29",
-      2
-    ],
-    [
-      "OFFICE & PROFESSIONAL EMPLOYEES INTERNATIONAL UNION, LOCAL 29 AFL-CIO-CLC",
+      "ENGINEERS AND SCIENTISTS OF CALIFORNIA, LOCAL 20",
       1
     ]
   ],
@@ -56,14 +56,16 @@
     "A_coord_snap": 38,
     "B_street_match": 3,
     "C2_campus_city_match": 5,
-    "D_unmapped_city_only": 19
+    "D_city_centroid_fallback": 19
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 4,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 2,
     "open:no_election": 604,
     "open:voted_no_or_decert": 6,
     "open:voted_yes": 19
   },
-  "json_gzip_bytes": 17994
+  "json_gzip_bytes": 17632
 }

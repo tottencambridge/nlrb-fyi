@@ -2,7 +2,7 @@
   "slug": "transdev",
   "company": "Transdev / First Transit",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 400,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 102,
   "historical_unlisted_pins": 82,
   "total_r_cases": 415,
-  "mapped_r_cases": 252,
-  "unmapped_r_cases": 163,
+  "mapped_r_cases": 415,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -27,6 +27,10 @@
       94
     ],
     [
+      "OPEIU (Office & Professional)",
+      5
+    ],
+    [
       "IAMAW (Machinists)",
       5
     ],
@@ -35,20 +39,16 @@
       4
     ],
     [
-      "OFFICE AND PROFESSIONAL EMPLOYEES INTERNATIONAL UNION, LOCAL 30, AFL-CIO",
-      3
-    ],
-    [
       "RWDSU (UFCW)",
       3
     ],
     [
-      "IUOE (Operating Engineers)",
-      2
+      "TWU (Transport Workers)",
+      3
     ],
     [
-      "UNITED TRANSPORTATION UNION",
-      2
+      "SMART (Sheet Metal)",
+      3
     ]
   ],
   "match_tiers": {
@@ -57,14 +57,17 @@
     "B_street_match": 1,
     "C2_campus_city_match": 6,
     "C_unique_city_match": 74,
-    "D_unmapped_city_only": 163
+    "D_city_centroid_fallback": 163
   },
   "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 52,
+    "city_approx:voted_yes": 42,
     "closed_or_unlisted:voted_no_or_decert": 18,
     "closed_or_unlisted:voted_yes": 64,
     "open:no_election": 45,
     "open:voted_no_or_decert": 23,
     "open:voted_yes": 34
   },
-  "json_gzip_bytes": 15288
+  "json_gzip_bytes": 15962
 }

@@ -2,7 +2,7 @@
   "slug": "durham-school-services",
   "company": "Durham School Services / National Express",
   "unit_noun": "locations",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 250,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 108,
   "historical_unlisted_pins": 29,
   "total_r_cases": 148,
-  "mapped_r_cases": 85,
-  "unmapped_r_cases": 63,
+  "mapped_r_cases": 148,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "Teamsters",
@@ -55,14 +55,17 @@
     "A2_census_historical_pin": 32,
     "A_coord_snap": 23,
     "C_unique_city_match": 30,
-    "D_unmapped_city_only": 63
+    "D_city_centroid_fallback": 63
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 26,
+    "city_approx:voted_yes": 15,
     "closed_or_unlisted:voted_no_or_decert": 12,
     "closed_or_unlisted:voted_yes": 17,
     "open:no_election": 78,
     "open:voted_no_or_decert": 16,
     "open:voted_yes": 14
   },
-  "json_gzip_bytes": 8721
+  "json_gzip_bytes": 8926
 }

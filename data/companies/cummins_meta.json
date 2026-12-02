@@ -2,7 +2,7 @@
   "slug": "cummins",
   "company": "Cummins",
   "unit_noun": "territories",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 190,
     "approx": true,
@@ -15,8 +15,8 @@
   "overture_retail_pins": 481,
   "historical_unlisted_pins": 1,
   "total_r_cases": 37,
-  "mapped_r_cases": 26,
-  "unmapped_r_cases": 11,
+  "mapped_r_cases": 37,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IAMAW (Machinists)",
@@ -45,13 +45,15 @@
     "B_street_match": 1,
     "C2_campus_city_match": 1,
     "C_unique_city_match": 13,
-    "D_unmapped_city_only": 11
+    "D_city_centroid_fallback": 11
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 4,
     "closed_or_unlisted:voted_yes": 1,
     "open:no_election": 465,
     "open:voted_no_or_decert": 12,
     "open:voted_yes": 4
   },
-  "json_gzip_bytes": 16439
+  "json_gzip_bytes": 16491
 }

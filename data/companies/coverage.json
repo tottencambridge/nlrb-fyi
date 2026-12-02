@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "chains_registered": [
     "10-roads-express",
     "abm",
@@ -208,7 +208,7 @@
     ],
     [
       "SEIU",
-      558
+      538
     ],
     [
       "IUOE (Operating Engineers)",
@@ -223,16 +223,16 @@
       353
     ],
     [
+      "SPFPA (Security, Police & Fire)",
+      182
+    ],
+    [
       "ATU",
       174
     ],
     [
       "IBEW",
       121
-    ],
-    [
-      "International Union, Security, Police and Fire Professionals of America (SPFPA)",
-      103
     ],
     [
       "UNITE HERE",
@@ -243,8 +243,8 @@
       99
     ],
     [
-      "CWA",
-      63
+      "AFT (Teachers)",
+      85
     ]
   ],
   "per_chain_r_cases": {
@@ -425,12 +425,12 @@
     "stop-and-shop": 2
   },
   "workplaces_mapped": {
-    "non_chain_matched": 42937,
+    "non_chain_matched": 44132,
     "non_chain_total": 44189,
-    "non_chain_pct": 97.17,
-    "combined_matched": 53393,
+    "non_chain_pct": 99.87,
+    "combined_matched": 54588,
     "combined_total": 54645,
-    "combined_pct": 97.71,
-    "workplace_pins": 35624
+    "combined_pct": 99.9,
+    "workplace_pins": 36658
   }
 }

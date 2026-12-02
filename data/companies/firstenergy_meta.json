@@ -2,7 +2,7 @@
   "slug": "firstenergy",
   "company": "FirstEnergy (Ohio Edison / JCP&L)",
   "unit_noun": "utilities",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 10,
     "label": "regulated electric distribution utilities across 5 states",
@@ -14,31 +14,19 @@
   "overture_retail_pins": 39,
   "historical_unlisted_pins": 4,
   "total_r_cases": 32,
-  "mapped_r_cases": 16,
-  "unmapped_r_cases": 16,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "IBEW",
       16
     ],
     [
-      "Utility Workers Union of America, AFL-CIO, Local #118",
-      5
-    ],
-    [
-      "Utility Workers Union of America, AFL-CIO and its Local Union 304",
-      2
-    ],
-    [
-      "Utility Workers Union of America, AFL-CIO",
-      1
+      "UWUA (Utility Workers)",
+      9
     ],
     [
       "Teamsters",
-      1
-    ],
-    [
-      "Utility Workers Union of America Local 102",
       1
     ]
   ],
@@ -46,9 +34,12 @@
     "A2_census_historical_pin": 4,
     "A_coord_snap": 6,
     "C_unique_city_match": 6,
-    "D_unmapped_city_only": 16
+    "D_city_centroid_fallback": 16
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 5,
     "closed_or_unlisted:voted_no_or_decert": 1,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 31,
@@ -56,5 +47,5 @@
     "open:voted_no_or_decert": 1,
     "open:voted_yes": 6
   },
-  "json_gzip_bytes": 2464
+  "json_gzip_bytes": 2507
 }

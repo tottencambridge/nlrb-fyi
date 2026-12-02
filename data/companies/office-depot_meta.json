@@ -2,7 +2,7 @@
   "slug": "office-depot",
   "company": "Office Depot / OfficeMax",
   "unit_noun": "stores",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 850,
     "approx": true,
@@ -15,16 +15,17 @@
   "overture_retail_pins": 1964,
   "historical_unlisted_pins": 0,
   "total_r_cases": 3,
-  "mapped_r_cases": 2,
-  "unmapped_r_cases": 1,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
   "union_breakdown": [],
   "match_tiers": {
     "C2_campus_city_match": 2,
-    "D_unmapped_city_only": 1
+    "D_city_centroid_fallback": 1
   },
   "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
     "open:no_election": 1963,
     "open:voted_no_or_decert": 1
   },
-  "json_gzip_bytes": 65353
+  "json_gzip_bytes": 65369
 }

@@ -2,7 +2,7 @@
   "slug": "fresenius",
   "company": "Fresenius Kidney Care",
   "unit_noun": "clinics",
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "denominator": {
     "count": 2622,
     "label": "US dialysis clinics",
@@ -14,8 +14,8 @@
   "overture_retail_pins": 3424,
   "historical_unlisted_pins": 6,
   "total_r_cases": 118,
-  "mapped_r_cases": 71,
-  "unmapped_r_cases": 47,
+  "mapped_r_cases": 118,
+  "unmapped_r_cases": 0,
   "union_breakdown": [
     [
       "SEIU",
@@ -42,7 +42,7 @@
       2
     ],
     [
-      "IWW Health Service Workers IU610",
+      "IWW",
       2
     ],
     [
@@ -56,14 +56,17 @@
     "B_street_match": 3,
     "C2_campus_city_match": 3,
     "C_unique_city_match": 28,
-    "D_unmapped_city_only": 47
+    "D_city_centroid_fallback": 47
   },
   "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 23,
+    "city_approx:voted_yes": 4,
     "closed_or_unlisted:voted_no_or_decert": 3,
     "closed_or_unlisted:voted_yes": 3,
     "open:no_election": 3377,
     "open:voted_no_or_decert": 26,
     "open:voted_yes": 21
   },
-  "json_gzip_bytes": 108849
+  "json_gzip_bytes": 109203
 }
