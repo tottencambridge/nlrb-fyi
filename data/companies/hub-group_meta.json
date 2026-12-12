@@ -1,0 +1,36 @@
+{
+  "slug": "hub-group",
+  "company": "Hub Group (Estenson Logistics)",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 32,
+    "label": "US and Mexico trucking terminals",
+    "as_of": "2025-06-30",
+    "source": "Hub Group Q2 2025 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025103905/hubg-20250630.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 31,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 30,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1754
+}

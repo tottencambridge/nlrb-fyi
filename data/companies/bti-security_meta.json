@@ -1,0 +1,59 @@
+{
+  "slug": "bti-security",
+  "company": "BTI Security",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 21,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "National Alliance of Security Officers",
+      2
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "Protective Service Officers United (PSOS United)",
+      1
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ],
+    [
+      "URSO (Security Officers)",
+      1
+    ],
+    [
+      "Union of Patriots Plaza",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 16
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 5,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1031
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "woodward",
+  "company": "Woodward, Inc.",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 9,
+    "label": "US aerospace and industrial control manufacturing plants across 7 US locations",
+    "as_of": "2025-09-30",
+    "source": "Woodward, Inc. Form 10-K (SEC)",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000108312"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 491
+}

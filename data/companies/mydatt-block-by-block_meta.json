@@ -1,0 +1,50 @@
+{
+  "slug": "mydatt-block-by-block",
+  "company": "Block by Block (Mydatt Services)",
+  "unit_noun": "cities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "NLJSP (Justice & Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1052
+}

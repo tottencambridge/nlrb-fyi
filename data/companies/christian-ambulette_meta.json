@@ -1,0 +1,36 @@
+{
+  "slug": "christian-ambulette",
+  "company": "Christian Ambulette",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Brooklyn, NY non-emergency medical transport (ambulette) operator",
+    "as_of": "2026-08-12",
+    "source": "FMCSA SAFER",
+    "url": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=967131"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "NOITU / IUJAT",
+      1
+    ],
+    [
+      "International Brotherhood of Trade Union, Local 713",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 329
+}

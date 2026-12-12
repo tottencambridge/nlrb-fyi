@@ -1,0 +1,62 @@
+{
+  "slug": "general-dynamics",
+  "company": "General Dynamics",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 139,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 38,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "UAW",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "IATSE (Stage Employees)",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 24,
+    "E_unmapped_no_city": 6,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 134,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 5937
+}

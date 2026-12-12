@@ -1,0 +1,62 @@
+{
+  "slug": "gannett",
+  "company": "Gannett (USA TODAY Network)",
+  "unit_noun": "publications",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 58,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 50,
+  "mapped_r_cases": 47,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "NewsGuild (CWA)",
+      22
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "CWA",
+      5
+    ],
+    [
+      "The Newspaper Guild (NG)",
+      1
+    ],
+    [
+      "International Typographical Union (ITU)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Phoenix Newspaper Printing Pressmen's Union No. 58M (Platemakers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 38,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 20,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 54,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 4263
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "greenbrier-rail-services",
+  "company": "Greenbrier Rail Services (Gunderson)",
+  "unit_noun": "shops",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SMART (Sheet Metal)",
+      3
+    ],
+    [
+      "SMART Union",
+      1
+    ],
+    [
+      "SHEET METAL WORKERS INTERNATIONAL ASSOCIATION LOCAL 359 AFL-CIO",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "open:no_election": 12,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1202
+}

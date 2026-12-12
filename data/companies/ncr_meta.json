@@ -1,0 +1,52 @@
+{
+  "slug": "ncr",
+  "company": "NCR (Voyix / Atleos)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 60,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 27,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IBEW",
+      7
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "Brotherhood of Railway, Airline & Steamship Clerks (BRASC / TCU)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 57,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3555
+}

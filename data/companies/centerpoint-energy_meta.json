@@ -1,0 +1,44 @@
+{
+  "slug": "centerpoint-energy",
+  "company": "CenterPoint Energy",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "Gas Workers Local 340",
+      1
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 47,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2180
+}

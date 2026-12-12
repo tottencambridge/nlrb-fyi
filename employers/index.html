@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NLRB filings database | The Labor Board FYI</title>
+<meta name="description" content="Search and filter 726,248 National Labor Relations Board filings by unique Case #, employer, union, state, and type. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NLRB filings database | The Labor Board FYI">
+<meta property="og:description" content="Search and filter 726,248 National Labor Relations Board filings by unique Case #, employer, union, state, and type. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NLRB filings database | The Labor Board FYI">
+<meta name="twitter:description" content="Search and filter 726,248 National Labor Relations Board filings by unique Case #, employer, union, state, and type. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="../style.css?v=20261211m">
+</head>
+<body>
+<header class="phero-sub">
+  <img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><a href="../workplaces/index.html">Workplaces</a><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a href="../unions/index.html">Unions</a><a href="../explainers/index.html">How it works</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bs-head">
+    <h1>NLRB filings database</h1>
+    <p class="lead">726,248 Board filings indexed by unique Case #, across 225,792 employers and unions.</p>
+    <p class="bs-note">Last refreshed 11 December 2026 &middot; Case # format: <span class="mono" data-example>32-RC-401042</span> (Region &middot; Type &middot; Docket) &middot; <a href="../sources.html">Sources</a> &middot; <a href="../names/index.html">15,978 spelling variants</a> &middot; <a href="../brands/index.html">163 franchise brands</a></p>
+  </div>
+  <section class="db-panel" aria-label="Search and filter filings">
+    <div class="db-qrow">
+      <input id="fl-q" type="search" placeholder="Search by Case # (e.g. 04-CA-400979), employer, union, or city..." aria-label="Search by Case #, employer, union, or city">
+      <button id="fl-go" type="button">Search</button>
+    </div>
+    <div class="db-examples">
+      <span>Try:</span>
+      <button type="button" data-q="Starbucks">Starbucks</button>
+      <button type="button" data-q="Amazon">Amazon</button>
+      <button type="button" data-q="Teamsters">Teamsters</button>
+      <button type="button" data-q="Kaiser">Kaiser</button>
+      <button type="button" data-q="Trader Joe">Trader Joe's</button>
+      <button type="button" data-q="Chicago">Chicago</button>
+    </div>
+    <div class="db-controls">
+      <div class="viewtog" role="group" aria-label="Filings view">
+        <button type="button" class="on" data-tab="filings" aria-pressed="true">Filings (by Case #)</button>
+        <button type="button" data-tab="top" aria-pressed="false">By employer / union</button>
+        <button type="button" data-tab="big" aria-pressed="false">Big names (10)</button>
+      </div>
+      <div class="db-facets">
+        <select id="fl-year" class="dx-sel" aria-label="Filter by year"><option value="2026">2026 (22,529)</option><option value="2025">2025 (20,547)</option><option value="2024">2024 (24,606)</option><option value="2023">2023 (23,062)</option><option value="2022">2022 (21,204)</option><option value="2021">2021 (17,281)</option><option value="2020">2020 (16,755)</option><option value="2019">2019 (20,377)</option><option value="2018">2018 (20,890)</option><option value="2017">2017 (21,520)</option><option value="2016">2016 (23,451)</option><option value="2015">2015 (22,756)</option><option value="2014">2014 (23,650)</option><option value="2013">2013 (24,006)</option><option value="2012">2012 (23,816)</option><option value="2011">2011 (24,182)</option><option value="2010">2010 (26,782)</option><option value="2009">2009 (27,235)</option><option value="2008">2008 (25,513)</option><option value="2007">2007 (26,322)</option><option value="2006">2006 (20,943)</option><option value="2005">2005 (19,272)</option><option value="2004">2004 (18,885)</option><option value="2003">2003 (20,016)</option><option value="2002">2002 (19,339)</option><option value="2001">2001 (16,336)</option><option value="2000">2000 (15,231)</option><option value="1999">1999 (13,708)</option><option value="1998">1998 (10,641)</option><option value="1997">1997 (10,789)</option><option value="1996">1996 (10,209)</option><option value="1995">1995 (9,075)</option><option value="1994">1994 (9,241)</option><option value="1993">1993 (8,287)</option><option value="1992">1992 (7,761)</option><option value="1991">1991 (7,438)</option><option value="1990">1990 (7,718)</option><option value="1989">1989 (7,266)</option><option value="1988">1988 (7,036)</option><option value="1987">1987 (6,708)</option><option value="1986">1986 (6,575)</option><option value="1985">1985 (6,246)</option><option value="1984">1984 (6,600)</option><option value="1983">1983 (3,191)</option><option value="1982">1982 (566)</option><option value="1981">1981 (276)</option><option value="1980">1980 (197)</option><option value="1979">1979 (129)</option><option value="1978">1978 (49)</option><option value="1977">1977 (22)</option><option value="1976">1976 (8)</option><option value="1975">1975 (4)</option><option value="1974">1974 (2)</option></select>
+        <select id="fl-state" class="dx-sel" aria-label="Filter by state"><option value="">All states</option><option value="AL">Alabama (AL)</option><option value="AK">Alaska (AK)</option><option value="AS">American Samoa (AS)</option><option value="AZ">Arizona (AZ)</option><option value="AR">Arkansas (AR)</option><option value="CA">California (CA)</option><option value="CO">Colorado (CO)</option><option value="CT">Connecticut (CT)</option><option value="DE">Delaware (DE)</option><option value="DC">District of Columbia (DC)</option><option value="FL">Florida (FL)</option><option value="GA">Georgia (GA)</option><option value="GU">Guam (GU)</option><option value="HI">Hawaii (HI)</option><option value="ID">Idaho (ID)</option><option value="IL">Illinois (IL)</option><option value="IN">Indiana (IN)</option><option value="IA">Iowa (IA)</option><option value="KS">Kansas (KS)</option><option value="KY">Kentucky (KY)</option><option value="LA">Louisiana (LA)</option><option value="ME">Maine (ME)</option><option value="MD">Maryland (MD)</option><option value="MA">Massachusetts (MA)</option><option value="MI">Michigan (MI)</option><option value="MN">Minnesota (MN)</option><option value="MS">Mississippi (MS)</option><option value="MO">Missouri (MO)</option><option value="MT">Montana (MT)</option><option value="NE">Nebraska (NE)</option><option value="NV">Nevada (NV)</option><option value="NH">New Hampshire (NH)</option><option value="NJ">New Jersey (NJ)</option><option value="NM">New Mexico (NM)</option><option value="NY">New York (NY)</option><option value="NC">North Carolina (NC)</option><option value="ND">North Dakota (ND)</option><option value="MP">Northern Mariana Islands (MP)</option><option value="OH">Ohio (OH)</option><option value="OK">Oklahoma (OK)</option><option value="OR">Oregon (OR)</option><option value="PA">Pennsylvania (PA)</option><option value="PR">Puerto Rico (PR)</option><option value="RI">Rhode Island (RI)</option><option value="SC">South Carolina (SC)</option><option value="SD">South Dakota (SD)</option><option value="TN">Tennessee (TN)</option><option value="TX">Texas (TX)</option><option value="VI">U.S. Virgin Islands (VI)</option><option value="UT">Utah (UT)</option><option value="VT">Vermont (VT)</option><option value="VA">Virginia (VA)</option><option value="WA">Washington (WA)</option><option value="WV">West Virginia (WV)</option><option value="WI">Wisconsin (WI)</option><option value="WY">Wyoming (WY)</option></select>
+        <select id="fl-type" class="dx-sel" aria-label="Filter by filing type">
+          <option value="all">All types</option>
+          <optgroup label="Groups">
+            <option value="c">All charges</option>
+            <option value="r">All elections &amp; petitions</option>
+          </optgroup>
+          <optgroup label="Specific filing type">
+            <option value="RC">Election</option>
+            <option value="CA">Employer charge</option>
+            <option value="CB">Union charge</option>
+            <option value="RD">Decertification</option>
+            <option value="RM">Employer election</option>
+            <option value="UC">Unit clarification</option>
+            <option value="UD">Union-security vote</option>
+            <option value="CC">Boycott charge</option>
+            <option value="CD">Jurisdiction charge</option>
+            <option value="CP">Picketing charge</option>
+            <option value="CE">Contract charge</option>
+            <option value="CG">Hospital picketing</option>
+            <option value="AC">Amend certification</option>
+          </optgroup>
+        </select>
+        <select id="fl-status" class="dx-sel" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="open">Open only</option>
+          <option value="closed">Closed only</option>
+        </select>
+      </div>
+    </div>
+  </section>
+  <div class="bs-meta">
+    <span id="fl-count">Showing 1 to 25 of 2026 filings</span>
+    <div id="fl-pg-top" class="bs-pager"></div>
+  </div>
+  <div class="bs-tbl-wrap">
+    <table class="bs-tbl">
+      <thead id="fl-thead"><tr><th class="sortable" data-sort="0">Case #<span class="ar">&#8597;</span></th><th class="sortable" data-sort="1">Employer<span class="ar">&#8597;</span></th><th class="sortable" data-sort="9">Union<span class="ar">&#8597;</span></th><th class="sortable" data-sort="3">Type<span class="ar">&#8597;</span></th><th class="sortable" data-sort="7">Location<span class="ar">&#8597;</span></th><th class="sortable is-sort" data-sort="5">Filed<span class="ar">&#9662;</span></th><th class="sortable" data-sort="6">Status<span class="ar">&#8597;</span></th></tr></thead>
+      <tbody id="fl-tbody"><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-RC-401042">32-RC-401042</a></td><td class="bs-sec"><a href="cbre-inc.html" title="CBRE, Inc." data-record>CBRE</a></td><td><span class="bs-st-closed">Pending tally</span></td><td class="nw"><span class="bs-type is-map" title="Petition for an election (RC)">Election</span></td><td class="nw">Fremont, CA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-CA-401052">32-CA-401052</a></td><td class="bs-sec"><a href="us-foods-inc.html" title="US Foods, Inc." data-record>US Foods</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Reno, NV</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-CA-401044">32-CA-401044</a></td><td class="bs-sec"><a href="blackstone-consulting-inc.html" title="Blackstone Consulting, Inc." data-record>Blackstone Consulting</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Oakland, CA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/29-CA-401014">29-CA-401014</a></td><td class="bs-sec"><a href="we-transport-inc-towne-bus-corp-we-business-management-we-transport-ny-llc-beacon-mobility.html" title="WE Transport, Inc., Towne Bus Corp., WE Business Management, WE Transport, (NY) LLC, Beacon Mobility Corp." data-record>WE Transport, Inc., Towne Bus Corp., WE Business Management, WE Transport, (NY) LLC, Beacon Mobility</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Plainview, NY</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/19-RC-401046">19-RC-401046</a></td><td class="bs-sec"><a href="key-works-recovery.html" title="Key-Works Recovery" data-record>Key-Works Recovery</a></td><td><span class="bs-st-closed">Pending tally</span></td><td class="nw"><span class="bs-type is-map" title="Petition for an election (RC)">Election</span></td><td class="nw">Seattle, WA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/19-CB-401040">19-CB-401040</a></td><td class="bs-sec"><a href="iatse-local-28.html" title="IATSE Local 28" data-record>IATSE Local 28</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against a union (CB)">Union charge</span></td><td class="nw">Portland, OR</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/19-CA-401050">19-CA-401050</a></td><td class="bs-sec"><a href="beneficial-state-bank.html" title="Beneficial State Bank" data-record>Beneficial State Bank</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Portland, OR</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/19-CA-401049">19-CA-401049</a></td><td class="bs-sec"><a href="united-states-postal-service.html" title="United States Postal Service" data-record>United States Postal Service</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Woodinville, WA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/15-CA-401039">15-CA-401039</a></td><td class="bs-sec"><a href="southwest-mississippi-electric-power-association.html" title="Southwest Mississippi Electric Power Association" data-record>Southwest Mississippi Electric Power Association</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Lorman, MS</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/15-CA-401019">15-CA-401019</a></td><td class="bs-sec"><a href="renew-physical-therapy-llc.html" title="Renew Physical Therapy, LLC" data-record>Renew Physical Therapy</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Covington, LA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/13-CA-401033">13-CA-401033</a></td><td class="bs-sec"><a href="united-states-postal-service.html" title="United States Postal Service" data-record>United States Postal Service</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Forest Park, IL</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/12-CA-401035">12-CA-401035</a></td><td class="bs-sec"><a href="sodexo-at-tallahassee-memorial-hospital.html" title="Sodexo at Tallahassee Memorial Hospital" data-record>Sodexo at Tallahassee Memorial Hospital</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Tallahassee, FL</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/10-RC-400995">10-RC-400995</a></td><td class="bs-sec"><a href="equipmentshare-com-inc.html" title="EquipmentShare.com Inc." data-record>EquipmentShare.com</a></td><td><span class="bs-st-closed">Pending tally</span></td><td class="nw"><span class="bs-type is-map" title="Petition for an election (RC)">Election</span></td><td class="nw">Calvert City, KY</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/10-CA-401008">10-CA-401008</a></td><td class="bs-sec"><a href="caregiver-inc.html" title="Caregiver, Inc." data-record>Caregiver</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Savannah, GA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/06-CB-401012">06-CB-401012</a></td><td class="bs-sec"><a href="smart-local-33-east-coast-metal-systems.html" title="East Coast Metal Systems (SMART Local 33)" data-record>East Coast Metal Systems</a></td><td><span title="SMART Local 33" data-record>SMART Local 33</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against a union (CB)">Union charge</span></td><td class="nw">Triadelphia, WV</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/04-CA-401045">04-CA-401045</a></td><td class="bs-sec"><a href="the-american-oncologic-hospital-d-b-a-hospital-of-the-fox-chase-cancer-center-temple-unive.html" title="The American Oncologic Hospital d/b/a Hospital of the Fox Chase Cancer Center/Temple University Health System" data-record>Hospital of the Fox Chase Cancer Center/Temple University Health System</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Philadelphia, PA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/04-CA-400979">04-CA-400979</a></td><td class="bs-sec"><a href="temple-university-hospital-jeanes-campus-temple-university-health-system.html" title="Temple University Hospital - Jeanes Campus/Temple University Health System" data-record>Temple University Hospital - Jeanes Campus/Temple University Health System</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Philadelphia, PA</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/03-CB-401004">03-CB-401004</a></td><td class="bs-sec"><a href="verizon-new-york-inc.html" title="Verizon New York Inc." data-record>Verizon New York</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against a union (CB)">Union charge</span></td><td class="nw">Schenectady, NY</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/03-CA-400985">03-CA-400985</a></td><td class="bs-sec"><a href="rochester-general-hospital-united-memorial-medical-center-and-clifton-springs-hospital-and.html" title="Rochester General Hospital, United Memorial Medical Center, and Clifton Springs Hospital &amp; Clinic, d/b/a Rochester Regional Health" data-record>Rochester Regional Health</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Rochester, NY</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/01-RC-400955">01-RC-400955</a></td><td class="bs-sec"><a href="roger-williams-medical-center.html" title="Roger Williams Medical Center" data-record>Roger Williams Medical Center</a></td><td><span title="New England Healthcare Employees Union, District 1199, SEIU" data-record>New England Healthcare Employees Union, Distri...</span></td><td class="nw"><span class="bs-type is-map" title="Petition for an election (RC)">Election</span></td><td class="nw">Providence, RI</td><td class="nw">2026-12-10</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-RM-400939">32-RM-400939</a></td><td class="bs-sec"><a href="california-waste-solutions.html" title="California Waste Solutions" data-record>California Waste Solutions</a></td><td><span title="Sanitary Truck Drivers and Helpers Teamsters Local 350" data-record>Sanitary Truck Drivers and Helpers Teamsters L...</span></td><td class="nw"><span class="bs-type is-map" title="Petition filed by an employer (RM)">Employer election</span></td><td class="nw">San Jose, CA</td><td class="nw">2026-12-09</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-CA-401030">32-CA-401030</a></td><td class="bs-sec"><a href="leo-marine.html" title="Leo Marine" data-record>Leo Marine</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">San Francisco, CA</td><td class="nw">2026-12-09</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-CA-401027">32-CA-401027</a></td><td class="bs-sec"><a href="fox-television-ktvu.html" title="Fox Television / KTVU" data-record>Fox Television / KTVU</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Oakland, CA</td><td class="nw">2026-12-09</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/32-CA-401016">32-CA-401016</a></td><td class="bs-sec"><a href="starbucks-corporation.html" title="Starbucks Corporation" data-record>Starbucks</a></td><td><span class="bs-st-closed">-</span></td><td class="nw"><span class="bs-type is-archive" title="Charge against an employer (CA)">Employer charge</span></td><td class="nw">Santa Cruz, CA</td><td class="nw">2026-12-09</td><td class="nw"><span class="bs-st-open">Open</span></td></tr><tr><td class="nw"><a class="mono" href="https://www.nlrb.gov/case/31-RC-400942">31-RC-400942</a></td><td class="bs-sec"><a href="scout-productions-inc.html" title="Scout Productions Inc." data-record>Scout Productions</a></td><td><span title="Laborers International Union of North America, Local 724" data-record>Laborers International Union of North America...</span></td><td class="nw"><span class="bs-type is-map" title="Petition for an election (RC)">Election</span></td><td class="nw">Los Angeles, CA</td><td class="nw">2026-12-09</td><td class="nw"><span class="bs-st-open">Open</span></td></tr></tbody>
+    </table>
+  </div>
+  <div id="fl-pg-bot" class="bs-pager bs-pager-bot"></div>
+  <div class="bs-footnote">Every NLRB filing carries a unique case number (region, filing type, and docket sequence) linking directly to its official record on nlrb.gov. A filing does not indicate wrongdoing, and most unfair labor practice charges are withdrawn or dismissed before a hearing. Looking for geographic views? Open the <a href="../elections/index.html">Elections archive</a> or <a href="../charges/index.html">ULP charges map</a>.</div>
+  <footer class="site-footer">
+    <p class="sf-disc"><b>Not a government site.</b><br>Independent public-record index; nlrb.fyi is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>).</p>
+    <div class="sf-links"><a href="../sources.html#credits">Sources &amp; credits</a><span class="sf-sep">&middot;</span><a href="mailto:corrections@nlrb.fyi">corrections@nlrb.fyi</a></div>
+  </footer>
+</main>
+<script id="filings-data" type="application/json" data-record>{"totalNames":225792,"totalCases":726248,"defaultYear":"2026","seed":[["32-RC-401042","CBRE, Inc.","cbre-inc","RC","R","2026-12-10","Open","Fremont","CA",""],["32-CA-401052","US Foods, Inc.","us-foods-inc","CA","C","2026-12-10","Open","Reno","NV",""],["32-CA-401044","Blackstone Consulting, Inc.","blackstone-consulting-inc","CA","C","2026-12-10","Open","Oakland","CA",""],["29-CA-401014","WE Transport, Inc., Towne Bus Corp., WE Business Management, WE Transport, (NY) LLC, Beacon Mobility Corp.","we-transport-inc-towne-bus-corp-we-business-management-we-transport-ny-llc-beacon-mobility","CA","C","2026-12-10","Open","Plainview","NY",""],["19-RC-401046","Key-Works Recovery","key-works-recovery","RC","R","2026-12-10","Open","Seattle","WA",""],["19-CB-401040","IATSE Local 28","iatse-local-28","CB","C","2026-12-10","Open","Portland","OR",""],["19-CA-401050","Beneficial State Bank","beneficial-state-bank","CA","C","2026-12-10","Open","Portland","OR",""],["19-CA-401049","United States Postal Service","united-states-postal-service","CA","C","2026-12-10","Open","Woodinville","WA",""],["15-CA-401039","Southwest Mississippi Electric Power Association","southwest-mississippi-electric-power-association","CA","C","2026-12-10","Open","Lorman","MS",""],["15-CA-401019","Renew Physical Therapy, LLC","renew-physical-therapy-llc","CA","C","2026-12-10","Open","Covington","LA",""],["13-CA-401033","United States Postal Service","united-states-postal-service","CA","C","2026-12-10","Open","Forest Park","IL",""],["12-CA-401035","Sodexo at Tallahassee Memorial Hospital","sodexo-at-tallahassee-memorial-hospital","CA","C","2026-12-10","Open","Tallahassee","FL",""],["10-RC-400995","EquipmentShare.com Inc.","equipmentshare-com-inc","RC","R","2026-12-10","Open","Calvert City","KY",""],["10-CA-401008","Caregiver, Inc.","caregiver-inc","CA","C","2026-12-10","Open","Savannah","GA",""],["06-CB-401012","East Coast Metal Systems (SMART Local 33)","smart-local-33-east-coast-metal-systems","CB","C","2026-12-10","Open","Triadelphia","WV","SMART Local 33"],["04-CA-401045","The American Oncologic Hospital d/b/a Hospital of the Fox Chase Cancer Center/Temple University Health System","the-american-oncologic-hospital-d-b-a-hospital-of-the-fox-chase-cancer-center-temple-unive","CA","C","2026-12-10","Open","Philadelphia","PA",""],["04-CA-400979","Temple University Hospital - Jeanes Campus/Temple University Health System","temple-university-hospital-jeanes-campus-temple-university-health-system","CA","C","2026-12-10","Open","Philadelphia","PA",""],["03-CB-401004","Verizon New York Inc.","verizon-new-york-inc","CB","C","2026-12-10","Open","Schenectady","NY",""],["03-CA-400985","Rochester General Hospital, United Memorial Medical Center, and Clifton Springs Hospital & Clinic, d/b/a Rochester Regional Health","rochester-general-hospital-united-memorial-medical-center-and-clifton-springs-hospital-and","CA","C","2026-12-10","Open","Rochester","NY",""],["01-RC-400955","Roger Williams Medical Center","roger-williams-medical-center","RC","R","2026-12-10","Open","Providence","RI","New England Healthcare Employees Union, District 1199, SEIU"],["32-RM-400939","California Waste Solutions","california-waste-solutions","RM","R","2026-12-09","Open","San Jose","CA","Sanitary Truck Drivers and Helpers Teamsters Local 350"],["32-CA-401030","Leo Marine","leo-marine","CA","C","2026-12-09","Open","San Francisco","CA",""],["32-CA-401027","Fox Television / KTVU","fox-television-ktvu","CA","C","2026-12-09","Open","Oakland","CA",""],["32-CA-401016","Starbucks Corporation","starbucks-corporation","CA","C","2026-12-09","Open","Santa Cruz","CA",""],["31-RC-400942","Scout Productions Inc.","scout-productions-inc","RC","R","2026-12-09","Open","Los Angeles","CA","Laborers International Union of North America, Local 724"],["31-CA-401031","Allied Universal Security Services","allied-universal-security-services","CA","C","2026-12-09","Open","Los Angeles","CA",""],["29-RC-400891","Blue Bottle Coffee","blue-bottle-coffee","RC","R","2026-12-09","Open","Brooklyn","NY","Blue Bottle Independent Union"],["29-CB-400950","Plattduetsche Home Society (United Food and Commercial Workers Union Local 2013)","united-food-and-commercial-workers-union-local-2013-plattduetsche-home-society","CB","C","2026-12-09","Open","Franklin Square","NY","United Food and Commercial Workers Union Local 2013"],["29-CA-401024","BSE Global (Joint Employer)/Levy Restaurants","bse-global-joint-employer-levy-restaurants","CA","C","2026-12-09","Open","Brooklyn","NY",""],["25-CA-400960","Recreational Equipment, Inc.","recreational-equipment-inc","CA","C","2026-12-09","Open","Indianapolis","IN",""],["21-CB-400930","Kaiser Permanente (United Nurses Associations of California/Union of Health Care Professionals)","united-nurses-associations-of-california-union-of-health-care-professionals-kaiser-permane","CB","C","2026-12-09","Open","San Diego","CA","United Nurses Associations of California/Union of Health Care Professionals"],["21-CA-400945","The Westin Long Beach","the-westin-long-beach","CA","C","2026-12-09","Open","Long Beach","CA",""],["21-CA-400908","Newport Meat Company","newport-meat-company","CA","C","2026-12-09","Open","Irvine","CA",""],["20-CA-401025","Hawaii Pacific Health / Wilcox Medical Center","hawaii-pacific-health-wilcox-medical-center","CA","C","2026-12-09","Open","Lihue","HI",""],["20-CA-401015","Hawaii Pacific Health / Wilcox Medical Center","hawaii-pacific-health-wilcox-medical-center","CA","C","2026-12-09","Open","Lihue","HI",""],["20-CA-400941","The Gas Company, LLC d/b/a Hawai'i Gas","the-gas-company-llc-d-b-a-hawai-i-gas","CA","C","2026-12-09","Open","Honolulu","HI",""],["19-CA-400943","The Franklin Academy","the-franklin-academy","CA","C","2026-12-09","Open","Bellingham","WA",""],["15-CB-400964","United Parcel Service (International Brotherhood of Teamsters Local 270)","international-brotherhood-of-teamsters-local-270-united-parcel-service","CB","C","2026-12-09","Open","Lafayette","LA","International Brotherhood of Teamsters Local 270"],["15-CB-400927","United States Postal Service (American Postal Workers Union 323)","american-postal-workers-union-323-united-states-postal-service","CB","C","2026-12-09","Open","Montgomery","AL","American Postal Workers Union 323"],["15-CA-401022","M1 Support Services, LP","m1-support-services-lp","CA","C","2026-12-09","Open","Columbus","MS",""],["15-CA-400961","United Parcel Service","united-parcel-service","CA","C","2026-12-09","Open","Lafayette","LA",""],["14-CA-400866","United States Postal Service","united-states-postal-service","CA","C","2026-12-09","Open","Tulsa","OK",""],["13-CB-400946","Integra Healthcare Equipment LLC (Teamsters Local 705)","teamsters-local-705-integra-healthcare-equipment-llc","CB","C","2026-12-09","Open","Chicago","IL","Teamsters Local 705"],["13-CA-400996","United States Postal Service","united-states-postal-service","CA","C","2026-12-09","Open","Chicago","IL",""],["13-CA-400907","Aperion Care International Nursing and Rehabilitation","aperion-care-international-nursing-and-rehabilitation","CA","C","2026-12-09","Open","Chicago","IL",""],["12-CA-400861","Werentfun","werentfun","CA","C","2026-12-09","Open","Medley","FL",""],["10-CB-400915","United States Postal Service (American Postal Workers Union Rocky Mount Local 591)","american-postal-workers-union-rocky-mount-local-591-united-states-postal-service","CB","C","2026-12-09","Open","Rocky Mount","NC","American Postal Workers Union Rocky Mount Local 591"],["10-CA-401032","Brightspeed","brightspeed","CA","C","2026-12-09","Open","Wytheville","VA",""],["10-CA-400982","Centerra Group, LLC","centerra-group-llc","CA","C","2026-12-09","Open","Kingsport","TN",""],["10-CA-400980","United States Postal Service","united-states-postal-service","CA","C","2026-12-09","Open","Bessemer","AL",""]],"top":[["United States Postal Service","united-states-postal-service.html",59693,59678,5,2837,"2026-12-10","emp","united-states-postal-service",1,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,GU,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","19-CA-401049"],["U.S. Postal Service","u-s-postal-service.html",10873,10872,1,0,"2023-10-06","emp","",0,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","02-CA-327822"],["United Parcel Service","../groups/united-parcel-service.html",10163,10044,111,663,"2026-12-09","big","",970,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","15-CB-400964"],["Kaiser Permanente","../groups/kaiser-permanente.html",2901,2840,59,101,"2026-12-09","big","",643,"CA,CO,CT,DC,GA,HI,KS,MA,MD,OH,OR,PA,VA,WA","21-CB-400930"],["AT&T","at-and-t.html",2727,2706,11,64,"2026-12-03","emp","at-t",5,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VA,WA,WI,WV","16-CA-400815"],["USPS","usps.html",2691,2691,0,24,"2026-10-22","emp","",0,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,MT,NC,NE,NJ,NM,NV,NY,OH,OK,PA,PR,SC,TN,TX,UT,VA,VT,WA,WI,WV,WY","32-CA-397640"],["Starbucks","../groups/starbucks.html",2627,1506,1120,671,"2026-12-09","big","",65,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VA,VT,WA,WI,WV,WY","32-CA-401016"],["American Postal Workers Union (United States Postal Service)","american-postal-workers-union-united-states-postal-service.html",1412,1412,0,157,"2026-12-07","emp","american-postal-workers-union-united-states-postal-service",1,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,GU,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VT,WA,WI,WV,WY","10-CB-400764"],["First Student, Inc.","first-student-inc.html",1312,739,535,33,"2026-11-30","emp","first-student",4,"AK,AL,AR,AZ,CA,CO,CT,DE,FL,GA,IA,ID,IL,IN,KS,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NY,OH,OR,PA,RI,SC,TN,TX,VT,WA,WI","32-CA-400276"],["Caterpillar Inc.","caterpillar-inc.html",1191,1184,7,1,"2026-03-25","emp","caterpillar",1,"CA,CO,FL,IL,LA,MN,OH,PA,TN,TX,WI","25-CA-387333"],["Amazon","../groups/amazon.html",1012,999,13,365,"2026-12-07","big","",195,"AL,AR,AZ,CA,CO,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OK,OR,PA,RI,TN,TX,UT,VA,WA,WI","19-CA-400785"],["International Union, United Automobile, Aerospace and Agricultural Implement Workers of America, Local 1250 (Ford Motor Company)","international-union-united-automobile-aerospace-and-agricultural-implement-workers-of-amer.html",948,948,0,40,"2026-11-02","emp","international-union-united-automobile-aerospace-agricultural-implement-workers-amer",1,"AL,CA,CO,CT,DE,FL,GA,IA,IL,IN,KY,LA,MA,MD,MI,MO,MS,NC,NH,NJ,NV,NY,OH,OK,OR,PA,TN,TX,VA,VT,WI,WV","08-CB-398300"],["Ford Motor Company","ford-motor-company.html",866,818,48,52,"2026-11-23","emp","ford-motor",3,"AL,AZ,CA,CO,GA,IL,IN,KY,MD,MI,MN,MO,NC,NJ,NY,OH,TN,TX,VA,WI","07-CA-400460"],["Walmart","../groups/walmart.html",804,787,17,41,"2026-11-24","big","",103,"AK,AL,AR,AZ,CA,CO,CT,DC,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,SC,SD,TN,TX,UT,VA,WA,WI,WV,WY","16-CA-400632"],["US Postal Service","us-postal-service.html",791,791,0,2,"2026-08-31","emp","",0,"AK,AL,AR,AZ,CA,CO,CT,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","12-CA-393919"],["Albertson's, Inc.","albertson-s-inc.html",763,600,137,0,"2025-05-27","emp","albertson-s",2,"AZ,CA,CO,FL,ID,LA,MT,NM,NV,OR,PA,SD,TN,TX,UT,WA,WY","19-CA-366355"],["Paragon Systems, Inc.","paragon-systems-inc.html",725,527,178,13,"2026-01-29","emp","paragon-systems",2,"AL,AZ,CA,DC,DE,FL,GA,HI,IL,KY,LA,MA,MD,MI,MS,NC,NH,NJ,NM,NY,OH,OR,PA,SC,SD,TX,UT,VA,VT,WA,WV,WY","01-CA-380152"],["American Postal Workers Union","american-postal-workers-union.html",721,720,0,10,"2026-09-15","emp","",0,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,MT,NC,NE,NJ,NM,NV,NY,OH,OK,OR,PA,PR,SC,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","22-CB-395111"],["United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, Local 6521 (The Veeder Root Company)","united-steel-paper-and-forestry-rubber-manufacturing-energy-allied-industrial-and-service-.html",704,703,0,27,"2026-11-24","emp","united-steel-paper-forestry-rubber-manufacturing-energy-allied-industrial-service",2,"AL,AR,AZ,CA,CT,DE,FL,GA,HI,IA,IL,IN,KY,LA,MA,MD,ME,MI,MN,MO,MS,NC,NH,NJ,NV,NY,OH,OK,OR,PA,RI,SC,TN,TX,VA,VT,WA,WI,WV","06-CB-399919"],["Safeway Stores, Inc.","safeway-stores-inc.html",699,629,50,3,"2026-09-03","emp","safeway-stores",3,"AK,AR,AZ,CA,CO,DC,DE,HI,ID,MD,MO,MT,NC,NM,OK,OR,SD,TX,UT,VA,WA,WY","27-CA-394975"],["American Medical Response","american-medical-response.html",689,580,89,5,"2026-09-16","emp","american-medical-response",1,"AL,AZ,CA,CO,CT,DC,FL,GA,HI,IL,IN,KS,MA,MI,MS,MT,NH,NJ,NM,NV,NY,OH,OK,OR,PA,TN,TX,WA","32-CA-395186"],["Safeway, Inc.","safeway-inc.html",676,568,99,5,"2026-12-08","emp","safeway",2,"AK,AZ,CA,CO,DC,DE,HI,ID,KS,MD,MO,MT,NM,OH,OR,TX,VA,WA,WY","27-CA-400871"],["Overnite Transportation Company","overnite-transportation-company.html",675,572,103,0,"2004-06-30","emp","overnite-transportation",3,"AL,AR,AZ,CA,FL,GA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NY,OH,PA,SC,TN,TX,VA,WI,WV","10-CA-035094"],["Pacific Bell","pacific-bell.html",645,621,16,0,"2005-04-26","emp","",0,"CA,NV","31-CA-027333"],["Laidlaw Transit, Inc.","laidlaw-transit-inc.html",626,375,221,0,"2011-06-02","emp","laidlaw-transit",3,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,IA,IL,IN,KS,MA,MD,MI,MO,NE,NH,NJ,NM,NY,OH,OR,PA,RI,SC,TN,TX,WA,WI","13-CA-046776"],["Greyhound Lines, Inc.","greyhound-lines-inc.html",616,545,69,1,"2025-05-27","emp","greyhound-lines",2,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,IL,IN,KY,LA,MA,MD,MI,MN,MO,MS,NC,NE,NJ,NM,NV,NY,OH,OK,OR,PA,SC,TN,TX,UT,VA,WA,WI,WV,WY","16-CA-366387"],["AT&T Mobility","at-and-t-mobility.html",561,550,11,13,"2026-12-01","emp","at-t-mobility",2,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OK,OR,PA,PR,SC,SD,TN,TX,UT,VA,VI,WA,WV","20-CA-400639"],["UPS","ups.html",547,545,2,49,"2026-12-05","emp","ups",1,"AL,AR,AZ,CA,CO,CT,FL,GA,IA,IL,IN,KS,KY,LA,MD,MI,MN,MO,MS,MT,NC,ND,NH,NJ,NV,NY,OH,OK,PA,PR,SC,TN,TX,UT,VA,VT,WI","25-CA-400645"],["Bethlehem Steel Corporation","bethlehem-steel-corporation.html",543,521,13,0,"2003-04-24","emp","bethlehem-steel",3,"IN,KY,MD,NY,PA,TX,WA","25-CA-028685"],["National Association of Letter Carriers (United States Postal Service)","national-association-of-letter-carriers-united-states-postal-service.html",538,538,0,49,"2026-11-24","emp","national-association-letter-carriers-united-states-postal-service",3,"AK,AL,AR,AZ,CA,CO,CT,DC,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,SC,TN,TX,UT,VA,WA,WI","25-CB-399952"],["Verizon","verizon.html",517,510,6,4,"2026-09-04","emp","verizon",1,"AL,CA,DC,DE,FL,IL,IN,KY,MA,MD,ME,MO,NC,NH,NJ,NY,OH,PA,RI,TX,VA,WA,WV","29-CA-394224"],["First Transit, Inc.","first-transit-inc.html",517,320,191,0,"2023-04-25","emp","first-transit",2,"AL,AZ,CA,CO,CT,DC,DE,FL,GA,IL,IN,KY,MA,MD,MN,MO,MS,NC,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,TN,TX,VA,WA","10-RC-316773"],["Pacific Maritime Association","pacific-maritime-association.html",507,507,0,9,"2026-11-09","emp","",0,"CA,OR,WA","20-CA-398873"],["Akal Security, Inc.","akal-security-inc.html",497,372,114,0,"2019-11-20","emp","akal-security",3,"AR,AZ,CA,CO,CT,DC,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OK,OR,PA,PR,SD,TN,TX,VA,VT,WA,WI,WV","02-CA-252184"],["Frito Lay Inc","frito-lay-inc.html",495,424,66,3,"2026-10-14","emp","frito-lay",1,"AK,AL,AR,AZ,CA,CO,CT,FL,GA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NY,OH,OR,PA,RI,TN,TX,VA,WA,WI","14-CA-397044"],["APWU (United States Postal Service)","apwu-united-states-postal-service.html",489,489,0,51,"2026-12-03","emp","",0,"AK,AL,AZ,CA,CO,CT,DC,DE,FL,GA,IA,ID,IL,IN,KS,KY,LA,MD,MI,MN,MO,MS,MT,NC,ND,NE,NJ,NV,NY,OH,OK,PA,PR,SC,TN,TX,UT,VA,WA,WI","05-CB-400611"],["General Electric Company","general-electric-company.html",479,441,33,0,"2023-07-21","emp","general-electric",6,"AL,AR,CA,CT,GA,IA,IL,IN,KY,MA,MI,MO,NC,NJ,NM,NY,OH,OR,PA,PR,RI,TN,TX,VA,VT,WA,WI,WV,WY","01-CA-322217"],["King Soopers, Inc.","king-soopers-inc.html",467,439,22,3,"2026-08-26","emp","king-soopers",1,"CO,ID","27-CA-393731"],["International Paper Company","international-paper-company.html",466,427,38,0,"2026-02-09","emp","international-paper",7,"AL,AR,CA,CT,FL,GA,IA,IL,IN,KY,LA,MA,MD,ME,MI,MN,MO,MS,NC,NH,NY,OH,OK,OR,PA,SC,TN,TX,VA,WI","10-CA-380850"],["MV Transportation, Inc.","mv-transportation-inc.html",466,308,152,4,"2026-11-17","emp","mv-transportation",1,"AZ,CA,CO,DC,FL,GA,IL,KS,LA,MA,MD,MI,MN,NC,NV,NY,OH,OK,PA,TX,VA,WA","20-CA-399622"],["American Building Maintenance","american-building-maintenance.html",453,430,22,0,"2023-11-15","emp","american-building-maintenance",4,"AK,CA,CO,CT,DC,GA,IL,MA,MI,MN,MO,NY,OH,OK,OR,PA,TX,VA,WA,WI","02-CA-330530"],["MVM, Inc","mvm-inc.html",445,372,55,8,"2026-11-16","emp","mvm",2,"AZ,CA,CO,DC,IA,KY,MA,MD,MN,MO,NE,NH,NJ,NM,NY,PA,PR,TX,VA,VI,VT","16-CA-399551"],["Durham School Services","durham-school-services.html",444,369,72,23,"2026-11-19","emp","durham-school-services",3,"AK,CA,CT,FL,IA,ID,IL,IN,LA,MA,MD,MI,MO,MS,NJ,NM,NY,OR,PA,RI,SC,TN,TX,WA,WI","19-CA-399595"],["General Motors Corporation","general-motors-corporation.html",432,411,21,1,"2025-01-27","emp","general-motors",6,"AL,AZ,CA,GA,IL,IN,KS,KY,LA,MA,MD,MI,MO,MS,NC,NJ,NY,OH,OK,PA,TN,TX,WI,WV","15-CA-359200"],["The Boeing Company","the-boeing-company.html",407,363,38,15,"2026-11-18","emp","boeing",7,"AL,AZ,CA,CO,FL,GA,ID,KS,MO,OK,OR,PA,SC,TX,UT,WA","19-CA-399571"],["UFCW LOCAL 7 (JBS SWIFT)","ufcw-local-7-jbs-swift.html",406,406,0,0,"2013-09-09","emp","",0,"CO","27-CB-112889"],["Georgia Pacific Corporation","georgia-pacific-corporation.html",406,341,60,0,"2023-12-06","emp","georgia-pacific",6,"AL,AR,AZ,CA,CO,FL,GA,IA,IL,IN,KY,LA,MD,ME,MI,MN,MO,MS,MT,NC,NM,NV,NY,OH,OK,OR,PA,SC,TN,TX,VA,WA,WI,WV","19-CA-331431"],["Consolidated Freightways","consolidated-freightways.html",398,386,9,0,"2003-03-11","emp","consolidated-freightways",1,"AL,AZ,CA,CO,CT,FL,GA,HI,IL,IN,KY,LA,MA,MD,MI,MN,MO,MT,NC,NE,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,TN,TX,WA,WI,WY","01-CA-040744"],["Aramark","aramark.html",389,321,61,9,"2026-11-25","emp","aramark",4,"AR,AZ,CA,CO,CT,DC,FL,GA,IL,IN,KY,LA,MA,MD,MI,MN,MO,NC,NJ,NM,NV,NY,OH,OR,PA,RI,SC,TN,TX,VA,WA,WI","18-CA-400161"],["AMERICAN RED CROSS","american-red-cross.html",388,309,73,9,"2026-08-31","emp","american-red-cross",1,"AL,AR,CA,CT,DC,FL,GA,IA,ID,IL,IN,KY,MA,MD,ME,MI,MN,MO,NC,NE,NH,NY,OH,OK,OR,PA,SC,TN,TX,UT,VA,WA,WI,WV","09-UD-394013"],["National Rural Letter Carriers\u2019 Association (United States Postal Service)","national-rural-letter-carriers-association-united-states-postal-service.html",388,388,0,40,"2026-12-08","emp","national-rural-letter-carriers-association-united-states-postal-service",1,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,NC,NE,NH,NJ,NM,NV,OH,OK,OR,PA,PR,SC,SD,TN,TX,UT,VA,WA,WI,WV,WY","15-CB-400972"],["Roadway Express","roadway-express.html",376,365,9,0,"2009-02-26","emp","roadway-express",2,"AL,AZ,CA,CO,CT,FL,GA,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NH,NJ,NM,NV,NY,OH,OK,PA,RI,SC,TN,TX,UT,VA,VT,WA,WI","26-CA-023320"],["Interstate Brands Corporation","interstate-brands-corporation.html",375,297,69,0,"2012-03-30","emp","interstate-brands",7,"AR,AZ,CA,CO,CT,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MT,NC,NE,NM,NV,NY,OH,OK,PA,RI,TN,TX,UT,VA,WA,WI,WV","21-CA-077839"],["Waste Management","waste-management.html",370,261,104,7,"2026-11-12","emp","waste-management",3,"AL,AR,AZ,CA,CO,CT,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MI,MN,MO,MS,NH,NJ,NV,NY,OH,PA,PR,TN,TX,VA,WA,WI,WV","21-CA-399250"],["United States Post office","united-states-post-office.html",335,334,1,11,"2026-11-23","emp","united-states-post-office",1,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,IA,IL,IN,KS,LA,MA,MD,MI,MN,MO,MS,NC,NE,NJ,NM,NV,NY,OH,OK,PA,PR,RI,SC,TN,TX,UT,VA,VI,WA,WI","25-CA-399752"],["Johnson Controls, Inc.","johnson-controls-inc.html",319,246,71,4,"2026-12-03","emp","johnson-controls",2,"AL,AR,CA,CO,CT,FL,GA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NV,NY,OH,OR,PA,PR,SC,TN,TX,UT,VA,VT,WA,WI","05-CA-400597"],["AVONDALE INDUSTRIES","avondale-industries.html",312,312,0,0,"2013-09-10","emp","avondale-industries",1,"LA,MS","15-CA-113190"],["Hertz Corporation","hertz-corporation.html",312,231,79,2,"2026-11-19","emp","hertz",5,"AL,AZ,CA,CO,CT,FL,GA,HI,IL,IN,KY,LA,MA,MD,MI,MN,MO,MS,NC,NE,NJ,NM,NY,OH,OK,PA,TN,TX,UT,VA,WA,WV","31-CA-399700"],["Bimbo Bakeries USA","bimbo-bakeries-usa.html",304,293,11,32,"2026-12-04","emp","bimbo-bakeries-usa",1,"AZ,CA,CO,CT,FL,GA,IA,IL,KS,KY,MD,MN,MO,MS,NC,NE,NJ,NM,NV,NY,OH,OK,OR,PA,TX,UT,WA,WI,WV","31-CA-400599"],["Kroger","kroger.html",304,300,3,33,"2026-11-25","emp","kroger",6,"AK,AL,AR,CA,CO,GA,IL,IN,KS,KY,LA,MI,MO,MS,NC,NV,OH,SC,TN,TX,VA,WV","16-CA-400212"],["U.S.P.S","u-s-p-s.html",300,299,1,0,"2019-03-27","emp","",0,"AR,CA,CO,CT,DE,FL,ID,IL,KY,MD,NC,NJ,NY,OH,OK,PA,SC,TX,VT,WA,WI,WY","08-CA-238601"],["Southern California Gas Company","southern-california-gas-company.html",299,295,4,0,"2024-08-30","emp","southern-california-gas",3,"CA","21-CA-349444"],["Verizon New Jersey, Inc.","verizon-new-jersey-inc.html",295,295,0,0,"2025-02-24","emp","verizon-new-jersey",3,"NJ","22-CA-361513"],["Chrysler Corporation","chrysler-corporation.html",288,267,21,0,"2023-09-26","emp","chrysler",5,"AL,AZ,DE,GA,IL,IN,MI,MN,MO,NY,OH,TN,TX,WI","16-CA-327092"],["Southwestern Bell Telephone Company","southwestern-bell-telephone-company.html",279,278,0,0,"2019-02-25","emp","southwestern-bell-telephone",2,"AR,KS,MO,OK,TN,TX","16-CA-236563"],["Healthcare Services Group, Inc.","healthcare-services-group-inc.html",277,148,129,1,"2025-06-13","emp","healthcare-services-group",2,"AL,AR,CA,CT,DC,DE,FL,GA,IL,KY,MA,MD,MI,MN,MO,MS,MT,NC,NJ,NY,OH,PA,RI,TN,TX,VA,WA,WI,WV","04-RC-367475"],["The Wackenhut Corporation","the-wackenhut-corporation.html",276,210,58,0,"2011-07-07","emp","wackenhut",5,"AR,AZ,CA,CT,DC,FL,HI,IL,IN,LA,MA,MD,MI,MN,MO,MS,NJ,NY,OH,OR,PA,TN,TX,VT,WI","03-CA-028108"],["Southern California Edison Company","southern-california-edison-company.html",270,229,40,0,"2025-12-30","emp","southern-california-edison",3,"CA,NV","21-CA-378030"],["United States Postal Services","united-states-postal-services.html",268,268,0,20,"2026-11-17","emp","",0,"AL,AR,AZ,CA,CO,CT,DC,FL,GA,IA,IL,IN,KY,LA,MD,MI,MN,MO,MS,NC,NE,NJ,NM,NV,NY,OH,OK,PA,PR,RI,SC,TN,TX,UT,VA,VI,VT","22-CA-399594"],["Transdev Services Inc.","transdev-services-inc.html",268,170,92,14,"2026-11-24","emp","transdev-services",1,"AL,AZ,CA,CO,CT,DE,FL,GA,ID,IL,KS,LA,MA,MD,MI,MN,MS,NC,NJ,NV,NY,OH,OR,PA,RI,TX,VA,WA,WI","28-CA-399981"],["A T & T","a-t-and-t.html",267,263,2,0,"2013-10-28","emp","a-t-t",4,"AR,AZ,CA,CO,CT,DC,FL,GA,IL,IN,LA,MA,MD,MI,MN,MO,NC,NJ,NM,NY,OH,OR,PA,PR,SC,TX,VA,WA,WI,WV","08-CA-115793"],["AT&T Communications","at-and-t-communications.html",264,259,2,0,"2024-07-23","emp","at-t-communications",2,"AZ,CA,CO,DE,FL,GA,IL,KY,MA,MD,MI,MN,MO,NC,NE,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,TN,TX,VA,WI,WV","12-CA-346857"],["Alcoa Inc.","alcoa-inc.html",260,258,2,0,"2023-08-25","emp","alcoa",3,"AR,AZ,IA,IN,MD,MS,NY,OH,PA,TN,TX,VA,WA","25-CA-324589"],["Rite Aid Corporation","rite-aid-corporation.html",253,203,46,0,"2019-06-28","emp","rite-aid",2,"CA,DC,KY,MD,MI,NJ,NV,NY,OH,OR,PA,SC,WA,WV","19-CA-244280"],["United States Steel Corporation","united-states-steel-corporation.html",251,246,5,2,"2026-09-02","emp","united-states-steel",3,"AL,CA,DC,IL,IN,MD,MI,MN,OH,PA,TX,WI","13-CA-394152"],["American Postal Workers Union, AFL-CIO (United States Postal Service)","american-postal-workers-union-afl-cio-united-states-postal-service.html",250,250,0,9,"2026-12-02","emp","american-postal-workers-union-afl-cio-united-states-postal-service",1,"AL,AZ,CA,CO,DC,DE,FL,GA,ID,IL,IN,KY,LA,MA,MD,ME,MI,MN,MO,MS,NC,NE,NH,NJ,NV,NY,OH,OK,PA,PR,RI,SC,TN,TX,VA,VI,VT,WA,WI,WV","10-CB-400974"],["1199SEIU, United Healthcare Workers East (SUNY Downstate Long Island College Hospital)","1199seiu-united-healthcare-workers-east-suny-downstate-long-island-college-hospital.html",247,247,0,0,"2013-05-01","emp","",0,"NY","29-CB-104579"],["Securitas Security Services USA, Inc.","securitas-security-services-usa-inc.html",244,199,42,8,"2026-10-27","emp","securitas-security-services-usa",2,"AK,AZ,CA,CO,CT,DC,FL,HI,IL,IN,MA,MD,ME,MI,MN,MO,NC,NY,OH,PA,WA,WI","19-CA-397956"],["Asplundh Tree Expert Co.","asplundh-tree-expert-co.html",240,126,108,0,"2024-02-29","emp","asplundh-tree-expert",4,"AR,AZ,CA,CO,CT,DE,FL,HI,IA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,NH,NJ,NY,OH,OK,OR,PA,TN,TX,UT,VA,WA,WI,WV","25-RC-336872"],["Packaging Corporation of America","packaging-corporation-of-america.html",239,215,22,6,"2026-05-15","emp","packaging-america",2,"AL,AZ,CA,CO,FL,GA,IA,ID,IL,IN,MI,MN,MO,MS,NC,NE,NJ,NY,OH,OR,PA,TN,TX,UT,VA,WA,WI,WV","18-CA-387422"],["Cintas Corporation","cintas-corporation.html",238,193,41,3,"2026-11-18","emp","cintas",3,"AL,AR,CA,CT,FL,GA,IL,IN,KY,MA,MD,MI,MN,MO,MS,NC,NE,NJ,NV,NY,OH,OK,OR,PA,TX,VA,WA,WI,WV","28-CA-400080"],["Anheuser-Busch, Inc.","anheuser-busch-inc.html",238,230,6,0,"2018-12-04","emp","anheuser-busch",4,"CA,CO,FL,GA,MA,MO,NH,NJ,NY,OH,TX,VA","31-CA-232195"],["U S West Communications","u-s-west-communications.html",237,229,8,0,"2000-07-18","emp","",0,"AZ,CO,IA,MN,MT,ND,NE,NM,OR,TX,UT,WA,WY","28-CA-016613"],["Republic Services","republic-services.html",235,222,13,12,"2026-11-16","emp","republic-services",2,"AR,AZ,CA,FL,GA,IA,IL,IN,LA,MA,MD,MI,MO,MT,NJ,NV,NY,OH,OR,PA,PR,TN,TX,UT,WA,WV","32-CA-399680"],["Trader Joe's","../groups/trader-joes.html",234,224,10,65,"2026-11-30","big","",11,"AR,AZ,CA,CO,CT,DC,FL,IL,KY,MA,MN,MO,NV,NY,OK,PA,TX,VA,VT","13-CA-400134"],["Pony Express Courier Corp.","pony-express-courier-corp.html",230,169,60,0,"1999-02-26","emp","",0,"AL,CA,CO,FL,GA,IA,ID,IL,IN,KY,MI,MN,MO,NC,NE,OH,OR,PA,SC,TN,TX,UT,WA,WI,WV","16-CA-019780"],["CABELL HUNTINGTON HOSPITAL","cabell-huntington-hospital.html",225,223,0,5,"2026-11-12","emp","cabell-huntington-hospital",2,"KY,OH,WV","09-CA-399306"],["Coastal International Security, Inc","coastal-international-security-inc.html",225,184,33,0,"2018-05-14","emp","coastal-international-security",4,"AL,DC,FL,GA,KS,KY,LA,MD,NM,SC,TX,VA","05-CA-220195"],["ABM","abm.html",225,218,6,8,"2026-10-01","emp","abm",4,"CA,CO,CT,DC,FL,GA,IA,IL,IN,MA,MD,MI,MN,NJ,NY,OH,OR,PA,TX,VA,WA,WI","02-CA-397270"],["Baldor Electric Company","baldor-electric-company.html",221,221,0,0,"2012-10-05","emp","baldor-electric",1,"AR,IN,MO","26-CA-090720"],["San Francisco Newspaper Agency","san-francisco-newspaper-agency.html",221,213,6,0,"2002-05-30","emp","",0,"CA","20-CA-030692"],["Verizon Communications","verizon-communications.html",219,219,0,2,"2026-11-25","emp","verizon-communications",3,"CA,DE,FL,IN,KY,MA,MD,NC,NJ,NY,PA,RI,TX,VA,WV","06-CA-400074"],["Stone Container Corporation","stone-container-corporation.html",216,195,16,0,"2010-12-07","emp","stone-container",1,"AL,AR,AZ,CA,CO,CT,FL,GA,IA,IL,IN,KY,LA,MD,MI,MN,MO,MS,MT,NC,NE,NJ,NY,OH,PA,SC,SD,TN,TX,VA,WV","10-CA-038728"],["Lucent Technologies","lucent-technologies.html",212,209,1,0,"2006-09-06","emp","lucent-technologies",1,"AZ,CA,CO,CT,FL,GA,IA,IN,LA,MA,MD,MI,MN,NC,NE,NJ,NY,OH,OK,PA,TX,VA,WA,WI","01-CA-043449"],["E.I. DuPont deNemours & Co.","e-i-dupont-denemours-and-co.html",208,197,1,0,"2017-08-10","emp","e-i-dupont-denemours",4,"DE,IA,IN,KY,MI,NJ,NY,PA,SC,TN,VA","03-CA-204063"],["Fred Meyer Inc.","fred-meyer-inc.html",206,143,48,0,"2024-03-05","emp","fred-meyer",1,"AK,AZ,ID,MT,OR,WA","19-CA-337210"],["APWU","apwu.html",203,203,0,3,"2026-07-30","emp","",0,"AL,AZ,CA,CO,DC,DE,FL,GA,HI,ID,IL,IN,KS,MI,MN,NC,NJ,NV,NY,OH,OK,OR,PA,PR,SC,TN,TX,UT,VA,VI,VT,WA,WI,WY","12-CB-391925"],["Culinary Workers Union Local 226 a/w UNITE HERE International Union (Signature Condominiums at MGM Grand)","culinary-workers-union-local-226-a-w-unite-here-international-union-signature-condominiums.html",202,202,0,202,"2026-08-19","emp","",0,"NV","28-CB-393748"],["KING'S DAUGHTERS MEDICAL CENTER","king-s-daughters-medical-center.html",202,200,0,0,"2014-09-03","emp","",0,"KY","09-CA-135956"],["Hilton Waikoloa Village","hilton-waikoloa-village.html",201,200,1,0,"2025-04-18","emp","",0,"CA,HI","20-CA-364091"],["Coca-Cola Bottling Company","coca-cola-bottling-company.html",200,167,32,0,"2025-02-26","emp","coca-cola-bottling",3,"AL,AZ,CA,CO,CT,GA,IA,IL,IN,LA,MA,MD,ME,MI,MO,MT,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,RI,TN,TX,VA,VI,WA,WI,WV","07-CA-361342"],["Sears Roebuck and Co.","sears-roebuck-and-co.html",200,121,75,0,"2017-06-22","emp","sears-roebuck",4,"AZ,CA,CO,CT,DE,FL,GA,IA,IL,IN,KY,MA,MI,MN,MO,NC,NJ,NY,OH,OR,PA,SC,TN,TX,WA,WI","13-CA-201101"],["PPG Industries, Inc.","ppg-industries-inc.html",197,144,49,0,"2024-07-24","emp","ppg-industries",1,"AL,AR,AZ,CA,CO,FL,GA,IA,IL,IN,KY,LA,MI,MN,MO,MT,NC,NH,NY,OH,OK,PA,TN,TX,WA,WI,WV","31-RC-346885"],["Lear Corporation","lear-corporation.html",196,193,3,5,"2026-11-18","emp","lear",2,"AL,DE,GA,IA,IL,IN,KY,MI,MO,OH,OK,TN,TX,VA,WI","16-CA-399773"],["FCA US LLC","fca-us-llc.html",194,193,1,1,"2025-09-26","emp","",0,"GA,IL,IN,MA,MI,MN,OH,OR,TX,WI","07-CA-374345"],["Bridgestone/Firestone, Inc.","bridgestone-firestone-inc.html",193,159,33,0,"2011-11-07","emp","bridgestone-firestone",1,"AL,AR,AZ,CA,CT,GA,HI,IA,IL,IN,MO,ND,NY,OH,OK,OR,PA,TN,TX,WA","18-CA-068318"],["Kellogg Company","kellogg-company.html",191,186,2,5,"2025-09-18","emp","kellogg",3,"CA,CT,IL,KS,MI,NE,OH,PA,TN","15-CA-373644"],["Yale University","yale-university.html",190,173,16,3,"2026-08-17","emp","",0,"CT","01-CA-393010"],["Frontier Communications","frontier-communications.html",189,181,5,10,"2026-10-23","emp","frontier-communications",4,"AL,CA,CT,FL,GA,ID,IL,IN,MI,MN,NC,NY,OH,PA,SC,TN,TX,UT,WI,WV","31-CA-397836"],["Airborne Express","airborne-express.html",188,172,16,0,"2005-03-07","emp","airborne-express",1,"CA,CO,CT,FL,IL,IN,LA,MA,MD,MI,MO,NC,NH,NJ,NY,OH,OR,PA,RI,TX,VA,WA,WI,WV","36-CA-009741"],["Renzenberger, Inc.","renzenberger-inc.html",186,94,91,0,"2018-05-16","emp","renzenberger",2,"CA,DE,IA,IL,IN,KS,LA,MA,MD,MN,MO,NJ,NM,NV,NY,OH,PA,TX,WA,WI,WY","19-RC-220401"],["Kaiser Foundation Hospitals","kaiser-foundation-hospitals.html",185,158,21,13,"2026-12-07","emp","kaiser-foundation-hospitals",3,"CA,HI,OH,OR","32-CA-400826"],["Lockheed Martin","lockheed-martin.html",185,150,34,11,"2026-12-02","emp","lockheed-martin",2,"AL,AR,AZ,CA,CO,FL,GA,HI,IL,KY,LA,MD,MS,NC,NJ,NM,NV,NY,OH,PR,SC,TX,UT,VA,VT,WA","32-RC-400423"],["Boston Medical Center","boston-medical-center.html",179,162,12,0,"2024-10-25","emp","boston-medical-center",1,"MA","01-CA-353537"],["AT &T INFORMATION SYSTEMS","at-and-t-information-systems.html",179,137,41,0,"1990-09-04","emp","at-t-information-systems",1,"AL,AR,AZ,CA,CO,CT,DC,GA,IL,IN,LA,MA,MD,MO,NE,NH,NJ,NM,NY,OH,OK,OR,PA,RI,TX,VA,WI","01-CA-027601"],["Howard University Hospital","howard-university-hospital.html",179,175,3,6,"2026-09-18","emp","howard-university-hospital",2,"DC","05-CA-395404"],["SBC","sbc.html",178,177,1,0,"2007-01-04","emp","sbc",2,"AZ,CA,CT,IL,IN,MI,MO,NJ,OH,OK,TX","16-CA-025377"],["ROCKWELL INTERNATIONAL","rockwell-international.html",178,174,3,0,"1997-09-26","emp","rockwell-international",1,"CA,CO,IA,IL,IN,KY,NC,NV,OH,OK,PA,TX,WA,WI","11-CA-017688"],["New York University","new-york-university.html",178,153,22,2,"2026-05-26","emp","",0,"NY","02-CA-388018"],["Wackenhut Services, Inc.","wackenhut-services-inc.html",177,129,40,0,"2013-07-02","emp","wackenhut-services",2,"CA,CO,DC,FL,GA,LA,MD,MO,NJ,NM,NV,OK,RI,SC,TN,TX,VA,WA","05-RC-108435"],["Inter-Con Security Systems, Inc.","inter-con-security-systems-inc.html",177,146,28,7,"2026-11-11","emp","inter-con-security-systems",1,"AK,CA,CT,DC,GU,IL,IN,LA,MD,MI,MO,MS,NH,NJ,NV,NY,TN,TX,VA,WA","10-CA-399011"],["Public Service Company of Colorado","public-service-company-of-colorado.html",176,146,25,2,"2026-11-12","emp","public-service-colorado",1,"CO","27-CA-399139"],["Westinghouse Electric Corporation","westinghouse-electric-corporation.html",174,163,6,0,"2009-06-08","emp","westinghouse-electric",4,"AK,AL,CA,CT,GA,ID,IL,IN,MD,MI,MO,NC,NJ,NM,NY,OH,PA,TN,TX,VA","06-CA-036489"],["Burns International Security Services","burns-international-security-services.html",172,151,15,0,"2006-01-12","emp","burns-international-security-services",1,"AL,AR,CA,CT,DC,HI,IL,IN,MA,MD,MI,MN,MO,MT,NH,NM,NY,OH,PA,RI,TN,TX,WA,WI","29-CA-027370"],["Weyerhaeuser Company","weyerhaeuser-company.html",172,151,16,1,"2026-10-08","emp","weyerhaeuser",4,"AL,AR,CA,HI,IA,IL,IN,KY,LA,MI,MN,MS,NC,NJ,OH,OK,OR,PA,TN,VA,WA,WI","15-CA-396729"],["Union-Tribune Publishing Company","union-tribune-publishing-company.html",170,164,3,0,"2009-01-23","emp","union-tribune-publishing",1,"CA","21-CA-038675"],["ABM Janitorial Services","abm-janitorial-services.html",169,159,9,0,"2024-09-20","emp","abm-janitorial-services",1,"CA,CO,CT,DC,IA,IL,IN,MA,MD,MI,MN,MO,NJ,NY,OH,PA,TN,TX,VA,WI","06-CA-350959"],["Aramark Uniform Services","aramark-uniform-services.html",169,139,27,0,"2023-09-01","emp","aramark-uniform-services",4,"AL,AR,AZ,CA,CO,FL,GA,IA,IL,IN,KS,KY,MA,MD,MI,MN,MO,NC,NE,NJ,NV,NY,OH,OK,OR,PA,PR,TN,TX,UT,VA,WA,WI","16-CA-325178"],["National Grid","national-grid.html",168,163,3,2,"2025-06-12","emp","national-grid",1,"MA,NY,RI","03-CA-367410"],["American Postal Workers Union, AFL-CIO","american-postal-workers-union-afl-cio.html",167,165,2,1,"2026-04-08","emp","",0,"AL,AZ,CA,CO,CT,DC,DE,FL,GA,IL,KY,LA,MA,MD,ME,MI,MO,NC,NH,NJ,NV,NY,OH,PA,PR,RI,SC,TN,TX,VA,VT,WI,WV","22-CB-384638"],["AMERITECH","ameritech.html",167,161,0,0,"2002-10-29","emp","ameritech",1,"IL,IN,MI,NC,OH,WI","09-CA-039716"],["CONTINENTAL BAKING COMPANY","continental-baking-company.html",166,127,38,0,"1997-02-18","emp","",0,"AR,AZ,CA,CO,CT,FL,GA,IA,IL,IN,LA,MA,MD,MI,MN,MO,NC,NE,NJ,NY,OH,OK,OR,PA,TN,TX,UT,VA,WA,WI","05-CA-026856"],["Transdev","transdev.html",165,155,10,19,"2026-11-30","emp","transdev",2,"AZ,CA,CO,CT,DC,GA,IL,KS,MA,MD,MI,MN,MS,NC,NJ,NV,NY,OH,PA,TX,VA,WA,WI","28-CA-400374"],["Qwest Communications","qwest-communications.html",165,164,1,0,"2011-07-29","emp","qwest-communications",2,"AZ,CO,IA,ID,MA,MN,MT,NE,NJ,NM,OR,SD,WA,WY","18-CA-061907"],["Tyson Foods, Inc.","tyson-foods-inc.html",163,137,25,1,"2026-09-28","emp","tyson-foods",2,"AL,AR,CA,GA,IA,IL,IN,KS,KY,MI,MO,MS,NC,NE,NH,NY,OK,PA,TN,TX,VA,WA,WI","15-CA-395799"],["Ralphs Grocery Company","ralphs-grocery-company.html",160,142,18,3,"2026-02-27","emp","ralphs-grocery",3,"CA","21-CA-381968"],["Ryder Truck Rental, Inc.","ryder-truck-rental-inc.html",160,83,70,2,"2026-08-13","emp","ryder-truck-rental",2,"AZ,CA,CT,FL,GA,HI,IA,IL,IN,KY,MA,MD,MI,MO,NC,NJ,NV,NY,OH,OK,PA,RI,TN,TX,UT,VA,WI,WV","14-RC-392781"],["Howard Industries, Inc.","howard-industries-inc.html",160,156,2,0,"2021-03-08","emp","howard-industries",1,"LA,MS","15-CA-273785"],["Airgas USA LLC","airgas-usa-llc.html",159,109,50,9,"2026-11-04","emp","airgas-usa",2,"CA,CT,HI,IL,IN,KS,MA,MD,ME,MI,MO,NH,NJ,NV,NY,OH,PA,RI,TN,TX,WA,WV","06-RC-398546"],["National Association of Letter Carriers","national-association-of-letter-carriers.html",159,159,0,1,"2026-11-05","emp","",0,"AL,AR,CA,CO,CT,DC,FL,GA,ID,IL,IN,KS,KY,LA,MA,MI,MN,MO,NC,NJ,NV,NY,OK,PA,PR,RI,SC,TN,TX,UT,VA,WI,WY","22-CB-398794"],["Allied Universal","allied-universal.html",157,138,19,19,"2026-11-06","emp","allied-universal",4,"AL,CA,CO,CT,DC,FL,GA,HI,IL,IN,LA,MA,MD,MI,MN,MO,NC,NH,NJ,NV,NY,OH,OR,PA,TX,VA,WA,WV","15-CA-398846"],["Fred Meyer Stores, Inc.","fred-meyer-stores-inc.html",156,111,45,3,"2026-10-16","emp","fred-meyer-stores",1,"AK,ID,OR,WA","19-CA-397190"],["Local 32BJ SEIU","local-32bj-seiu.html",154,154,0,1,"2023-11-21","emp","local-32bj-seiu",1,"FL,NJ,NY","02-CB-331031"],["Allied Universal Security Services","allied-universal-security-services.html",153,141,11,29,"2026-12-09","emp","allied-universal-security-services",2,"AZ,CA,CO,CT,DC,GA,HI,IL,IN,MI,MN,MO,NC,NJ,NV,NY,OH,OR,PA,TN,TX,VA,WA","31-CA-401031"],["Cargill, Inc.","cargill-inc.html",152,110,39,0,"2026-06-05","emp","cargill",2,"AL,AR,CA,CO,FL,GA,IA,IL,IN,KS,LA,MI,MN,MO,NC,NY,OH,TN,TX,UT,VA,WI","27-CA-388463"],["Able Building Maintenance","able-building-maintenance.html",152,151,1,0,"2022-09-15","emp","able-building-maintenance",3,"CA,CO,DC,MA,MN,PA","20-CA-303591"],["Otis Elevator Company","otis-elevator-company.html",151,150,1,0,"2025-05-23","emp","otis-elevator",3,"AR,CA,CO,CT,FL,GA,GU,HI,IL,IN,KS,LA,MA,MD,MI,MN,MO,NC,NJ,NV,NY,OH,OK,PA,PR,TN,TX,VA,WA,WI","12-CA-366222"],["Lucky Stores, Inc.","lucky-stores-inc.html",150,132,17,0,"1999-07-26","emp","",0,"AZ,CA,IL,NM,NV,TX,WA","21-CA-033433"],["Cape Cod Hospital","cape-cod-hospital.html",149,140,2,1,"2025-02-24","emp","",0,"MA","01-CA-360852"],["Cedars-Sinai Medical Center","cedars-sinai-medical-center.html",148,144,4,6,"2026-11-18","emp","",0,"CA","31-CA-399589"],["Tower Automotive","tower-automotive.html",146,140,6,0,"2019-08-21","emp","tower-automotive",1,"IL,IN,KY,MI,MS,OH,TN,WI","07-CA-247009"],["Holiday Inn","holiday-inn.html",146,110,33,0,"2025-04-18","emp","",0,"AZ,CA,FL,GA,HI,IL,IN,LA,MA,MI,MN,MO,MS,NH,NJ,NM,NV,NY,OH,PA,RI,SC,TN,WA,WI,WV","10-CA-364054"],["DHL EXPRESS","dhl-express.html",146,139,7,7,"2026-10-23","emp","dhl-express",2,"CA,CT,FL,IL,IN,KY,MA,MD,MI,MO,NJ,NY,OH,OR,PA,RI,TX,VA,WA","09-CA-397965"],["Yellow Freight System, Inc.","yellow-freight-system-inc.html",146,136,7,0,"2004-06-16","emp","yellow-freight-system",1,"AZ,CA,CO,CT,FL,GA,IL,IN,LA,MA,MD,ME,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OK,OR,PA,RI,TN,TX,VA,WI","10-CA-035065"],["AK Steel Corporation","ak-steel-corporation.html",144,139,2,0,"2019-08-09","emp","ak-steel",3,"IN,KY,MI,OH,PA","06-CA-246457"],["Meijer, Inc.","meijer-inc.html",144,143,1,2,"2026-08-25","emp","meijer",2,"IL,IN,KY,MI,OH","07-CA-393910"],["Stericycle, Inc.","stericycle-inc.html",143,86,56,11,"2026-11-13","emp","stericycle",2,"CA,DC,GA,IL,IN,KY,LA,MD,MI,MO,NC,NJ,NY,OH,PA,PR,RI,WA,WI","01-RC-399178"],["Avis Rent a Car","avis-rent-a-car.html",143,105,38,1,"2026-11-16","emp","avis-rent-a-car",1,"CA,CO,CT,DC,FL,HI,IL,IN,KY,LA,MA,MD,MI,NC,NJ,NV,NY,OH,OK,PA,PR,RI,SC,TN,TX,UT,WA,WI","22-CA-399568"],["G&D Integrated Manufacturing, LLC.","g-and-d-integrated-manufacturing-llc.html",143,142,1,0,"2022-06-03","emp","g-d-integrated-manufacturing",1,"IL","25-CA-296970"],["U.S. Post Office","u-s-post-office.html",142,142,0,0,"2006-04-10","emp","",0,"AZ,CA,CT,DC,FL,GA,IA,IL,IN,LA,MA,MI,MN,MO,MS,NC,NE,NJ,NV,NY,OH,OK,PA,TN,TX,VI,WA,WI,WY","31-CA-027793"],["Sodexo","sodexo.html",142,123,16,6,"2026-11-02","emp","sodexo",2,"AL,AZ,CA,CO,CT,DC,DE,FL,GA,IL,LA,MA,MD,MI,MN,MO,MT,NC,NJ,NV,NY,OH,OK,PA,RI,SC,TN,TX,UT,VA,WA,WI","31-CA-398304"],["SecTek, Inc.","sectek-inc.html",141,90,44,0,"2026-04-02","emp","sectek",3,"CA,CT,DC,KY,MD,NE,NH,NY,OH,PA,VA,WA","29-RC-384138"],["DANA CORPORATION","dana-corporation.html",141,129,12,3,"2025-05-27","emp","dana",7,"AR,CA,CT,IN,KY,MI,MO,NC,OH,OK,PA,SC,TN,VA","09-CA-366437"],["United State Postal Service","united-state-postal-service.html",140,139,0,21,"2026-12-08","emp","",0,"AL,AZ,CA,CO,CT,FL,GA,IA,ID,IL,IN,KS,LA,MA,MD,ME,MI,MO,MT,NC,NE,NJ,NV,NY,OH,OK,PA,PR,RI,SC,TX,UT,VA,WA,WI","27-CA-400898"],["Excel Corporation","excel-corporation.html",139,134,5,0,"2004-07-08","emp","excel",2,"CO,IA,KS,MO,NE,TX","27-CA-019123"],["Time Warner Cable","time-warner-cable.html",139,111,25,0,"2016-09-27","emp","time-warner-cable",2,"CA,CT,FL,IL,LA,MA,ME,MN,NC,NE,NJ,NY,OH,PA,SC,TX,WI","29-CA-185167"],["American Telephone and Telegraph Company","american-telephone-and-telegraph-company.html",139,137,0,0,"2013-09-04","emp","american-telephone-telegraph",1,"AL,AZ,CA,DC,GA,IL,LA,MA,MD,MI,MN,MO,NC,NJ,NM,NV,NY,OH,OK,PA,RI,SC,TN,TX,VA,WI","28-CA-112557"],["Yellow Freight Systems, Inc.","yellow-freight-systems-inc.html",139,133,4,0,"2007-10-30","emp","yellow-freight-systems",1,"CA,CO,FL,GA,IA,IL,IN,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OR,PA,RI,TN,TX,VA,WA","05-CA-033904"],["ANGELICA TEXTILE SERVICES","angelica-textile-services.html",136,120,16,0,"2017-01-27","emp","angelica-textile-services",2,"AZ,CA,FL,GA,IL,MA,MO,NC,NY,OH,RI,SC,TN,TX,UT","01-CA-192104"],["Mercy Health Partners, Hackley Campus","mercy-health-partners-hackley-campus.html",136,123,11,0,"2020-07-22","emp","mercy-health-partners-hackley-campus",1,"MI","07-CA-263429"],["Yellow Freight","yellow-freight.html",136,134,2,0,"2023-07-21","emp","yellow-freight",4,"CA,CO,GA,IA,IL,IN,KY,MA,MD,MI,MO,NC,NJ,NY,OH,PA,SC,SD,TN,TX,UT,VA,WA,WY","25-CA-322216"],["United Natural Foods Inc.","united-natural-foods-inc.html",135,98,36,8,"2026-10-29","emp","united-natural-foods",2,"AZ,CA,CO,CT,FL,GA,IA,IN,MA,MN,NH,NY,PA,TX,WA,WI","10-CA-398447"],["Bell Atlantic","bell-atlantic.html",135,135,0,0,"2000-10-02","emp","",0,"DE,FL,MA,MD,NC,NJ,NY,PA,VA,VT,WV","03-CA-022733"],["Macy's","macy-s.html",135,125,9,0,"2026-03-06","emp","macy-s",1,"CA,FL,IL,MA,MO,NH,NJ,NY,TX,VA,WA","19-CA-382416"],["Montefiore Medical Center","montefiore-medical-center.html",134,119,13,6,"2026-09-20","emp","",0,"NY","02-CA-396670"],["Goodyear Tire & Rubber Company","goodyear-tire-and-rubber-company.html",134,108,25,4,"2026-03-19","emp","goodyear-tire-rubber",4,"AL,AR,CA,GA,IA,IL,KS,MA,MI,MO,NC,NE,NJ,NY,OH,OK,PA,TN,TX,VA,WI","01-CA-383158"],["Detroit Edison Company","detroit-edison-company.html",134,115,18,0,"2011-05-09","emp","detroit-edison",2,"MI","07-CA-053678"],["General Security Services Corporation","general-security-services-corporation.html",133,100,30,0,"2009-04-08","emp","general-security-services",2,"AL,AZ,CA,CO,IL,IN,MA,MI,MN,NV,OH,OK,OR,PA,PR,WA","08-CA-038253"],["Steamship Trade Association of Baltimore, Inc.","steamship-trade-association-of-baltimore-inc.html",130,130,0,0,"2025-08-05","emp","steamship-trade-association-baltimore",3,"MD","05-CA-370746"],["AT&T Mobility Services LLC","at-and-t-mobility-services-llc.html",130,120,7,7,"2026-09-16","emp","at-t-mobility-services",2,"AL,AZ,CA,CO,DC,FL,GA,IA,IL,KY,LA,MD,MI,MN,MO,MS,NC,NJ,NY,OH,OK,OR,PA,PR,SC,SD,TN,TX,UT,VA,WA,WI","05-CA-395274"],["Pepsi Cola Company","pepsi-cola-company.html",130,93,35,0,"2003-05-08","emp","pepsi-cola",4,"AL,AZ,CA,CT,DE,FL,MD,MI,MO,NC,NH,NJ,NM,NV,NY,OH,PA,RI,TX,UT,WA,WV","01-CA-040912"],["ABM Industries","abm-industries.html",128,126,2,11,"2026-07-20","emp","abm-industries",2,"AL,AZ,CA,CT,FL,IL,MI,NJ,NY,PA,TN,TX","10-CA-391213"],["ADT LLC","adt-llc.html",128,105,23,14,"2026-06-18","emp","adt",1,"AZ,CA,CT,FL,GA,IA,IL,IN,KY,LA,MD,MI,MN,MO,NJ,NY,OH,OR,PA,TN,TX,UT,WA,WI","08-RM-389187"],["Albertsons Inc.","albertsons-inc.html",127,101,21,3,"2026-06-10","emp","albertsons",3,"CA,CO,ID,MT,NM,OR,SD,TX,UT,WA,WY","31-CA-388773"],["National Car Rental","national-car-rental.html",127,84,42,0,"2016-09-28","emp","national-car-rental",1,"CA,FL,GA,HI,IL,KY,MA,MI,MN,MO,NJ,NM,NV,NY,PA,TN,TX,VA,WA","02-CA-185157"],["COLUMBIA UNIVERSITY","columbia-university.html",125,117,7,4,"2026-11-23","emp","",0,"NY,PR,TN","02-CA-400735"],["National Steel and Shipbuilding Company","national-steel-and-shipbuilding-company.html",125,107,17,0,"2008-09-18","emp","",0,"CA","21-AC-000068"],["Professional Transportation Inc","professional-transportation-inc.html",125,98,25,0,"2026-01-26","emp","professional-transportation",2,"AL,CA,FL,GA,IL,IN,KY,MD,MI,MN,MO,MT,NC,ND,OH,PA,TN,TX,WI","31-CA-379887"],["Walt Disney World","walt-disney-world.html",124,120,3,2,"2025-09-10","emp","walt-disney-world",3,"FL","12-CA-373187"],["Keebler Company","keebler-company.html",124,99,21,0,"2008-09-18","emp","keebler",3,"CA,CO,FL,GA,IL,IN,KY,MA,MI,MO,NJ,NY,OH,PA,TN,TX,UT,VA,WA,WI","09-CA-044607"],["Local 600, International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW), AFL-CIO) (Ford Monroe Packaging Center)","local-600-international-union-united-automobile-aerospace-and-agricultural-implement-worke.html",124,124,0,11,"2026-11-24","emp","",0,"MI","07-CB-400081"],["FedEx Freight, Inc.","fedex-freight-inc.html",124,101,23,0,"2021-02-16","emp","fedex-freight",1,"AZ,CA,IL,KY,NC,NJ,NV,PA,TN,TX,VA,WV","28-CA-272918"],["UniFirst Corporation","unifirst-corporation.html",123,71,50,0,"2022-05-13","emp","unifirst",4,"CA,CT,FL,GA,KY,MA,MD,ME,MI,MO,NH,NV,NY,OH,OK,PA,RI,TX,WA,WV","31-CA-296108"],["Browning-Ferris Industries","browning-ferris-industries.html",123,83,40,0,"2011-11-17","emp","",0,"AL,AZ,CA,FL,GA,HI,IL,IN,KY,LA,MA,MD,MI,MO,MS,MT,NC,NJ,NY,OH,PA,PR,RI,TN,TX,VA,WA,WV","08-RC-069087"],["Canteen Corporation","canteen-corporation.html",122,70,45,0,"2022-10-04","emp","canteen",3,"AL,AZ,CA,CT,DE,IA,IL,IN,KY,MD,MI,MN,MO,NC,NJ,NY,OH,PA,TN,TX,UT,WI,WV","04-CA-304578"],["US Foods, Inc.","us-foods-inc.html",122,72,50,8,"2026-12-10","emp","us-foods",2,"AL,AZ,CA,CO,DE,FL,ID,IN,MA,MD,MI,MN,MO,NC,NE,NJ,NV,NY,OH,PA,SC,TX,UT,VA,WA,WI","32-CA-401052"],["APWU (U.S. Postal Service)","apwu-u-s-postal-service.html",122,122,0,0,"2004-01-23","emp","",0,"AK,CA,CO,CT,DC,IA,IL,IN,LA,MN,MO,MT,NJ,OR,TN,WA,WI,WY","27-CB-004565"],["U.S. Postal","u-s-postal.html",121,121,0,0,"2003-09-15","emp","",0,"CO,DC,FL,MA,NC,NH,NY,PA,RI,SC,VA,VT","12-CA-023389"],["Bally's Casino Resort","bally-s-casino-resort.html",121,121,0,0,"2004-10-12","emp","",0,"NV","28-CA-019844"],["Budget Rent A Car","budget-rent-a-car.html",121,68,53,0,"2020-07-06","emp","budget-rent-a-car",2,"AK,AZ,CA,CO,FL,HI,IL,IN,KY,LA,MA,MI,MN,NJ,NV,NY,OH,PA,PR,TX,WA","12-CA-262605"]],"big":[["United Parcel Service","../groups/united-parcel-service.html",10163,10044,111,663,"2026-12-09","big","",970,"AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,PR,RI,SC,SD,TN,TX,UT,VA,VI,VT,WA,WI,WV,WY","15-CB-400964"],["Kaiser Permanente","../groups/kaiser-permanente.html",2901,2840,59,101,"2026-12-09","big","",643,"CA,CO,CT,DC,GA,HI,KS,MA,MD,OH,OR,PA,VA,WA","21-CB-400930"],["Starbucks","../groups/starbucks.html",2627,1506,1120,671,"2026-12-09","big","",65,"AL,AR,AZ,CA,CO,CT,DC,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,ND,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,SD,TN,TX,UT,VA,VT,WA,WI,WV,WY","32-CA-401016"],["Amazon","../groups/amazon.html",1012,999,13,365,"2026-12-07","big","",195,"AL,AR,AZ,CA,CO,DE,FL,GA,HI,IA,IL,IN,KS,KY,LA,MA,MD,MI,MN,MO,MS,NC,NJ,NM,NV,NY,OH,OK,OR,PA,RI,TN,TX,UT,VA,WA,WI","19-CA-400785"],["Walmart","../groups/walmart.html",804,787,17,41,"2026-11-24","big","",103,"AK,AL,AR,AZ,CA,CO,CT,DC,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,SC,SD,TN,TX,UT,VA,WA,WI,WV,WY","16-CA-400632"],["McDonald's","../groups/mcdonalds.html",628,628,0,20,"2026-10-06","big","",378,"AL,AR,AZ,CA,CO,CT,DC,FL,GA,IA,IL,IN,KS,LA,MA,MD,MI,MN,MO,MS,MT,NC,NJ,NM,NV,NY,OH,PA,SC,TN,TX,VA,WI","10-CA-396493"],["Trader Joe's","../groups/trader-joes.html",234,224,10,65,"2026-11-30","big","",11,"AR,AZ,CA,CO,CT,DC,FL,IL,KY,MA,MN,MO,NV,NY,OK,PA,TX,VA,VT","13-CA-400134"],["Home Depot","../groups/home-depot.html",156,146,10,13,"2026-12-08","big","",25,"AZ,CA,CO,CT,FL,GA,HI,IL,LA,MA,MD,MI,MN,MO,NC,NE,NH,NJ,NM,NV,NY,OH,OK,PA,SC,TX,UT,VA,WA,WI","19-CA-400889"],["Tesla","../groups/tesla.html",70,68,1,14,"2026-10-16","big","",8,"CA,CT,FL,MD,NV,NY,PA,TN,TX,VA","28-CA-397511"],["Chipotle","../groups/chipotle.html",51,49,2,0,"2026-07-20","big","",7,"AZ,CA,FL,IL,KS,MD,ME,MI,MO,NC,NY,OH,PA,VA,WI","09-CA-391162"]]}</script>
+<script>(function(){
+  var elData = document.getElementById('filings-data');
+  if(!elData) return;
+  var D = JSON.parse(elData.textContent);
+  var qEl = document.getElementById('fl-q');
+  var qBtn = document.getElementById('fl-go');
+  var yEl = document.getElementById('fl-year');
+  var tEl = document.getElementById('fl-type');
+  var stEl = document.getElementById('fl-status');
+  var sEl = document.getElementById('fl-state');
+  var thead = document.getElementById('fl-thead');
+  var tbody = document.getElementById('fl-tbody');
+  var meta = document.getElementById('fl-count');
+  var pgTop = document.getElementById('fl-pg-top');
+  var pgBot = document.getElementById('fl-pg-bot');
+  var tabs = document.querySelectorAll('.viewtog button');
+  var exBtns = document.querySelectorAll('.db-examples button');
+  var state = {tab:'filings', year:D.defaultYear || '2026', q:'', type:'all', status:'all', st:'', sort:5, dir:-1, page:1};
+  var PER = 25;
+  var yearCache = {}, searchCache = {}, pendingQ = '';
+  var CASE_RE = /^\d{2}-[A-Za-z]{2}-\d+$/;
+  var TYPE_LBL = {
+    CA:'Employer charge', CB:'Union charge', CC:'Boycott charge',
+    CD:'Jurisdiction charge', CE:'Contract charge', CG:'Hospital picketing',
+    CP:'Picketing charge', RC:'Election', RD:'Decertification',
+    RM:'Employer election', UC:'Unit clarification', UD:'Union-security vote',
+    AC:'Amend certification', WH:'Other filing'
+  };
+  var ABBR = {
+    ufcw:['united','food','commercial'], seiu:['service','employees'],
+    uaw:['automobile','aerospace'], ibew:['electrical','workers'],
+    ibt:['teamsters'], cwa:['communications','workers'],
+    afscme:['state','county','municipal'], usw:['steel'],
+    liuna:['laborers'], iatse:['theatrical','stage'],
+    iam:['machinists'], iamaw:['machinists'],
+    bctgm:['bakery','confectionery'], opeiu:['office','professional'],
+    aft:['teachers'], apwu:['postal','workers'],
+    nalc:['letter','carriers'], atu:['transit','union'],
+    iuoe:['operating','engineers'], iupat:['painters'],
+    rwdsu:['retail','wholesale'], nnu:['national','nurses'],
+    ilwu:['longshore'], ila:['longshoremen']
+  };
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function lnk(url, text, cls, title){
+    var a = '<a' + (cls ? ' class="' + cls + '"' : '') +
+      (title ? ' title="' + esc(title) + '"' : '') + ' ';
+    return a + 'hr' + 'ef="' + esc(url) + '">' + esc(text) + '</a>';
+  }
+  var CORP_RE = /(?:,\s*|\s+)(?:inc\.?|incorporated|l\.?l\.?c\.?|corp\.?|corporation|ltd\.?|limited|l\.?p\.?|p\.?l\.?l\.?c\.?|p\.?c\.?)\s*$/i;
+  var DBA_RE = /\bd\/?b\/?a\.?\s+(.+)$/i;
+  var CB_RE = /^(.+?)\s*\(([^()]{2,})\)\s*$/;
+  var UNION_SHORT = [
+    [/International Brotherhood of Teamsters(?:,\s*AFL-CIO)?/i, 'Teamsters'],
+    [/United Food and Commercial Workers(?:\s+International)?\s+Union/i, 'UFCW'],
+    [/American Postal Workers Union/i, 'APWU'],
+    [/Service Employees International Union/i, 'SEIU'],
+    [/International Brotherhood of Electrical Workers/i, 'IBEW'],
+    [/Communications Workers of America/i, 'CWA'],
+    [/International Union,\s*United Automobile[^,]*America/i, 'UAW'],
+    [/United Steel,?\s*Paper[^,]*Workers(?:\s+International\s+Union)?/i, 'USW'],
+    [/International Association of Machinists[^,]*Workers/i, 'IAMAW'],
+    [/International Union of Operating Engineers/i, 'IUOE'],
+    [/United Nurses Associations of California\/Union of Health Care Professionals/i, 'UNAC/UHCP']
+  ];
+  function cleanEmp(raw){
+    var s = String(raw || '').trim();
+    var m = DBA_RE.exec(s);
+    if(m && m[1].trim().length >= 3) s = m[1].trim();
+    for(var i=0;i<2;i++){
+      var ns = s.replace(CORP_RE, '').replace(/[\s,;-]+$/, '').trim();
+      if(ns === s || ns.length < 3) break;
+      s = ns;
+    }
+    if(s.length > 6 && s === s.toUpperCase()){
+      s = s.toLowerCase().replace(/\b([a-z])/g, function(ch){ return ch.toUpperCase(); });
+    }
+    return s;
+  }
+  function cleanParty(raw, ct){
+    var s = String(raw || '').trim(), sub = '';
+    if(ct === 'CB'){
+      var m = CB_RE.exec(s);
+      if(m){
+        s = m[1].trim();
+        var u = m[2].trim();
+        for(var i=0;i<UNION_SHORT.length;i++) u = u.replace(UNION_SHORT[i][0], UNION_SHORT[i][1]);
+        u = u.replace(/\s+/g, ' ').replace(/^[\s,]+|[\s,]+$/g, '');
+        if(u.length > 58) u = u.slice(0, 56).replace(/[\s,;-]+$/, '') + '...';
+        sub = 'Union: ' + u;
+      }
+    }
+    return {main: cleanEmp(s), sub: sub};
+  }
+  function fmtN(n){ return Number(n || 0).toLocaleString(); }
+  function norm(s){
+    return String(s || '').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+  }
+  function shardFor(q){
+    var parts = q.split(' ');
+    for(var i=0;i<parts.length;i++){
+      if(/\d/.test(parts[i]) && parts[i].length >= 2) return parts[i].slice(0,2);
+    }
+    return q.slice(0,2);
+  }
+  function tokenHit(hay, tok){
+    if(hay.indexOf(tok) !== -1) return true;
+    var exp = ABBR[tok];
+    if(!exp) return false;
+    for(var i=0;i<exp.length;i++){ if(hay.indexOf(exp[i]) === -1) return false; }
+    return true;
+  }
+  function matchesAll(hay, parts){
+    for(var i=0;i<parts.length;i++){ if(!tokenHit(hay, parts[i])) return false; }
+    return true;
+  }
+  function loadYear(yr, cb){
+    if(yearCache[yr]){ cb(yearCache[yr]); return; }
+    meta.textContent = 'Loading ' + yr + ' filings...';
+    fetch('../data/filings/' + yr + '.json.gz')
+      .then(function(r){
+        if(!r.ok) return [];
+        return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
+      })
+      .then(function(rows){ yearCache[yr] = rows; cb(rows); })
+      .catch(function(){ cb(D.seed || []); });
+  }
+  function loadShard(name, cb){
+    if(searchCache[name]){ cb(searchCache[name]); return; }
+    fetch('../search/' + name + '.json')
+      .then(function(r){ return r.ok ? r.json() : {n:0,rows:[]}; })
+      .then(function(j){ searchCache[name] = j; cb(j); })
+      .catch(function(){ cb({n:0,rows:[],err:true}); });
+  }
+  function renderPager(el, page, pages){
+    if(pages <= 1){ el.innerHTML = ''; return; }
+    el.innerHTML =
+      '<button type="button" class="bs-pgbtn" data-p="' + (page-1) + '"' + (page<=1?' disabled':'') + '>Prev</button>' +
+      '<span class="bs-pgnum">Page ' + page + ' of ' + fmtN(pages) + '</span>' +
+      '<button type="button" class="bs-pgbtn" data-p="' + (page+1) + '"' + (page>=pages?' disabled':'') + '>Next</button>';
+  }
+  function bindPagers(){
+    [pgTop, pgBot].forEach(function(el){
+      el.onclick = function(e){
+        var b = e.target.closest('button[data-p]');
+        if(!b || b.disabled) return;
+        state.page = Number(b.getAttribute('data-p')) || 1;
+        render();
+        window.scrollTo({top: Math.max(0, document.querySelector('.db-panel').offsetTop - 12), behavior:'smooth'});
+      };
+    });
+  }
+  function setHead(cols){
+    var html = '<tr>';
+    cols.forEach(function(c){
+      var cls = [];
+      if(c.num) cls.push('num');
+      if(c.sort != null) cls.push('sortable');
+      if(c.sort != null && state.sort === c.sort) cls.push('is-sort');
+      var ar = c.sort != null
+        ? '<span class="ar">' + (state.sort === c.sort ? (state.dir < 0 ? '&#9662;' : '&#9652;') : '&#8597;') + '</span>'
+        : '';
+      html += '<th' + (cls.length ? ' class="' + cls.join(' ') + '"' : '') +
+        (c.sort != null ? ' data-sort="' + c.sort + '"' : '') + '>' + c.label + ar + '</th>';
+    });
+    html += '</tr>';
+    thead.innerHTML = html;
+  }
+  function shortUnion(rawU){
+    var u = String(rawU || '').trim();
+    if(!u) return '';
+    for(var i=0;i<UNION_SHORT.length;i++) u = u.replace(UNION_SHORT[i][0], UNION_SHORT[i][1]);
+    u = u.replace(/,?\s*AFL-CIO\b/gi, '').replace(/\s+/g, ' ').replace(/^[\s,;-]+|[\s,;-]+$/g, '');
+    if(u.length > 8 && u === u.toUpperCase()){
+      u = u.toLowerCase().replace(/\b([a-z])/g, function(ch){ return ch.toUpperCase(); });
+    }
+    if(u.length > 48) u = u.slice(0, 46).replace(/[\s,;-]+$/, '') + '...';
+    return u;
+  }
+  function renderFilings(rows){
+    setHead([
+      {label:'Case #', sort:0},
+      {label:'Employer', sort:1},
+      {label:'Union', sort:9},
+      {label:'Type', sort:3},
+      {label:'Location', sort:7},
+      {label:'Filed', sort:5},
+      {label:'Status', sort:6}
+    ]);
+    var qRaw = (state.q || '').trim();
+    var qLow = qRaw.toLowerCase();
+    var parts = norm(qRaw).split(' ').filter(Boolean);
+    var list = rows.filter(function(r){
+      if(state.type === 'c'){ if(r[4] !== 'C') return false; }
+      else if(state.type === 'r'){ if(r[4] === 'C') return false; }
+      else if(state.type !== 'all'){ if(r[3] !== state.type) return false; }
+      if(state.status === 'open' && !/^open/i.test(r[6])) return false;
+      if(state.status === 'closed' && /^open/i.test(r[6])) return false;
+      if(state.st && r[8] !== state.st) return false;
+      if(qLow){
+        if(r[0].toLowerCase().indexOf(qLow) !== -1) return true;
+        var hay = norm(r[0] + ' ' + r[1] + ' ' + (r[9] || '') + ' ' + r[3] + ' ' + r[7] + ' ' + r[8]);
+        if(!matchesAll(hay, parts)) return false;
+      }
+      return true;
+    });
+    var col = state.sort, dir = state.dir;
+    list.sort(function(a,b){
+      var va = col === 7 ? (a[7] + ', ' + a[8]) : (a[col] || '');
+      var vb = col === 7 ? (b[7] + ', ' + b[8]) : (b[col] || '');
+      return String(va).localeCompare(String(vb)) * dir || String(b[0]).localeCompare(String(a[0]));
+    });
+    var total = list.length;
+    var pages = Math.max(1, Math.ceil(total / PER));
+    if(state.page > pages) state.page = pages;
+    var start = (state.page - 1) * PER;
+    var slice = list.slice(start, start + PER);
+    if(!slice.length){
+      var msg = 'No filings in ' + esc(state.year) + ' match this filter.';
+      if(CASE_RE.test(qRaw)){
+        var up = qRaw.toUpperCase();
+        msg = 'Case <span class="mono">' + esc(up) + '</span> is not in ' + esc(state.year) + '. ' +
+          lnk('https://www.nlrb.gov/case/' + up, 'Open official docket on nlrb.gov') +
+          ' or switch the Year dropdown above.';
+      }
+      tbody.innerHTML = '<tr><td colspan="7" class="bs-empty">' + msg + '</td></tr>';
+      meta.textContent = '0 filings in ' + state.year;
+      renderPager(pgTop, 1, 1); renderPager(pgBot, 1, 1);
+      return;
+    }
+    tbody.innerHTML = slice.map(function(r){
+      var isC = r[4] === 'C';
+      var lbl = TYPE_LBL[r[3]] || (isC ? 'Charge' : 'Election');
+      var tBadge = '<span class="bs-type ' + (isC ? 'is-archive' : 'is-map') + '" title="NLRB code: ' + esc(r[3]) + '">' +
+        esc(lbl) + '</span>';
+      var loc = r[7] && r[8] ? (r[7] + ', ' + r[8]) : (r[7] || r[8] || '');
+      var isOpen = /^open/i.test(r[6]);
+      var stHtml = isOpen
+        ? '<span class="bs-st-open">' + esc(r[6]) + '</span>'
+        : '<span class="bs-st-closed">' + esc(r[6] || 'Recorded') + '</span>';
+      var cp = cleanParty(r[1], r[3]);
+      var rawU = r[9] || '';
+      var uShort = shortUnion(rawU);
+      var uHtml = uShort
+        ? '<span' + (rawU !== uShort ? ' title="' + esc(rawU) + '"' : '') + '>' + esc(uShort) + '</span>'
+        : (!isC && isOpen ? '<span class="bs-st-closed">Pending tally</span>' : '<span class="bs-st-closed">-</span>');
+      return '<tr>' +
+        '<td class="nw">' + lnk('https://www.nlrb.gov/case/' + r[0], r[0], 'mono') + '</td>' +
+        '<td class="bs-sec">' + lnk(r[2] + '.html', cp.main, '', r[1] !== cp.main ? r[1] : '') + '</td>' +
+        '<td>' + uHtml + '</td>' +
+        '<td class="nw">' + tBadge + '</td>' +
+        '<td class="nw">' + esc(loc) + '</td>' +
+        '<td class="nw">' + esc(r[5]) + '</td>' +
+        '<td class="nw">' + stHtml + '</td>' +
+        '</tr>';
+    }).join('');
+    meta.textContent = 'Showing ' + fmtN(start+1) + ' to ' + fmtN(start+slice.length) + ' of ' + fmtN(total) + ' filings in ' + state.year;
+    renderPager(pgTop, state.page, pages);
+    renderPager(pgBot, state.page, pages);
+  }
+  function renderEntityTable(rows, modeNote){
+    setHead([
+      {label:'Latest Case #', sort:11},
+      {label:'Employer or union', sort:0},
+      {label:'Cases', sort:2, num:true},
+      {label:'Charges', sort:3, num:true},
+      {label:'Elections & petitions', sort:4, num:true},
+      {label:'Filed', sort:6}
+    ]);
+    var list = rows.filter(function(r){
+      if(state.type === 'c' && !(r[3] > 0)) return false;
+      if(state.type === 'r' && !(r[4] > 0)) return false;
+      if(state.status === 'open' && !(r[5] > 0)) return false;
+      if(state.st && (!r[10] || (',' + r[10] + ',').indexOf(',' + state.st + ',') === -1)) return false;
+      return true;
+    });
+    var col = state.sort, dir = state.dir;
+    list.sort(function(a,b){
+      if(col === 0 || col === 6 || col === 11){
+        return String(a[col] || '').localeCompare(String(b[col] || '')) * dir;
+      }
+      return ((a[col] || 0) - (b[col] || 0)) * dir || (b[2] - a[2]);
+    });
+    var total = list.length;
+    var pages = Math.max(1, Math.ceil(total / PER));
+    if(state.page > pages) state.page = pages;
+    var start = (state.page - 1) * PER;
+    var slice = list.slice(start, start + PER);
+    if(!slice.length){
+      tbody.innerHTML = '<tr><td colspan="6" class="bs-empty">No employers or unions match this filter.</td></tr>';
+      meta.textContent = '0 matches';
+      renderPager(pgTop, 1, 1); renderPager(pgBot, 1, 1);
+      return;
+    }
+    tbody.innerHTML = slice.map(function(r){
+      var badge = r[7] === 'big' ? '<span class="bs-badge-sm is-big">Big name</span>' : '';
+      var sub = '';
+      if(r[7] === 'big' && r[9] > 1){
+        sub = '<span class="bs-sublinks">Gathers ' + fmtN(r[9]) + ' Board spellings</span>';
+      } else if(r[8] && r[9] > 0){
+        sub = '<span class="bs-sublinks">' + lnk('../names/' + r[8] + '.html', '+' + fmtN(r[9]) + ' Board ' + (r[9] === 1 ? 'spelling' : 'spellings')) + '</span>';
+      }
+      var cLink = r[11] ? lnk('https://www.nlrb.gov/case/' + r[11], r[11], 'mono') : '';
+      var dispNm = cleanEmp(r[0]);
+      return '<tr>' +
+        '<td class="nw">' + cLink + '</td>' +
+        '<td class="bs-sec">' + lnk(r[1], dispNm, '', r[0] !== dispNm ? r[0] : '') + badge + sub + '</td>' +
+        '<td class="num">' + fmtN(r[2]) + '</td>' +
+        '<td class="num">' + fmtN(r[3]) + '</td>' +
+        '<td class="num">' + fmtN(r[4]) + '</td>' +
+        '<td class="nw">' + esc(r[6]) + '</td>' +
+        '</tr>';
+    }).join('');
+    meta.textContent = 'Showing ' + (start+1) + ' to ' + (start+slice.length) + ' of ' + fmtN(total) + (modeNote ? ' ' + modeNote : '');
+    renderPager(pgTop, state.page, pages);
+    renderPager(pgBot, state.page, pages);
+  }
+  function renderEntitySearch(qRaw){
+    var q = norm(qRaw);
+    pendingQ = q;
+    meta.textContent = 'Searching ' + fmtN(D.totalNames) + ' names...';
+    loadShard(shardFor(q), function(shard){
+      if(pendingQ !== q || state.tab === 'filings') return;
+      var parts = q.split(' ');
+      var hits = [];
+      D.big.forEach(function(g){
+        if(!matchesAll(norm(g[0]), parts)) return;
+        if(state.st && (!g[10] || (',' + g[10] + ',').indexOf(',' + state.st + ',') === -1)) return;
+        hits.push({rank:0, name:g[0], href:g[1], count:g[2], states:g[10] || 'National', kind:'big'});
+      });
+      var rows = shard.rows || [];
+      for(var i=0;i<rows.length;i++){
+        var n = norm(rows[i][0]);
+        if(!matchesAll(n, parts)) continue;
+        var stStr = rows[i][3] || '';
+        if(state.st && (',' + stStr + ',').indexOf(',' + state.st + ',') === -1) continue;
+        var isU = rows[i].length > 4 && rows[i][4] === 'u';
+        var rk = isU ? (n.indexOf(q)===0 ? 1 : 3) : (n.indexOf(q)===0 ? 2 : 4);
+        hits.push({
+          rank: rk,
+          name: rows[i][0],
+          href: isU ? ('../' + rows[i][1]) : (rows[i][1] + '.html'),
+          count: rows[i][2] || 0,
+          states: stStr,
+          kind: isU ? 'union' : 'emp'
+        });
+        if(hits.length > 400) break;
+      }
+      hits.sort(function(a,b){ return a.rank - b.rank || b.count - a.count; });
+      setHead([
+        {label:'Employer or union'},
+        {label:'Type'},
+        {label:'Cases / Elections', num:true},
+        {label:'States'}
+      ]);
+      var total = hits.length;
+      var pages = Math.max(1, Math.ceil(total / PER));
+      if(state.page > pages) state.page = pages;
+      var start = (state.page - 1) * PER;
+      var slice = hits.slice(start, start + PER);
+      if(!slice.length){
+        tbody.innerHTML = '<tr><td colspan="4" class="bs-empty">No matches in this search shard' + (state.st ? ' for ' + esc(state.st) : '') + '. Try another keyword or clear the state filter.</td></tr>';
+        meta.textContent = '0 matches for "' + qRaw + '"';
+        renderPager(pgTop, 1, 1); renderPager(pgBot, 1, 1);
+        return;
+      }
+      tbody.innerHTML = slice.map(function(h){
+        var badge = h.kind === 'big'
+          ? '<span class="bs-type is-map">Big name</span>'
+          : (h.kind === 'union'
+             ? '<span class="bs-type is-archive">Union</span>'
+             : '<span class="bs-type is-dir">Filing party</span>');
+        var st = h.states.length > 36 ? h.states.slice(0, 35) + '...' : h.states;
+        return '<tr>' +
+          '<td class="bs-sec">' + lnk(h.href, h.name) + '</td>' +
+          '<td class="nw">' + badge + '</td>' +
+          '<td class="num">' + fmtN(h.count) + '</td>' +
+          '<td>' + esc(st) + '</td>' +
+          '</tr>';
+      }).join('');
+      meta.textContent = fmtN(total) + (total >= 400 ? '+' : '') + ' matches across ' + fmtN(D.totalNames) + ' names';
+      renderPager(pgTop, state.page, pages);
+      renderPager(pgBot, state.page, pages);
+    });
+  }
+  function render(){
+    if(yEl){ yEl.style.display = state.tab === 'filings' ? '' : 'none'; }
+    if(state.tab === 'filings'){
+      loadYear(state.year, renderFilings);
+    } else if(norm(state.q).length >= 2){
+      renderEntitySearch(state.q);
+    } else if(state.tab === 'big'){
+      renderEntityTable(D.big, 'gathered national companies');
+    } else {
+      renderEntityTable(D.top, 'most active (type above to search all ' + fmtN(D.totalNames) + ' names)');
+    }
+  }
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('on'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('on');
+      btn.setAttribute('aria-pressed','true');
+      state.tab = btn.getAttribute('data-tab');
+      state.page = 1;
+      if(state.tab === 'filings'){
+        state.sort = 5; state.dir = -1;
+        qEl.placeholder = 'Search by Case # (e.g. 04-CA-400979), employer, union, or city...';
+      } else {
+        state.sort = 2; state.dir = -1;
+        qEl.placeholder = 'Search all ' + fmtN(D.totalNames) + ' employers, unions, or big names...';
+      }
+      render();
+    });
+  });
+  qEl.addEventListener('input', function(){
+    state.q = qEl.value;
+    state.page = 1;
+    render();
+  });
+  if(qBtn){
+    qBtn.addEventListener('click', function(){
+      state.q = qEl.value;
+      state.page = 1;
+      qEl.focus();
+      render();
+    });
+  }
+  exBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      qEl.value = b.getAttribute('data-q') || '';
+      state.q = qEl.value;
+      state.page = 1;
+      render();
+    });
+  });
+  if(yEl){
+    yEl.addEventListener('change', function(){
+      state.year = yEl.value;
+      state.page = 1;
+      render();
+    });
+  }
+  tEl.addEventListener('change', function(){
+    state.type = tEl.value;
+    state.page = 1;
+    render();
+  });
+  if(stEl){
+    stEl.addEventListener('change', function(){
+      state.status = stEl.value;
+      state.page = 1;
+      render();
+    });
+  }
+  if(sEl){
+    sEl.addEventListener('change', function(){
+      state.st = sEl.value;
+      state.page = 1;
+      render();
+    });
+  }
+  thead.addEventListener('click', function(e){
+    var th = e.target.closest('th[data-sort]');
+    if(!th) return;
+    var col = Number(th.getAttribute('data-sort'));
+    if(state.sort === col){ state.dir = -state.dir; }
+    else { state.sort = col; state.dir = (col === 0 || col === 1 || col === 3 || col === 7 || col === 11) ? 1 : -1; }
+    state.page = 1;
+    render();
+  });
+  bindPagers();
+  render();
+})();</script>
+</body>
+</html>

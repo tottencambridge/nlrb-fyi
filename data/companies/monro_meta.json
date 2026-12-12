@@ -1,0 +1,30 @@
+{
+  "slug": "monro",
+  "company": "Monro, Inc. (Monro Muffler Brake)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1115,
+    "label": "US automotive undercar repair and tire stores",
+    "as_of": "2026-03-28",
+    "source": "Monro Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/876427/000087642726000007/mnro-20260328x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 659,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 658,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 18855
+}

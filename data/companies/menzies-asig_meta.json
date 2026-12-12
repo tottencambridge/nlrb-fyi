@@ -1,0 +1,57 @@
+{
+  "slug": "menzies-asig",
+  "company": "Aircraft Service International (Menzies Aviation / ASIG)",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 27,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 40,
+  "mapped_r_cases": 34,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      5
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "TWU (Transport Workers)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "District 2A, Transportation, Technical Warehouse Industrial Service Employees",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 30,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 23,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2455
+}

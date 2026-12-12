@@ -1,0 +1,30 @@
+{
+  "slug": "lawrence-memorial-hospital",
+  "company": "Lawrence + Memorial Hospital",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "AFT (Teachers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 397
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "dole",
+  "company": "Dole plc (Bud of California)",
+  "unit_noun": "acres",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 110000,
+    "approx": true,
+    "label": "acres of owned and leased agricultural farms alongside global packing houses",
+    "as_of": "2024-12-31",
+    "source": "Dole plc Form 20-F",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001857475"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 27,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 25,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1396
+}

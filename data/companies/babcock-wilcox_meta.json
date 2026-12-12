@@ -1,0 +1,44 @@
+{
+  "slug": "babcock-wilcox",
+  "company": "Babcock & Wilcox Enterprises",
+  "unit_noun": "divisions",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "global energy, environmental, and thermal operating segments (Akron, OH HQ)",
+    "as_of": "2025-12-31",
+    "source": "Babcock & Wilcox Enterprises Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001630805"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 18,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "METAL TRADES COUNCIL OF AMARILLO AND VACINITY",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 17,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1179
+}

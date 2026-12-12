@@ -1,0 +1,36 @@
+{
+  "slug": "bge",
+  "company": "Baltimore Gas and Electric (BGE)",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "regulated gas and electric utility in Maryland (Exelon)",
+    "as_of": "2026-08-01",
+    "source": "Maryland Office of People's Counsel",
+    "url": "https://opc.maryland.gov/Portals/0/Files/Publications/BGE%20Consumer%27s%20Guide%20-%202026%20-%20FINAL%20VERSION.pdf?ver=OQulELqGzpKL7xWi5A9GKg%3D%3D"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "IBEW",
+      10
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 43,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2124
+}

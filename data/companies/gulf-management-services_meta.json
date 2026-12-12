@@ -1,0 +1,33 @@
+{
+  "slug": "gulf-management-services",
+  "company": "Gulf Management Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Wellesley Hills, Massachusetts HQ facility management firm",
+    "as_of": "2023-12-01",
+    "source": "FMCS F-7 Notices",
+    "url": "https://www.fmcs.gov/wp-content/uploads/2023/12/November-2023-F7-Notices.xlsx"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 298
+}

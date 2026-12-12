@@ -1,0 +1,50 @@
+{
+  "slug": "textron",
+  "company": "Textron",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 102,
+    "label": "manufacturing plants globally (57 U.S. and 45 international)",
+    "as_of": "2025",
+    "source": "Textron Inc. Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000217346"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 84,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Sheet Metal Workers' International Association Local 110",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 8,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "open:no_election": 82,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3306
+}

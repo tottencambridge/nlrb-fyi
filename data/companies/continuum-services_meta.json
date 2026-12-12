@@ -1,0 +1,26 @@
+{
+  "slug": "continuum-services",
+  "company": "Continuum Services (REDICO)",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 1,
+    "closed_or_unlisted:pending": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 391
+}

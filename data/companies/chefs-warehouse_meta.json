@@ -1,0 +1,42 @@
+{
+  "slug": "chefs-warehouse",
+  "company": "The Chefs' Warehouse",
+  "unit_noun": "distribution centers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 24,
+    "approx": true,
+    "label": "North American specialty food distribution centers",
+    "as_of": "2025-12-31",
+    "source": "The Chefs' Warehouse Form 10-K (SEC)",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001517175"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "IBEW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 3,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 780
+}

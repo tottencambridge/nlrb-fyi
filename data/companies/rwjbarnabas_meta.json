@@ -1,0 +1,60 @@
+{
+  "slug": "rwjbarnabas",
+  "company": "RWJBarnabas Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 39,
+  "mapped_r_cases": 38,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      1
+    ],
+    [
+      "PACE, Local 1-300, AFL-CIO, CLC",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "AFT (Teachers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 12,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 22,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 27,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 2094
+}

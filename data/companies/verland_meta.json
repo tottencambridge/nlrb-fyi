@@ -1,0 +1,27 @@
+{
+  "slug": "verland",
+  "company": "The Verland Foundation",
+  "unit_noun": "counties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      9
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 538
+}

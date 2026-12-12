@@ -1,0 +1,68 @@
+{
+  "slug": "express-scripts",
+  "company": "Express Scripts",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "St. Louis headquarters and US mail-order pharmacy facilities",
+    "as_of": "2016-12-31",
+    "source": "Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1532063/000153206317000004/esrx-12312016x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Guild for Professional Pharmacists",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "Guild for Professional Pharmacists (Independent)",
+      1
+    ],
+    [
+      "GUILD FOR PROFESSIONAL PHARMACISTS",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 10,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 15,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1874
+}

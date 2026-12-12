@@ -1,0 +1,42 @@
+{
+  "slug": "cannabist-company",
+  "company": "The Cannabist Company (Columbia Care)",
+  "unit_noun": "dispensaries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 59,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 53,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 2635
+}

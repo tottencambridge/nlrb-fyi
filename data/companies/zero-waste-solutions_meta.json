@@ -1,0 +1,35 @@
+{
+  "slug": "zero-waste-solutions",
+  "company": "Zero Waste Solutions",
+  "unit_noun": "installations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 5,
+    "approx": true,
+    "label": "major DoD and federal waste management installations across TX, GA, PA, CA, and DC",
+    "as_of": "2026-01-01",
+    "source": "U.S. Department of Defense",
+    "url": "https://www.defense.gov/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 402
+}

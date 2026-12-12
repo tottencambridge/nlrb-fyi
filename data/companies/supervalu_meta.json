@@ -1,0 +1,44 @@
+{
+  "slug": "supervalu",
+  "company": "SUPERVALU",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 93,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 32,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "Bakery, Confectionery, Robacco and Grain Millers International Union, Local No. 358",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "BCTGM",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "open:no_election": 89,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 4478
+}

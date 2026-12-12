@@ -1,0 +1,45 @@
+{
+  "slug": "prominent-cleaning",
+  "company": "Prominent Cleaning",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "New York, New York commercial cleaning contractor",
+    "as_of": "2024-06-18",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/06-CA-344742"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Warehouse Production Sales & Allied Service Employees Union Local 811, Local 811, AFL-CIO",
+      3
+    ],
+    [
+      "WAREHOUSE PRODUCTION SALES & ALLIED SERVICE EMPLOYEES UNION, LOCAL 811",
+      1
+    ],
+    [
+      "Warehouse Production Sales and Allied Service Employees Union, Local 811",
+      1
+    ],
+    [
+      "Warehouse Production Sales & Allied Service Employees Union, Local 811",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 5
+  },
+  "pin_states": {
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 489
+}

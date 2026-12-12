@@ -1,0 +1,39 @@
+{
+  "slug": "multiserv-harsco",
+  "company": "Multiserv (Harsco / Enviri)",
+  "unit_noun": "mills",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 232,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 230,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 8181
+}

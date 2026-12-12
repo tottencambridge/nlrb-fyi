@@ -1,0 +1,75 @@
+{
+  "slug": "waste-management",
+  "company": "WM (Waste Management)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 761,
+    "label": "US and Canada landfills, transfer stations, and recycling facilities",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1521,
+  "historical_unlisted_pins": 17,
+  "total_r_cases": 460,
+  "mapped_r_cases": 406,
+  "unmapped_r_cases": 54,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      190
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      37
+    ],
+    [
+      "UAW",
+      9
+    ],
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "UFCW",
+      7
+    ],
+    [
+      "LIUNA (Laborers)",
+      4
+    ],
+    [
+      "Waste Management of Washington, Inc.",
+      4
+    ],
+    [
+      "Local Independent Union",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 24,
+    "A_coord_snap": 31,
+    "B_street_match": 13,
+    "C2_campus_city_match": 24,
+    "C_unique_city_match": 118,
+    "D_city_centroid_fallback": 186,
+    "E_unmapped_no_city": 54,
+    "M1_multi_street_match": 9,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 77,
+    "city_approx:voted_yes": 32,
+    "closed_or_unlisted:voted_no_or_decert": 10,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 1394,
+    "open:pending": 3,
+    "open:voted_no_or_decert": 89,
+    "open:voted_yes": 35
+  },
+  "json_gzip_bytes": 58855
+}

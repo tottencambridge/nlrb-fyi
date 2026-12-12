@@ -1,0 +1,62 @@
+{
+  "slug": "nestle",
+  "company": "Nestle USA / Purina / Waters",
+  "unit_noun": "factories",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 302,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 48,
+  "mapped_r_cases": 45,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      8
+    ],
+    [
+      "BCTGM",
+      4
+    ],
+    [
+      "RWDSU (UFCW)",
+      3
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 13,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 286,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 11223
+}

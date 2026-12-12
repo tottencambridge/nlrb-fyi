@@ -1,0 +1,48 @@
+{
+  "slug": "interstate-waste-services",
+  "company": "Interstate Waste Services",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 30,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      8
+    ],
+    [
+      "LIUNA (Laborers)",
+      3
+    ],
+    [
+      "Waste Material, Recycling and General Industrial Laborers Local 108",
+      1
+    ],
+    [
+      "WASTE MATERIAL, RECYCLING & GENERAL INDUSTRIAL LABORERS' LOCAL 108",
+      1
+    ],
+    [
+      "Specialty Trades Union Local 741 (Local 124 R.A.I.S.E.)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 22,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 7,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1627
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "metro-networks",
+  "company": "Metro Networks Communications",
+  "unit_noun": "affiliates",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "American Federation of Television & Radio Artists (AFTRA)",
+      2
+    ],
+    [
+      "American Federation of Television and Ra",
+      1
+    ],
+    [
+      "American Federation of Television and Radio Artists, AFL-CIO, St. Louis Local",
+      1
+    ],
+    [
+      "American Federation of Television and Radio Artists, Local 225",
+      1
+    ],
+    [
+      "American Federation Of Televisioin & Radio Artist, New York Local",
+      1
+    ],
+    [
+      "American Federation of Television and Radio Artists -AFTRA; Washington/Baltimore Local",
+      1
+    ],
+    [
+      "American Federation of Television and Radio Artists",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 917
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "coyne-textile",
+  "company": "Coyne Textile Services",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      2
+    ],
+    [
+      "Union of Needletrades, Industrial and Textile Employees, AFL-CIO, CLC Mid-Atlantic Region",
+      1
+    ],
+    [
+      "Union of Needletrades, Industrial, and Textile Employees AFL-CIO, CLC Mid-Atlantic Region",
+      1
+    ],
+    [
+      "Union of Needletrades, Industrial and Textile Employees, AFL-CIO-CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 13,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 1085
+}

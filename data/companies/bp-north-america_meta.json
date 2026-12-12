@@ -1,0 +1,36 @@
+{
+  "slug": "bp-north-america",
+  "company": "BP Products North America",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "BP US refining, fuels, and wholesale petroleum products subsidiary",
+    "as_of": "2026-10-19",
+    "source": "USAspending",
+    "url": "https://www.usaspending.gov/award/CONT_IDV_SPE60222D0499_9700/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1531,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 1529,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 45981
+}

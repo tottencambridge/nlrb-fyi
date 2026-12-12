@@ -1,0 +1,43 @@
+{
+  "slug": "consolidated-waste-services",
+  "company": "Consolidated Waste Services",
+  "unit_noun": "landfills",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CGT (Puerto Rico)",
+      6
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "Union de Tronquistas de Puerto Rico, Local Union 901",
+      1
+    ],
+    [
+      "ULEES (Puerto Rico Nurses)",
+      1
+    ],
+    [
+      "Union de Transporte y Ramas Anexas, UTRA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 19
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 4
+  },
+  "json_gzip_bytes": 859
+}

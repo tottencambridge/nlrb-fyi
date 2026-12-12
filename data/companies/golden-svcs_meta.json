@@ -1,0 +1,64 @@
+{
+  "slug": "golden-svcs",
+  "company": "Golden SVCS",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Kingston, TN headquarters (federal protective security contractor)",
+    "as_of": "2026-01-01",
+    "source": "GSA eLibrary",
+    "url": "https://www.gsaelibrary.gsa.gov/ElibMain/home.do/contractorInfo.do?contractNumber=47QSWA22D0088&contractorName=GOLDEN+SVCS%2C+LLC&executeQuery=YES"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      4
+    ],
+    [
+      "GUSP (Security Professionals)",
+      3
+    ],
+    [
+      "IGUA (Guards Union)",
+      3
+    ],
+    [
+      "URSO (Security Officers)",
+      1
+    ],
+    [
+      "Ohio Patrolmen's Benevolent Association",
+      1
+    ],
+    [
+      "United Career Professionals (UCP)",
+      1
+    ],
+    [
+      "Protective Service Officers United (PSOS United)",
+      1
+    ],
+    [
+      "Fraternity of American Protective Officers (FAPO)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 16
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 5,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 1074
+}

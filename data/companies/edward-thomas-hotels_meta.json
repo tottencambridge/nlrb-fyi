@@ -1,0 +1,29 @@
+{
+  "slug": "edward-thomas-hotels",
+  "company": "Edward Thomas Collection of Hotels",
+  "unit_noun": "hotels",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 477
+}

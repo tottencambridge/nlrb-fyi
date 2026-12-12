@@ -1,0 +1,30 @@
+{
+  "slug": "superior-ambulance-nm",
+  "company": "Superior Ambulance (New Mexico)",
+  "unit_noun": "bases",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "American Federation of State, County, & Municipal Employees, Council 18, Local 360",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 397
+}

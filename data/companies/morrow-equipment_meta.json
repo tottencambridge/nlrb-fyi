@@ -1,0 +1,30 @@
+{
+  "slug": "morrow-equipment",
+  "company": "Morrow Equipment Company",
+  "unit_noun": "district offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 15,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 5,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 11,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1059
+}

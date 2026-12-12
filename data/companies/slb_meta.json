@@ -1,0 +1,35 @@
+{
+  "slug": "slb",
+  "company": "SLB (Schlumberger)",
+  "unit_noun": "countries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 100,
+    "approx": true,
+    "label": "countries with SLB oilfield technology operations worldwide (approx.)",
+    "as_of": "2025-12-31",
+    "source": "SLB Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000087347"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 186,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 185,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 5940
+}

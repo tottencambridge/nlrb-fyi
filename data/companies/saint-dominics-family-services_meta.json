@@ -1,0 +1,40 @@
+{
+  "slug": "saint-dominics-family-services",
+  "company": "Saint Dominic's Family Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "St. Dominic's Staff Association",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 582
+}

@@ -1,0 +1,94 @@
+{
+  "built_at": "2026-12-12",
+  "total_c_cases": 404326,
+  "mapped_c_cases": 404141,
+  "unmapped_c_cases": 185,
+  "mapped_pct": 99.95,
+  "city_count": 11819,
+  "state_count": 55,
+  "open_c_cases": 28760,
+  "case_type_counts": {
+    "CA": 307898,
+    "CB": 92255,
+    "CC": 2245,
+    "CD": 998,
+    "CE": 360,
+    "CP": 336,
+    "CG": 234
+  },
+  "top_cities": [
+    {
+      "c": "New York",
+      "st": "NY",
+      "tot": 11629,
+      "ca": 6030,
+      "cb": 5372
+    },
+    {
+      "c": "Chicago",
+      "st": "IL",
+      "tot": 7937,
+      "ca": 5487,
+      "cb": 2265
+    },
+    {
+      "c": "Las Vegas",
+      "st": "NV",
+      "tot": 6248,
+      "ca": 4595,
+      "cb": 1576
+    },
+    {
+      "c": "Los Angeles",
+      "st": "CA",
+      "tot": 5887,
+      "ca": 4117,
+      "cb": 1699
+    },
+    {
+      "c": "Brooklyn",
+      "st": "NY",
+      "tot": 5575,
+      "ca": 3480,
+      "cb": 2026
+    },
+    {
+      "c": "San Francisco",
+      "st": "CA",
+      "tot": 4539,
+      "ca": 2860,
+      "cb": 1611
+    },
+    {
+      "c": "Washington",
+      "st": "DC",
+      "tot": 4348,
+      "ca": 3176,
+      "cb": 1167
+    },
+    {
+      "c": "Detroit",
+      "st": "MI",
+      "tot": 4165,
+      "ca": 2616,
+      "cb": 1538
+    },
+    {
+      "c": "Philadelphia",
+      "st": "PA",
+      "tot": 4000,
+      "ca": 2786,
+      "cb": 1059
+    },
+    {
+      "c": "San Juan",
+      "st": "PR",
+      "tot": 3391,
+      "ca": 2540,
+      "cb": 829
+    }
+  ],
+  "cities_json_bytes": 1585098,
+  "cities_gzip_bytes": 316893,
+  "shards_total_bytes": 47934401
+}

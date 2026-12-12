@@ -1,0 +1,40 @@
+{
+  "slug": "valero",
+  "company": "Valero Energy Corporation",
+  "unit_noun": "refineries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 15,
+    "label": "petroleum refineries across the US, Canada, and the UK",
+    "as_of": "2025-12-31",
+    "source": "Valero Energy Corporation Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001035002"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical & Ene",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 593
+}

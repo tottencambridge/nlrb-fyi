@@ -1,0 +1,54 @@
+{
+  "slug": "wyndham-hotels",
+  "company": "Wyndham Hotels & Resorts",
+  "unit_noun": "hotels",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8486,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 25,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      2
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ],
+    [
+      "Local 758 Hotel & Allied Service",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 17,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 15,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 8481,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 249923
+}

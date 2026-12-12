@@ -1,0 +1,72 @@
+{
+  "slug": "macys",
+  "company": "Macy's",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 450,
+    "approx": true,
+    "label": "US department stores (approx.)",
+    "as_of": "2026-01-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 755,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 29,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "District 6, International Union of Industrial Service Transport & Health Employees",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 4,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 743,
+    "open:voted_no_or_decert": 10,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 24570
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "dow-jones",
+  "company": "Dow Jones & Company",
+  "unit_noun": "companies",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 19,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Graphic Communications International Union (GCIU)",
+      3
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "San Francisco Web Pressmen & Prepress Union No. 4, Graphic Communications International Union, AFL-CIO",
+      1
+    ],
+    [
+      "Independent Association of Publishers' Employees, TNG Local 1096",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 17,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1546
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "brandsafway",
+  "company": "BrandSafway (Safway Services)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 130,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "SMART (Sheet Metal)",
+      2
+    ],
+    [
+      "International Association of Heat & Frost Insulators & Allied Workers Local No. 7",
+      2
+    ],
+    [
+      "WASHINGTON AND NORTHERN IDAHO DISTRICT COUNCIL OF LABORERS AND ITS AFFILIATED LOCAL UNIONS",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 19
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 125,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 5723
+}

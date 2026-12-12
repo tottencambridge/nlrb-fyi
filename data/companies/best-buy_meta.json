@@ -1,0 +1,45 @@
+{
+  "slug": "best-buy",
+  "company": "Best Buy",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 926,
+    "label": "US domestic retail stores",
+    "as_of": "2026-01-31",
+    "source": "FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1570,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 1566,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 51675
+}

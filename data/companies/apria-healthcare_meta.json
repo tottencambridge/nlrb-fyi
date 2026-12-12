@@ -1,0 +1,41 @@
+{
+  "slug": "apria-healthcare",
+  "company": "Apria Healthcare (Owens & Minor)",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 403,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      9
+    ],
+    [
+      "Sanitary Truck Drivers & Helpers Local 350",
+      1
+    ],
+    [
+      "Sanitary Truck Drivers and Helpers Local Union No. 350",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "open:no_election": 395,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 14729
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "kraft-heinz",
+  "company": "Kraft Heinz",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 16000,
+    "approx": true,
+    "label": "US employees (approx. 35,000 globally across 40 countries)",
+    "as_of": "2025-12-27",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 84,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 27,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      8
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "BCTGM",
+      2
+    ],
+    [
+      "Union code 323",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 15,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 77,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3996
+}

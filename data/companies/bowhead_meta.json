@@ -1,0 +1,32 @@
+{
+  "slug": "bowhead",
+  "company": "Bowhead (UIC Government Services)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 15,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      5
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 5,
+    "open:no_election": 15
+  },
+  "json_gzip_bytes": 1182
+}

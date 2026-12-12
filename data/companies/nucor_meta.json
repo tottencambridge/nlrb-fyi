@@ -1,0 +1,34 @@
+{
+  "slug": "nucor",
+  "company": "Nucor Corporation",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "North American steel operating segments (Steel Mills, Steel Products, Raw Materials)",
+    "as_of": "2025",
+    "source": "Nucor Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000073309"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 156,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Ironworkers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 156
+  },
+  "json_gzip_bytes": 5447
+}

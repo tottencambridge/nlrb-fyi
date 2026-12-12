@@ -1,0 +1,43 @@
+{
+  "slug": "the-rockhill-group",
+  "company": "The Rockhill Group",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Hawaiian Contract Labor Association",
+      1
+    ],
+    [
+      "Tactical Air Controllers Las Vegas Association",
+      1
+    ],
+    [
+      "MQ-9 Aircrew Training Support Association (MATSA)",
+      1
+    ],
+    [
+      "RPA Administrative and Simulator Support Employee Association",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 5,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 664
+}

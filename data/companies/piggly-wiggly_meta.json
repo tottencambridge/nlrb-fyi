@@ -1,0 +1,36 @@
+{
+  "slug": "piggly-wiggly",
+  "company": "Piggly Wiggly",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 730,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 725,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 21198
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "sears",
+  "company": "Sears",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4674,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 172,
+  "mapped_r_cases": 154,
+  "unmapped_r_cases": 18,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      46
+    ],
+    [
+      "UFCW",
+      13
+    ],
+    [
+      "IBEW",
+      13
+    ],
+    [
+      "IAMAW (Machinists)",
+      9
+    ],
+    [
+      "USW (Steelworkers)",
+      9
+    ],
+    [
+      "UAW",
+      7
+    ],
+    [
+      "Local Independent Union",
+      4
+    ],
+    [
+      "RWDSU (UFCW)",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 34,
+    "C_unique_city_match": 15,
+    "D_city_centroid_fallback": 103,
+    "E_unmapped_no_city": 18,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 52,
+    "city_approx:voted_yes": 12,
+    "open:no_election": 4628,
+    "open:voted_no_or_decert": 35,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 140796
+}

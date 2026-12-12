@@ -1,0 +1,40 @@
+{
+  "slug": "essendant",
+  "company": "Essendant (United Stationers Supply)",
+  "unit_noun": "distribution hubs",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 43,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2457
+}

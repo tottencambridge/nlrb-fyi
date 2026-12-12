@@ -1,0 +1,64 @@
+{
+  "slug": "oldcastle-crh",
+  "company": "Oldcastle (CRH)",
+  "unit_noun": "divisions",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 194,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 69,
+  "mapped_r_cases": 66,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      19
+    ],
+    [
+      "LIUNA (Laborers)",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "IUPAT (Painters)",
+      2
+    ],
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "Independent Union of Concrete Handlers, Drivers and Operators (IUCH)",
+      2
+    ],
+    [
+      "Plasterers and Cement Masons Locals 72 and 478",
+      1
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 6,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 51,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 13,
+    "open:no_election": 182,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 9431
+}

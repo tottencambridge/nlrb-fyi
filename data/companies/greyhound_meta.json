@@ -1,0 +1,63 @@
+{
+  "slug": "greyhound",
+  "company": "Greyhound Lines",
+  "unit_noun": "stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1176,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 96,
+  "mapped_r_cases": 90,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "ATU",
+      24
+    ],
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "Union of Needletrades, Industrial & Textile Employees (UNITE)",
+      2
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 17,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 57,
+    "E_unmapped_no_city": 6,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 22,
+    "city_approx:voted_yes": 10,
+    "open:no_election": 1154,
+    "open:voted_no_or_decert": 17,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 38225
+}

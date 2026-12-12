@@ -1,0 +1,47 @@
+{
+  "slug": "bae-systems",
+  "company": "BAE Systems",
+  "unit_noun": "sectors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 68,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 25,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "International Association of Machinist and Aerospace Workers, District Lodge 725, AFL-CIO",
+      1
+    ],
+    [
+      "Lowcountry Contract Instructor Pilots Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 4,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 66,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3353
+}

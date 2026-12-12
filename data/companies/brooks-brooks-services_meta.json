@@ -1,0 +1,32 @@
+{
+  "slug": "brooks-brooks-services",
+  "company": "Brooks & Brooks Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 432
+}

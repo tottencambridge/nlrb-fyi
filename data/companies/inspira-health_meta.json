@@ -1,0 +1,47 @@
+{
+  "slug": "inspira-health",
+  "company": "Inspira Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 190,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "AFT (Teachers)",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "UNITED FOOD & COMMERICAL WORKERS UNION, LOCAL 1360",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "D_city_centroid_fallback": 2,
+    "M1_multi_street_match": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 177,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 12
+  },
+  "json_gzip_bytes": 5580
+}

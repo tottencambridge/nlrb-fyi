@@ -1,0 +1,42 @@
+{
+  "slug": "katmai",
+  "company": "Katmai Technical Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Anchorage, AK Alaska Native defense contractor",
+    "as_of": "2026-01-01",
+    "source": "SBA Certifications",
+    "url": "https://search.certifications.sba.gov/profile/GHLJX6LSQET8/69K56"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 26,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Industrial Technical Professional Employees Union, Local 4873",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 26
+  },
+  "json_gzip_bytes": 1266
+}

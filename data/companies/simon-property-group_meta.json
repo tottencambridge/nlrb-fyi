@@ -1,0 +1,45 @@
+{
+  "slug": "simon-property-group",
+  "company": "Simon Property Group (Premium Outlets)",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 200,
+    "approx": true,
+    "label": "US malls, Premium Outlets, and The Mills retail properties",
+    "as_of": "2025-12-31",
+    "source": "Simon Property Group Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001063761"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 322,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "International Union, United Plant Guard Workers of America, Amalgamated Local 145",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 320,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 8272
+}

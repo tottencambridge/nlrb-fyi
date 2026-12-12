@@ -1,0 +1,52 @@
+{
+  "slug": "sunbelt-rentals",
+  "company": "Sunbelt Rentals",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1387,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 76,
+  "mapped_r_cases": 74,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      48
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 28,
+    "B2_zip_match": 1,
+    "B_street_match": 3,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 28,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 3,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 1344,
+    "open:voted_no_or_decert": 16,
+    "open:voted_yes": 27
+  },
+  "json_gzip_bytes": 44308
+}

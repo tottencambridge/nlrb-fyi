@@ -1,0 +1,51 @@
+{
+  "slug": "wells-fargo",
+  "company": "Wells Fargo",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 4068,
+    "label": "US retail bank branches",
+    "as_of": "2026-09-30",
+    "source": "Q3 2026 Form 10-Q Supplement",
+    "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex992xsuppl.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5552,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 46,
+  "mapped_r_cases": 46,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Wells Fargo Workers United (CWA)",
+      33
+    ],
+    [
+      "Local Independent Union",
+      4
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 14,
+    "A_coord_snap": 22,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 8,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:pending": 2,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 5531,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 18
+  },
+  "json_gzip_bytes": 159340
+}

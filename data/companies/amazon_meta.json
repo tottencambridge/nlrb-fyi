@@ -1,0 +1,53 @@
+{
+  "slug": "amazon",
+  "company": "Amazon",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1576000,
+    "label": "global full-time and part-time employees",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 135,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      2
+    ],
+    [
+      "Amazon Labor Union",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Amazon Labor Union (ALU)",
+      1
+    ],
+    [
+      "Carolina Amazonians United for Solidarity and Empowerment (CAUSE)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 131,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 5057
+}

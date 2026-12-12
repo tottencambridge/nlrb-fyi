@@ -1,0 +1,30 @@
+{
+  "slug": "pirelli-tire",
+  "company": "Pirelli Tire",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 7,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 611
+}

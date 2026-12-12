@@ -1,0 +1,32 @@
+{
+  "slug": "calarts",
+  "company": "California Institute of the Arts",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UAW",
+      3
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 372
+}

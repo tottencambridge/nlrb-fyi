@@ -1,0 +1,58 @@
+{
+  "slug": "usic",
+  "company": "USIC Locating Services",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 30,
+  "mapped_r_cases": 30,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      14
+    ],
+    [
+      "CWA",
+      7
+    ],
+    [
+      "UWUA (Utility Workers)",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "AMERICAN FEDERATION OF STATE, COUNTY & MUNICIPAL EMPLOYEES, COUNCIL 4, LOCAL 90",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 29
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2104
+}

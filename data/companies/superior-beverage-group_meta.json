@@ -1,0 +1,32 @@
+{
+  "slug": "superior-beverage-group",
+  "company": "Superior Beverage Group",
+  "unit_noun": "hubs",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "GENERAL TRUCK DRIVERS AND HELPERS UNION LOCAL 92",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 508
+}

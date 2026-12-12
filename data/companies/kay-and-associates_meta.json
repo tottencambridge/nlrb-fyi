@@ -1,0 +1,41 @@
+{
+  "slug": "kay-and-associates",
+  "company": "Kay & Associates, Inc.",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      10
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      1
+    ],
+    [
+      "International Association of Machinist and Aerospace Workers, District Lodge 725",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 18,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 9,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 1097
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "marzetti-lancaster-colony",
+  "company": "Lancaster Colony (Marzetti)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 13,
+    "label": "US food-processing plants",
+    "as_of": "2025",
+    "source": "Lancaster Colony Corporation Form 10-K (SEC CIK 0000057515)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000057515&type=10-K"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 17,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 15,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 907
+}

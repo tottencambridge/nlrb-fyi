@@ -1,0 +1,59 @@
+{
+  "slug": "emerson-college",
+  "company": "Emerson College",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SEIU",
+      12
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "United Faculty of Emerson College American Association of University Professors",
+      1
+    ],
+    [
+      "Emerson College Police Patrolman's Association",
+      1
+    ],
+    [
+      "NEW ENGLAND COALITION OF PUBLIC SAFETY (NECOPS)",
+      1
+    ],
+    [
+      "American Association of University Professors, UNC Chapel Hill Chapter",
+      1
+    ],
+    [
+      "Emerson College Chapter of the American Association of University Professors",
+      1
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 3,
+    "C2_campus_city_match": 18,
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 10,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1266
+}

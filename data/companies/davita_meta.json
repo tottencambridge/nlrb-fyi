@@ -1,0 +1,47 @@
+{
+  "slug": "davita",
+  "company": "DaVita",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2671,
+    "label": "US outpatient dialysis centers",
+    "as_of": "2026-09-30",
+    "source": "Q3 2026 Form 10-Q Supplement",
+    "url": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000132/dva93026ex991.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4025,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      8
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 6,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 4017,
+    "open:pending": 2,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 121889
+}

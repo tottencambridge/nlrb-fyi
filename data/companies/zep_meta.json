@@ -1,0 +1,31 @@
+{
+  "slug": "zep",
+  "company": "Zep, Inc.",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Professional and Public Service Employees, Local Union 1310, affiliated with Laborers\u2019 International Union of North America, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 14
+  },
+  "json_gzip_bytes": 964
+}

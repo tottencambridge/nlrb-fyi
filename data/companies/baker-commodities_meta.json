@@ -1,0 +1,38 @@
+{
+  "slug": "baker-commodities",
+  "company": "Baker Commodities",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 18,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 14,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 1545
+}

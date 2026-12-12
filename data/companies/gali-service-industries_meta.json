@@ -1,0 +1,27 @@
+{
+  "slug": "gali-service-industries",
+  "company": "Gali Service Industries",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Washington, DC-area facility services contractor",
+    "as_of": "2026-01-01",
+    "source": "DC DOES Top 200",
+    "url": "https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/DOES_Top200.pdf"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 236
+}

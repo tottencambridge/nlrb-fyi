@@ -1,0 +1,43 @@
+{
+  "slug": "aerotek",
+  "company": "Aerotek",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 491,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "TWU (Transport Workers)",
+      1
+    ],
+    [
+      "SHEET METAL WORKERS' LOCAL UNION NO. 16 AFFILIATED WITH SHEET METAL WORKERS INTERNATIONAL ASSOCIATION",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 490,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 16574
+}

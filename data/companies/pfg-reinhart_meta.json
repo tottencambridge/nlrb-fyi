@@ -1,0 +1,44 @@
+{
+  "slug": "pfg-reinhart",
+  "company": "Performance Food Group (Reinhart)",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 154,
+    "label": "distribution centers across Foodservice, Convenience, and Specialty",
+    "as_of": "2026-06-27",
+    "source": "Performance Food Group FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618673/000119312526346886/pfgc-20260627.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 121,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 44,
+  "mapped_r_cases": 44,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      30
+    ],
+    [
+      "General Drivers, Warehousemen and Helpers Local Union 745",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 9,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 14,
+    "D_city_centroid_fallback": 16,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 101,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 12
+  },
+  "json_gzip_bytes": 5638
+}

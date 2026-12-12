@@ -1,0 +1,51 @@
+{
+  "slug": "gino-morena",
+  "company": "Gino Morena Enterprises",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 54,
+  "mapped_r_cases": 39,
+  "unmapped_r_cases": 15,
+  "union_breakdown": [
+    [
+      "UFCW",
+      22
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ],
+    [
+      "United Food and Commerical Workers Union, Local 204",
+      1
+    ],
+    [
+      "INDUSTRIAL TECHNICAL AND PROFESSIONAL EMPLOYEES UNION, OFFICE PROFESSIONAL EMPLOYEES INTERNATIONAL U",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 38,
+    "E_unmapped_no_city": 15
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 14,
+    "open:no_election": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2078
+}

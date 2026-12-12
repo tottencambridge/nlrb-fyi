@@ -1,0 +1,44 @@
+{
+  "slug": "aes-corp",
+  "company": "The AES Corporation",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "regulated US electric utilities (AES Indiana and AES Ohio) plus US power plants",
+    "as_of": "2025-12-31",
+    "source": "The AES Corporation Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000874761"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 682
+}

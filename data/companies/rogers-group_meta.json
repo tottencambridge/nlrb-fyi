@@ -1,0 +1,45 @@
+{
+  "slug": "rogers-group",
+  "company": "Rogers Group",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 63,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      6
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "Laborer's International Union of North America, Local 1392",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 57,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2768
+}

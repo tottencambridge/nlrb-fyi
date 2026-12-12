@@ -1,0 +1,39 @@
+{
+  "slug": "evergy",
+  "company": "Evergy (Westar Energy)",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Kansas and Missouri regulated electric utility (Evergy Kansas Central, formerly Westar Energy)",
+    "as_of": "2020-01-01",
+    "source": "Evergy Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/54476/000171126920000012/evrg-12312019x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 107,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IBEW",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 102,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 3176
+}

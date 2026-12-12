@@ -1,0 +1,52 @@
+{
+  "slug": "aep",
+  "company": "American Electric Power (AEP)",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 71,
+  "mapped_r_cases": 67,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "IBEW",
+      47
+    ],
+    [
+      "UWUA (Utility Workers)",
+      5
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "United Mine Workers of America",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "American Electric Power",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 57,
+    "E_unmapped_no_city": 4,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 25,
+    "open:no_election": 16,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 3186
+}

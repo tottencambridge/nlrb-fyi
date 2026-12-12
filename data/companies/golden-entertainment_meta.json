@@ -1,0 +1,37 @@
+{
+  "slug": "golden-entertainment",
+  "company": "Golden Entertainment",
+  "unit_noun": "casinos",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 8,
+    "label": "Nevada casino properties plus more than 70 branded taverns",
+    "as_of": "2025",
+    "source": "Golden Entertainment, Inc. SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001071255"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 92,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 92
+  },
+  "json_gzip_bytes": 3478
+}

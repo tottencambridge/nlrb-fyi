@@ -1,0 +1,50 @@
+{
+  "slug": "bechtel-marine-propulsion",
+  "company": "Bechtel Marine Propulsion (Naval Nuclear Lab)",
+  "unit_noun": "laboratories",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "US Naval Nuclear Laboratories operated (Bettis in PA and Knolls in NY)",
+    "as_of": "2026-03-05",
+    "source": "Department of Energy",
+    "url": "https://www.energy.gov/nnsa/naval-nuclear-laboratory-contract"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IFPTE (Professional & Technical)",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "IAFF (Fire Fighters)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 5,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 600
+}

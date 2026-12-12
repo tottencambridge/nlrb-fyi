@@ -1,0 +1,66 @@
+{
+  "slug": "pca",
+  "company": "Packaging Corporation of America",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 101,
+    "label": "US mills and corrugated products plants (10 mills, 91 plants)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 56,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 27,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "Graphic Communications International Union (GCIU)",
+      3
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      2
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      1
+    ],
+    [
+      "PACE",
+      1
+    ],
+    [
+      "Local 6-1999, PACE",
+      1
+    ],
+    [
+      "Association of Western Pulp and Paper Workers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 50,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3485
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "allegheny-health-network",
+  "company": "Allegheny Health Network",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 273,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 30,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      15
+    ],
+    [
+      "NUHHCE (District 1199)",
+      1
+    ],
+    [
+      "District 1199P, Service Employees Intern",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 29,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 4,
+    "open:no_election": 273
+  },
+  "json_gzip_bytes": 7575
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "western-dental",
+  "company": "Western Dental",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 302,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 298,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 8722
+}

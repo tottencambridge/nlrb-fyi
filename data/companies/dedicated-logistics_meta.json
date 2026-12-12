@@ -1,0 +1,51 @@
+{
+  "slug": "dedicated-logistics",
+  "company": "Dedicated Logistics",
+  "unit_noun": "warehouses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 15,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "United Transport Service Employees (UTSE)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "District 2A Transportation Technical Warehouse Industrial and Service Employees Union",
+      1
+    ],
+    [
+      "District 2A, Transportation, Technical, Warehouse, Industrial and Service Employees Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 13,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 1433
+}

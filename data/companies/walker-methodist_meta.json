@@ -1,0 +1,33 @@
+{
+  "slug": "walker-methodist",
+  "company": "Walker Methodist (Vivie)",
+  "unit_noun": "communities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      4
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 8,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 720
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "nexstar-broadcasting",
+  "company": "Nexstar Media Group",
+  "unit_noun": "stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 38,
+  "mapped_r_cases": 38,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      10
+    ],
+    [
+      "CWA",
+      9
+    ],
+    [
+      "Local 318-C, Graphic Communications International Union",
+      4
+    ],
+    [
+      "SAG-AFTRA",
+      3
+    ],
+    [
+      "Broadcasting Employees Local 23",
+      1
+    ],
+    [
+      "Directors Guild of America, Inc.",
+      1
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ],
+    [
+      "National Association of Broadcast Employees & Technicians, Local 31",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 31
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 12,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 18,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 2712
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "baker-hughes",
+  "company": "Baker Hughes (Baker Petrolite)",
+  "unit_noun": "countries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 120,
+    "approx": true,
+    "label": "countries of operation (120+, approx. 65,600 employees)",
+    "as_of": "2025-12-31",
+    "source": "Baker Hughes FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026124921/ea0291863-s3asr_baker.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 189,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Ironworkers",
+      2
+    ],
+    [
+      "PACE Local 4-449",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 186,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 6123
+}

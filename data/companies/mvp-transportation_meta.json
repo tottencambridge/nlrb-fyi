@@ -1,0 +1,41 @@
+{
+  "slug": "mvp-transportation",
+  "company": "MVP Transportation (NYC)",
+  "unit_noun": "depots",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "approx": true,
+    "label": "Staten Island and New York City paratransit and school transport depots (approx.)",
+    "as_of": "2025-01-01",
+    "source": "NLRB NYC Transit Filings",
+    "url": "https://www.nlrb.gov"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "ATU",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 393
+}

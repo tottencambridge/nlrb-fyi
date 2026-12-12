@@ -1,0 +1,37 @@
+{
+  "slug": "natural-grocers",
+  "company": "Natural Grocers (Vitamin Cottage)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 174,
+    "label": "US natural and organic grocery stores across 22 states",
+    "as_of": "2026-08-06",
+    "source": "Natural Grocers Q3 FY2026 Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926026263/ex_999263.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 222,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 220,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 7256
+}

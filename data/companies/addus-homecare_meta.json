@@ -1,0 +1,37 @@
+{
+  "slug": "addus-homecare",
+  "company": "Addus HomeCare",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 23,
+    "label": "US states with Addus HomeCare personal care, home health, and hospice branches",
+    "as_of": "2025",
+    "source": "Addus HomeCare Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001468328"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 121,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 120,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 4818
+}

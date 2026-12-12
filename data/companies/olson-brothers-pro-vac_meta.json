@@ -1,0 +1,33 @@
+{
+  "slug": "olson-brothers-pro-vac",
+  "company": "Olson Brothers Pro-Vac",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Kent, WA-based utility hydro-excavation contractor",
+    "as_of": "2023-11-29",
+    "source": "WA Dept. of Labor & Industries",
+    "url": "https://secure.lni.wa.gov/verify/Detail.aspx?UBI=602170975&LIC=OLSONBP985J2"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 357
+}

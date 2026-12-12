@@ -1,0 +1,58 @@
+{
+  "slug": "wynn-resorts",
+  "company": "Wynn Resorts (Wynn Las Vegas / Encore Boston Harbor)",
+  "unit_noun": "resorts",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "US integrated resorts (Wynn Las Vegas and Encore Boston Harbor)",
+    "as_of": "2026-08-04",
+    "source": "Wynn Resorts Q2 2026 Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001174922/000117492226000051/ex991wrlq22026pressrelease.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 962
+}

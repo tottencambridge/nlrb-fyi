@@ -1,0 +1,32 @@
+{
+  "slug": "adelphia-communications",
+  "company": "Adelphia Communications",
+  "unit_noun": "subscribers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 28,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "CWA",
+      8
+    ],
+    [
+      "IBEW",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 23,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 1269
+}

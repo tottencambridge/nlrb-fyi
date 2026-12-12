@@ -1,0 +1,32 @@
+{
+  "slug": "garnet-health",
+  "company": "Garnet Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "C2_campus_city_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 10,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 658
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "costco",
+  "company": "Costco",
+  "unit_noun": "warehouses",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 633,
+    "label": "US membership warehouses",
+    "as_of": "2025-11-23",
+    "source": "Q1 FY2026 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000169/cost-20251123.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 729,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 22,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "CHAUFFEURS, SALES DRIVERS, WAREHOUSEMEN AND HELPERS UNION, LOCAL 572, ITB AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 1,
+    "B2_zip_match": 1,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:pending": 1,
+    "open:no_election": 722,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 23834
+}

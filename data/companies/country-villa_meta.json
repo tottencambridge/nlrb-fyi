@@ -1,0 +1,37 @@
+{
+  "slug": "country-villa",
+  "company": "Country Villa Health Services",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 40,
+    "label": "historical California skilled nursing and subacute rehabilitation centers",
+    "as_of": "2024",
+    "source": "California healthcare licensing and bankruptcy archive for Country Villa Health Services",
+    "url": "https://www.cdph.ca.gov",
+    "approx": true
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 281,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 278,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 9097
+}

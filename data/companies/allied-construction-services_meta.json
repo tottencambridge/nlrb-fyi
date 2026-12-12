@@ -1,0 +1,48 @@
+{
+  "slug": "allied-construction-services",
+  "company": "Allied Construction Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "LIUNA (Laborers)",
+      2
+    ],
+    [
+      "Laborers' Local 177",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "Operative Plasterers & Cement Masons International Association, AFL-CIO, Local Union No. 18",
+      1
+    ],
+    [
+      "Painters Local Union 109",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 5,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 970
+}

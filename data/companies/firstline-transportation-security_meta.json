@@ -1,0 +1,32 @@
+{
+  "slug": "firstline-transportation-security",
+  "company": "FirstLine Transportation Security",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 5,
+    "label": "US commercial airports served under TSA Screening Partnership Program",
+    "as_of": "2026-01-01",
+    "source": "Transportation Security Administration",
+    "url": "https://www.tsa.gov/for-industry/screening-partnerships"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 292
+}

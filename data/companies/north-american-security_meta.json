@@ -1,0 +1,58 @@
+{
+  "slug": "north-american-security",
+  "company": "North American Security",
+  "unit_noun": "cities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "Ayodele",
+      1
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      1
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      1
+    ],
+    [
+      "NLJSP (Justice & Security)",
+      1
+    ],
+    [
+      "Fraternity of American Protective Officers (FAPO)",
+      1
+    ],
+    [
+      "Fraternity of American Protective Officers (FAPO) and its Local 101",
+      1
+    ],
+    [
+      "Protective Service Officer's United (PSO's United)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 18
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 5,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 7
+  },
+  "json_gzip_bytes": 1088
+}

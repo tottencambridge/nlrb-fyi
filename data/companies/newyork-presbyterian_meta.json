@@ -1,0 +1,61 @@
+{
+  "slug": "newyork-presbyterian",
+  "company": "NewYork-Presbyterian Hospital",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 120,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 47,
+  "mapped_r_cases": 44,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      13
+    ],
+    [
+      "New York State Nurses Association",
+      6
+    ],
+    [
+      "Local 1043 Security Employees Union",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "1199 National Health & Human Service Employees Union, AFL-CIO",
+      2
+    ],
+    [
+      "SSOBA (Special & Superior Officers)",
+      2
+    ],
+    [
+      "Local One Security Officers Union",
+      2
+    ],
+    [
+      "Local 1199 Service Employees Int'l Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 6,
+    "C2_campus_city_match": 11,
+    "D_city_centroid_fallback": 25,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 113,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 4465
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "swissport",
+  "company": "Swissport",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 69,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      25
+    ],
+    [
+      "Teamsters",
+      12
+    ],
+    [
+      "Local 116 Production & Maintenance Employees Union",
+      1
+    ],
+    [
+      "United Service Workers Union, Local 74, International Union of Journeymen and Allied Trades",
+      1
+    ],
+    [
+      "TWU (Transport Workers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 6,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 11,
+    "D_city_centroid_fallback": 44,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 13,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 36,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3709
+}

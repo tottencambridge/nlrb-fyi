@@ -1,0 +1,39 @@
+{
+  "slug": "wolf-creek-nuclear",
+  "company": "Wolf Creek Nuclear Operating Corporation",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "IBEW",
+      12
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 17,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 715
+}

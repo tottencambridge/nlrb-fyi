@@ -1,0 +1,54 @@
+{
+  "slug": "reliance-inc",
+  "company": "Reliance, Inc.",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 310,
+    "approx": true,
+    "label": "metal service center locations across 41 US states and 10 other countries",
+    "as_of": "2025",
+    "source": "Reliance, Inc. SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000861884"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 25,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Sheet Metal Workers' International Association (SMW)",
+      1
+    ],
+    [
+      "Sheet Metal Workres Union, Local No 49",
+      1
+    ],
+    [
+      "Sheet Metal Workers International Association, Local Union No. 49, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 22,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1498
+}

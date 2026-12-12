@@ -1,0 +1,37 @@
+{
+  "slug": "10-roads-express",
+  "company": "10 Roads Express",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 13,
+  "total_r_cases": 25,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "APWU (Postal Workers)",
+      7
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 14,
+    "A_coord_snap": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "closed_or_unlisted:voted_yes": 9,
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 1744
+}

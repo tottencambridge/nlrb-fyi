@@ -1,0 +1,35 @@
+{
+  "slug": "pyramid-foods",
+  "company": "Pyramid Foods (RPCS / Price Cutter)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 79,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 4,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 77,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2751
+}

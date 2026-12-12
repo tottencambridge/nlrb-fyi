@@ -1,0 +1,59 @@
+{
+  "slug": "chevron",
+  "company": "Chevron",
+  "unit_noun": "refineries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1129,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 25,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Boilermakers",
+      3
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      3
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 23
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 1127,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 34594
+}

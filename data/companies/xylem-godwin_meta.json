@@ -1,0 +1,29 @@
+{
+  "slug": "xylem-godwin",
+  "company": "Xylem Dewatering Solutions (Godwin Pumps)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 67,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 66,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2754
+}

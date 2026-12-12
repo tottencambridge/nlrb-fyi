@@ -1,0 +1,50 @@
+{
+  "slug": "deco-security",
+  "company": "DECO Security Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 37,
+  "mapped_r_cases": 35,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      8
+    ],
+    [
+      "United Union of Security Guards",
+      2
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ],
+    [
+      "PROFESSIONAL SECURITY OFFICERS AND INVESTIGATORS OF AMERICA",
+      1
+    ],
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "CINCINNATI GUARD UNION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 34,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 9,
+    "closed_or_unlisted:voted_yes": 1
+  },
+  "json_gzip_bytes": 1544
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "lithia-motors",
+  "company": "Lithia Motors (Lithia & Driveway / DCH Auto)",
+  "unit_noun": "dealerships",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 284,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UAW",
+      3
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "UNITED SERVICE WORKERS OF AMERICA, LOCAL 355, INTERNATIONAL UNION OF JOURNEYMEN ALLIED TRADES",
+      1
+    ],
+    [
+      "NOITU / IUJAT",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 11
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 284
+  },
+  "json_gzip_bytes": 8344
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "omega-protein",
+  "company": "Omega Protein",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Boilermakers",
+      3
+    ],
+    [
+      "UFCW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 578
+}

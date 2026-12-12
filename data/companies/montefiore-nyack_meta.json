@@ -1,0 +1,58 @@
+{
+  "slug": "montefiore-nyack",
+  "company": "Montefiore Nyack Hospital",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "1199 National Health & Human Service Employees Union, AFL-CIO",
+      1
+    ],
+    [
+      "Alphabet Plaza LLC a/k/a The Adele Building",
+      1
+    ],
+    [
+      "New York State Nurses Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 12,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 865
+}

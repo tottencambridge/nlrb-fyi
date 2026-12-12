@@ -1,0 +1,46 @@
+{
+  "slug": "modine-manufacturing",
+  "company": "Modine Manufacturing",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 24,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UAW",
+      3
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "Glass, Molders, Pottery, Plastics and Allied Workers International Union (GMP)",
+      1
+    ],
+    [
+      "Aluminum, Brick and Glass Workers International Union (ABGW)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 2,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 21,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 1514
+}

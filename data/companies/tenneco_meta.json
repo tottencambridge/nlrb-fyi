@@ -1,0 +1,50 @@
+{
+  "slug": "tenneco",
+  "company": "Tenneco",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 32,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UAW",
+      4
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      1
+    ],
+    [
+      "BCTGM",
+      1
+    ],
+    [
+      "Chemical & Allied Product Workers Union",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 18
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 31,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2185
+}

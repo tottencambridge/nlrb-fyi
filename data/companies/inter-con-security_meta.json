@@ -1,0 +1,61 @@
+{
+  "slug": "inter-con-security",
+  "company": "Inter-Con Security Systems",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 40,
+  "mapped_r_cases": 37,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      17
+    ],
+    [
+      "USCSO (Court Security)",
+      2
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ],
+    [
+      "American Federation of Guards",
+      1
+    ],
+    [
+      "Plant Guard Organizing Committee",
+      1
+    ],
+    [
+      "Ayodele",
+      1
+    ],
+    [
+      "Court Security Officers' Union - Central District of California (CSOU-CDC)",
+      1
+    ],
+    [
+      "PACIFIC NORTHWEST PROTECTIVE SECURITY OFFICERS GUILD",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 31,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 10,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2209
+}

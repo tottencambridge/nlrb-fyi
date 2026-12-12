@@ -1,0 +1,51 @@
+{
+  "slug": "optimum-csc",
+  "company": "Optimum (CSC Holdings)",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Optimum Communications cable and broadband subsidiary",
+    "as_of": "2026-12-01",
+    "source": "Optimum Form 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000080/optu-20261201.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1479,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CWA",
+      8
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "Altice Technical Service, a business division of CSC Holdings, LLC",
+      1
+    ],
+    [
+      "CSC Holdings, LLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 6,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1468,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 46048
+}

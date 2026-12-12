@@ -1,0 +1,53 @@
+{
+  "slug": "avi-foodsystems",
+  "company": "AVI Foodsystems",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ],
+    [
+      "United Industrial Workers Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1251
+}

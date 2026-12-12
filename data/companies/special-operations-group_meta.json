@@ -1,0 +1,47 @@
+{
+  "slug": "special-operations-group",
+  "company": "Special Operations Group",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "approx": true,
+    "label": "Mid-Atlantic protective and government contract security sites",
+    "as_of": "2026-01-01",
+    "source": "NLRB Filings (Regions 5)",
+    "url": "https://www.nlrb.gov"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "United Union of Security Guards",
+      2
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3
+  },
+  "json_gzip_bytes": 663
+}

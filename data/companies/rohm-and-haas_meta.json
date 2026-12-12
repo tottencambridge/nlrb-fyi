@@ -1,0 +1,42 @@
+{
+  "slug": "rohm-and-haas",
+  "company": "Rohm and Haas",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "International Brotherhood of Firemen and Oilers (IBFO)",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial Chemical & Energy Workers International Union, AFL-CIO, CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 5,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 888
+}

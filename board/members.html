@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everyone who has served on the Board | The Labor Board FYI</title>
+<meta name="description" content="Searchable, sortable table of all 88 NLRB Board member terms since 1935. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Everyone who has served on the Board | The Labor Board FYI">
+<meta property="og:description" content="Searchable, sortable table of all 88 NLRB Board member terms since 1935. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Everyone who has served on the Board | The Labor Board FYI">
+<meta name="twitter:description" content="Searchable, sortable table of all 88 NLRB Board member terms since 1935. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="../style.css?v=20261211m">
+<style>
+body.board-page{background:#faf9f6;color:#0c0e11}
+body.board-page a{color:#0c0e11;text-decoration-color:rgba(31,90,138,.45)}
+body.board-page a:hover{color:#1f5a8a;text-decoration-color:#1f5a8a}
+body.board-page .phero-sub a{color:rgba(250,249,246,.86);text-decoration:none}
+body.board-page .phero-sub a:hover{color:#fff}
+body.board-page .phero-sub .sub-brand{color:#faf9f6}
+.bd-crumb{margin:18px 0 0;font:600 11.5px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.bd-crumb a{color:var(--ink-soft);text-decoration:none}
+.bd-crumb a:hover{color:#1f5a8a;text-decoration:underline;text-underline-offset:3px}
+body.board-page .bs-head{margin-top:10px}
+.bd-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.bd-tabs a,.bd-tabs span{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;
+  border-radius:2px;border:1px solid var(--rule);background:#fff;color:#0c0e11;
+  font:600 13px/1.2 var(--sans);text-decoration:none;transition:border-color 120ms ease,background-color 120ms ease}
+.bd-tabs a:hover{border-color:#0c0e11;color:#0c0e11}
+.bd-tabs .on{background:#0c0e11;border-color:#0c0e11;color:#faf9f6}
+.bd-tabs .bd-cnt{font:500 11.5px/1 var(--sans);opacity:.72;font-variant-numeric:tabular-nums}
+.bd-sec-h{margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule);
+  font:700 11.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.bd-halves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 18px}
+.bd-card{border:1px solid var(--rule);border-top:2px solid #0c0e11;background:#fff;padding:16px 18px;
+  display:flex;flex-direction:column;gap:8px}
+.bd-card-k{font:700 10.5px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+.bd-card h3{margin:0;font:600 19px/1.25 var(--serif);color:#0c0e11}
+.bd-card p{margin:0;font:400 14.5px/1.55 var(--sans);color:var(--ink-soft);max-width:none}
+.bd-card-foot{margin-top:auto;padding-top:8px;border-top:1px solid var(--rule-soft);
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  font:600 12.5px/1.3 var(--sans);color:#0c0e11}
+.bd-card-foot a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.bd-card-foot a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.bd-members-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 18px}
+.bd-branch-head{margin:26px 0 12px;padding-bottom:8px;border-bottom:2px solid #0c0e11;
+  display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.bd-branch-title{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.bd-branch-tag{font:700 10.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;
+  padding:4px 8px;background:#0c0e11;color:#faf9f6;border-radius:2px}
+.bd-branch-tag.is-gc{background:#1f5a8a;color:#faf9f6}
+.bd-branch-head h2{margin:0;font:600 20px/1.2 var(--serif);letter-spacing:-.01em;text-transform:none;color:#0c0e11}
+.bd-branch-sub{font:400 13.5px/1.4 var(--sans);color:var(--ink-soft)}
+.bd-gc-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0 18px}
+.bd-profile{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start;
+  border:1px solid var(--rule);border-top:2px solid #0c0e11;background:#fff;padding:16px}
+.bd-profile.is-vacant{border-top-style:dashed;background:#f7f6f2}
+.bd-photo{width:112px;height:146px;overflow:hidden;border:1px solid var(--rule);background:#eeede8;flex:none}
+.bd-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.bd-photo.is-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  border-style:dashed;background:#faf9f6;color:var(--ink-faint);text-align:center;padding:10px}
+.bd-photo.is-empty b{font:600 12px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.bd-photo.is-empty span{font:400 11.5px/1.3 var(--sans);color:var(--ink-faint)}
+.bd-pbody{display:flex;flex-direction:column;min-width:0;height:100%}
+.bd-pkick{font:700 10.5px/1.25 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-faint)}
+.bd-phead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:4px 0 6px}
+.bd-phead h3{margin:0;font:600 20px/1.2 var(--serif);color:#0c0e11}
+.bd-phead h3 a{color:#0c0e11;text-decoration:none;border-bottom:1px solid transparent}
+.bd-phead h3 a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.bd-pmeta{margin:0 0 8px;font:500 12.5px/1.4 var(--sans);color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.bd-pbio{margin:0 0 12px;font:400 14px/1.55 var(--sans);color:#23272d;max-width:none}
+.bd-plinks{margin-top:auto;padding-top:8px;border-top:1px solid var(--rule-soft);
+  display:flex;flex-wrap:wrap;gap:6px 14px;font:600 12px/1.3 var(--sans)}
+.bd-plinks a{color:#0c0e11;text-decoration:none;border-bottom:1px solid var(--rule)}
+.bd-plinks a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.bd-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 18px}
+.bd-stat{border:1px solid var(--rule);background:#fff;padding:12px 14px}
+.bd-stat-l{font:700 10.5px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.bd-stat-v{margin-top:4px;font:500 24px/1.1 var(--serif);font-variant-numeric:tabular-nums;color:#0c0e11}
+.bd-stat-v.is-dem{color:#1f5a8a}
+.bd-stat-v.is-rep{color:#9a5204}
+.bd-stat-s{margin-top:3px;font:400 12px/1.35 var(--sans);color:var(--ink-soft)}
+.bd-pill{display:inline-block;padding:2px 8px;border-radius:2px;font:600 11.5px/1.3 var(--sans);
+  border:1px solid var(--rule);background:#f5f4ef;color:#0c0e11;white-space:nowrap}
+.bd-pill.is-dem{border-color:rgba(31,90,138,.36);background:rgba(31,90,138,.09);color:#1f5a8a}
+.bd-pill.is-rep{border-color:rgba(217,119,6,.40);background:rgba(217,119,6,.11);color:#9a5204}
+.bd-pill.is-ind{border-color:var(--rule);background:#f5f4ef;color:#3d444d}
+.bd-pill.is-chair{border-color:#0c0e11;background:#0c0e11;color:#faf9f6;font-size:10.5px;
+  letter-spacing:.05em;text-transform:uppercase;margin-left:6px;vertical-align:1px}
+.bd-pill.is-vac{border-style:dashed;border-color:var(--ink-faint);background:transparent;color:var(--ink-soft)}
+.bd-pill.is-tag{border-color:var(--rule);background:#f5f4ef;color:var(--ink-soft);font-size:10.5px;
+  letter-spacing:.04em;text-transform:uppercase;margin-left:6px;vertical-align:1px}
+.bd-seat-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.bd-seat-chip{display:flex;flex-direction:column;gap:4px;padding:11px 12px;border:1px solid var(--rule);
+  border-top:2px solid #0c0e11;background:#fff;text-decoration:none;color:#0c0e11;
+  transition:border-color 120ms ease,background-color 120ms ease}
+.bd-seat-chip:hover{border-color:#1f5a8a;background:#f7f9fb}
+.bd-seat-chip .sc-n{font:700 10.5px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.bd-seat-chip .sc-h{font:600 14.5px/1.25 var(--serif);color:#0c0e11}
+.bd-seat-chip .sc-e{font:400 11.5px/1.3 var(--sans);color:var(--ink-soft)}
+.bd-seat-block{margin:28px 0 0;scroll-margin-top:16px}
+.bd-seat-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;
+  gap:8px 16px;margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.bd-seat-head h2{margin:0;font:600 22px/1.2 var(--serif);letter-spacing:-.01em;text-transform:none;color:#0c0e11}
+.bd-seat-meta{margin:0 0 12px;font:400 14px/1.55 var(--sans);color:var(--ink-soft);max-width:74ch}
+.bd-more{margin:10px 0 0}
+.bd-more summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:5px 11px;
+  border:1px solid var(--rule);border-radius:2px;background:#fff;color:#0c0e11;
+  font:600 12.5px/1.3 var(--sans);list-style:none}
+.bd-more summary::-webkit-details-marker{display:none}
+.bd-more summary:hover{border-color:#0c0e11;background:#0c0e11;color:#faf9f6}
+.bd-more .bs-tbl-wrap{margin-top:8px}
+.bd-defs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 18px;padding:0;list-style:none}
+.bd-defs li{border:1px solid var(--rule);background:#fff;padding:13px 15px;font:400 14px/1.55 var(--sans);color:var(--ink-soft)}
+.bd-defs li b{display:block;margin-bottom:4px;font:600 14.5px/1.3 var(--sans);color:#0c0e11}
+.bd-prose{max-width:68ch}
+.bd-prose p{font:400 15.5px/1.68 var(--sans);color:#23272d;margin:0 0 14px}
+.bd-era{margin:30px 0 8px;display:flex;align-items:baseline;gap:10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.bd-era-yr{font:700 12px/1 var(--sans);letter-spacing:.1em;padding:3px 7px;background:#0c0e11;color:#faf9f6;border-radius:2px}
+.bd-era h2{margin:0;font:600 22px/1.2 var(--serif);letter-spacing:-.01em;text-transform:none;color:#0c0e11}
+.bd-src{margin:10px 0 0;padding-left:18px;font:400 13.5px/1.6 var(--sans);color:var(--ink-soft)}
+.bd-src li{margin:4px 0}
+.bd-muted{color:var(--ink-faint);font-style:italic}
+.bd-chk{display:inline-flex;align-items:center;gap:6px;font:600 13px/1.2 var(--sans);
+  color:#0c0e11;padding:0 10px;height:38px;border:1px solid var(--rule);background:#fff;cursor:pointer;user-select:none}
+.bd-chk input{accent-color:#1f5a8a;margin:0}
+body.board-page table.bs-tbl td a{color:#0c0e11;text-decoration:none;border-bottom:1px solid var(--rule)}
+body.board-page table.bs-tbl td a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  body.board-page{background:#131615;color:#ecefe9}
+  body.board-page a{color:#ecefe9}
+  body.board-page a:hover{color:#7eb6e6}
+  .bd-tabs a,.bd-tabs span,.bd-card,.bd-profile,.bd-stat,.bd-seat-chip,.bd-defs li,.bd-more summary,.bd-chk{
+    background:#1b201e;color:#ecefe9;border-color:#343d39}
+  .bd-profile.is-vacant{background:#171c1a}
+  .bd-photo.is-empty{background:#131615;border-color:#343d39}
+  .bd-phead h3,.bd-phead h3 a{color:#ecefe9}
+  .bd-pbio{color:#c9d0cc}
+  .bd-tabs .on{background:#faf9f6;border-color:#faf9f6;color:#0c0e11}
+  .bd-card,.bd-profile,.bd-seat-chip{border-top-color:#faf9f6}
+  .bd-branch-head{border-bottom-color:#faf9f6}
+  .bd-branch-head h2{color:#ecefe9}
+  .bd-branch-tag{background:#faf9f6;color:#0c0e11}
+  .bd-branch-tag.is-gc{background:#1f5a8a;color:#faf9f6}
+  .bd-card h3,.bd-stat-v,.bd-seat-chip .sc-h,.bd-seat-head h2,.bd-defs li b,.bd-era h2{color:#ecefe9}
+  .bd-prose p{color:#c9d0cc}
+  .bd-era-yr{background:#faf9f6;color:#0c0e11}
+  .bd-pill.is-dem{color:#7eb6e6;border-color:rgba(126,182,230,.35);background:rgba(31,90,138,.22)}
+  .bd-pill.is-rep{color:#f5b041;border-color:rgba(245,176,65,.35);background:rgba(217,119,6,.18)}
+  .bd-pill.is-ind,.bd-pill.is-tag{background:#232a27;color:#c9d0cc;border-color:#343d39}
+  .bd-pill.is-chair{background:#faf9f6;border-color:#faf9f6;color:#0c0e11}
+  body.board-page table.bs-tbl td a{color:#ecefe9;border-bottom-color:#343d39}
+  body.board-page table.bs-tbl td a:hover{color:#7eb6e6;border-bottom-color:#7eb6e6}
+}}
+@media(max-width:860px){
+  .bd-seat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-members-grid,.bd-gc-wrap{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .bd-halves,.bd-defs{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .bd-profile{grid-template-columns:84px minmax(0,1fr);gap:12px;padding:13px}
+  .bd-photo{width:84px;height:110px}
+}
+</style>
+</head>
+<body class="board-page">
+<header class="phero-sub">
+  <img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><a href="../workplaces/index.html">Workplaces</a><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a href="../unions/index.html">Unions</a><a href="../explainers/index.html">How it works</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bd-crumb"><a href="../explore.html">&larr; Explore the record</a></div>
+  
+<div class="bs-head">
+  <h1>Everyone who has served on the Board</h1>
+  <p class="lead">88 Board terms across 80 individuals since 27 August 1935, when the first three members were sworn in.</p>
+  <p class="bs-note">Sourced from the NLRB's member roster, with the President in office worked out from each start date.</p>
+</div>
+<nav class="bd-tabs" aria-label="Board section"><a href="index.html">Overview</a><a href="seats.html">Five seats<span class="bd-cnt">5</span></a><span class="on" aria-current="page">All members<span class="bd-cnt">88</span></span><a href="general-counsel.html">General Counsel<span class="bd-cnt">40</span></a><a href="history.html">History</a></nav>
+
+<div class="bd-stats">
+  <div class="bd-stat">
+    <div class="bd-stat-l">Total terms</div>
+    <div class="bd-stat-v">88</div>
+    <div class="bd-stat-s">80 distinct people</div>
+  </div>
+  <div class="bd-stat">
+    <div class="bd-stat-l">Democrats</div>
+    <div class="bd-stat-v is-dem">41</div>
+    <div class="bd-stat-s">recorded on Board list</div>
+  </div>
+  <div class="bd-stat">
+    <div class="bd-stat-l">Republicans</div>
+    <div class="bd-stat-v is-rep">46</div>
+    <div class="bd-stat-s">recorded on Board list</div>
+  </div>
+  <div class="bd-stat">
+    <div class="bd-stat-l">Independent</div>
+    <div class="bd-stat-v">1</div>
+    <div class="bd-stat-s">Don A. Zimmerman (1980)</div>
+  </div>
+</div>
+
+<div class="bs-footnote" style="margin-bottom:18px"><b>Shortest recorded terms:</b> John C. Truesdale (38 days, 24 January 1994 to 3 March 1994); John C. Miller (74 days, 23 December 1982 to 7 March 1983); John C. Truesdale (95 days, 23 October 1980 to 26 January 1981). Members appointed mid-cycle finish out the remaining time on a fixed seat.</div>
+
+<div data-bd-table>
+  <div class="bs-bar">
+    <input type="search" class="dx-find" data-bd-q placeholder="Filter by member or president..." aria-label="Filter members">
+    <select class="dx-sel" data-bd-party aria-label="Filter by party">
+      <option value="">All parties</option>
+      <option value="D">Democrat</option>
+      <option value="R">Republican</option>
+      <option value="I">Independent</option>
+    </select>
+    <label class="bd-chk"><input type="checkbox" data-bd-chair> Chairs only</label>
+  </div>
+  <div class="bs-meta"><span data-bd-count>Showing all 88 rows</span><span>Click any column header to sort</span></div>
+  <div class="bs-tbl-wrap">
+    <table class="bs-tbl">
+      <thead>
+        <tr>
+          <th class="sortable" data-type="text">Member <span class="ar">↕</span></th>
+          <th class="sortable" data-type="text">Party <span class="ar">↕</span></th>
+          <th class="sortable is-sort" data-type="date">From <span class="ar">↓</span></th>
+          <th class="sortable" data-type="date">To <span class="ar">↕</span></th>
+          <th class="sortable" data-type="text">President then in office <span class="ar">↕</span></th>
+          <th class="sortable" data-type="text">Served as chairman <span class="ar">↕</span></th>
+        </tr>
+      </thead>
+      <tbody><tr data-search="james r. macy donald j. trump republican " data-party="R" data-chair="0"><td data-sort="james r. macy"><a href="https://www.nlrb.gov/bio/james-r-macy">James R. Macy</a></td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2026-08-17">17 August 2026</td><td class="nw" data-sort="9999-12-31"><span class="bd-pill is-chair" style="margin-left:0">In office</span></td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="james r. murphy donald j. trump republican 27 mar 2026 to present" data-party="R" data-chair="1"><td data-sort="james r. murphy"><a href="https://www.nlrb.gov/bio/james-murphy">James R. Murphy</a></td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2026-01-07">7 January 2026</td><td class="nw" data-sort="9999-12-31"><span class="bd-pill is-chair" style="margin-left:0">In office</span></td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort="27 mar 2026 to present">27 Mar 2026 to Present</td></tr><tr data-search="scott a. mayer donald j. trump republican " data-party="R" data-chair="0"><td data-sort="scott a. mayer"><a href="https://www.nlrb.gov/bio/scott-mayer">Scott A. Mayer</a></td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2026-01-07">7 January 2026</td><td class="nw" data-sort="9999-12-31"><span class="bd-pill is-chair" style="margin-left:0">In office</span></td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="gwynne a. wilcox joseph r. biden jr. democrat 17 dec 2024 to 20 jan 2025" data-party="D" data-chair="1"><td data-sort="gwynne a. wilcox">Gwynne A. Wilcox</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2023-09-11">11 September 2023</td><td class="nw" data-sort="2025-01-28">28 January 2025</td><td data-sort="joseph r. biden jr.">Joseph R. Biden Jr.</td><td data-sort="17 dec 2024 to 20 jan 2025">17 Dec 2024 to 20 Jan 2025</td></tr><tr data-search="david m. prouty joseph r. biden jr. democrat " data-party="D" data-chair="0"><td data-sort="david m. prouty">David M. Prouty</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2021-09-22">22 September 2021</td><td class="nw" data-sort="9999-12-31"><span class="bd-pill is-chair" style="margin-left:0">In office</span></td><td data-sort="joseph r. biden jr.">Joseph R. Biden Jr.</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="gwynne a. wilcox joseph r. biden jr. democrat " data-party="D" data-chair="0"><td data-sort="gwynne a. wilcox">Gwynne A. Wilcox</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2021-08-04">4 August 2021</td><td class="nw" data-sort="2023-08-27">27 August 2023</td><td data-sort="joseph r. biden jr.">Joseph R. Biden Jr.</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="lauren mcferran donald j. trump democrat 20 jan 2021 to 16 dec 2024" data-party="D" data-chair="1"><td data-sort="lauren mcferran">Lauren McFerran</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2020-08-10">10 August 2020</td><td class="nw" data-sort="2024-12-16">16 December 2024</td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort="20 jan 2021 to 16 dec 2024">20 Jan 2021 to 16 Dec 2024</td></tr><tr data-search="john f. ring donald j. trump republican 16 apr 2018 to 20 jan 2021" data-party="R" data-chair="1"><td data-sort="john f. ring">John F. Ring</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2018-04-16">16 April 2018</td><td class="nw" data-sort="2022-12-16">16 December 2022</td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort="16 apr 2018 to 20 jan 2021">16 Apr 2018 to 20 Jan 2021</td></tr><tr data-search="william j. emanuel donald j. trump republican " data-party="R" data-chair="0"><td data-sort="william j. emanuel">William J. Emanuel</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2017-09-26">26 September 2017</td><td class="nw" data-sort="2021-08-27">27 August 2021</td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="marvin e. kaplan donald j. trump republican 21 dec 2017 to 15 apr 2018; 20 jan 2025 to 27 aug 2025" data-party="R" data-chair="1"><td data-sort="marvin e. kaplan"><a href="https://www.nlrb.gov/bio/marvin-e-kaplan">Marvin E. Kaplan</a></td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2017-08-10">10 August 2017</td><td class="nw" data-sort="2025-08-27">27 August 2025</td><td data-sort="donald j. trump">Donald J. Trump</td><td data-sort="21 dec 2017 to 15 apr 2018; 20 jan 2025 to 27 aug 2025">21 Dec 2017 to 15 Apr 2018; 20 Jan 2025 to 27 Aug 2025</td></tr><tr data-search="lauren mcferran barack obama democrat " data-party="D" data-chair="0"><td data-sort="lauren mcferran">Lauren McFerran</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2014-12-16">16 December 2014</td><td class="nw" data-sort="2019-12-16">16 December 2019</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="harry i. johnson, iii barack obama republican " data-party="R" data-chair="0"><td data-sort="harry i. johnson, iii">Harry I. Johnson, III</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2013-08-12">12 August 2013</td><td class="nw" data-sort="2015-08-27">27 August 2015</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="philip a. miscimarra barack obama republican 24 apr 2017 to 16 dec 2017" data-party="R" data-chair="1"><td data-sort="philip a. miscimarra">Philip A. Miscimarra</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2013-08-07">7 August 2013</td><td class="nw" data-sort="2017-12-16">16 December 2017</td><td data-sort="barack obama">Barack Obama</td><td data-sort="24 apr 2017 to 16 dec 2017">24 Apr 2017 to 16 Dec 2017</td></tr><tr data-search="kent y. hirozawa barack obama democrat " data-party="D" data-chair="0"><td data-sort="kent y. hirozawa">Kent Y. Hirozawa</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2013-08-05">5 August 2013</td><td class="nw" data-sort="2016-08-27">27 August 2016</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="nancy j. schiffer barack obama democrat " data-party="D" data-chair="0"><td data-sort="nancy j. schiffer">Nancy J. Schiffer</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2013-08-02">2 August 2013</td><td class="nw" data-sort="2014-12-15">15 December 2014</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="richard f. griffin, jr. barack obama democrat " data-party="D" data-chair="0"><td data-sort="richard f. griffin, jr.">Richard F. Griffin, Jr.</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2012-01-09">9 January 2012</td><td class="nw" data-sort="2013-08-02">2 August 2013</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="terence f. flynn barack obama republican " data-party="R" data-chair="0"><td data-sort="terence f. flynn">Terence F. Flynn</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2012-01-09">9 January 2012</td><td class="nw" data-sort="2012-07-24">24 July 2012</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="sharon block barack obama democrat " data-party="D" data-chair="0"><td data-sort="sharon block">Sharon Block</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2012-01-09">9 January 2012</td><td class="nw" data-sort="2013-08-02">2 August 2013</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="brian hayes barack obama republican " data-party="R" data-chair="0"><td data-sort="brian hayes">Brian Hayes</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2010-06-29">29 June 2010</td><td class="nw" data-sort="2012-12-16">16 December 2012</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="mark g. pearce barack obama democrat 28 aug 2011 to 22 jan 2017" data-party="D" data-chair="1"><td data-sort="mark g. pearce">Mark G. Pearce</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2010-04-07">7 April 2010</td><td class="nw" data-sort="2018-08-27">27 August 2018</td><td data-sort="barack obama">Barack Obama</td><td data-sort="28 aug 2011 to 22 jan 2017">28 Aug 2011 to 22 Jan 2017</td></tr><tr data-search="craig becker barack obama democrat " data-party="D" data-chair="0"><td data-sort="craig becker">Craig Becker</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2010-04-05">5 April 2010</td><td class="nw" data-sort="2012-01-03">3 January 2012</td><td data-sort="barack obama">Barack Obama</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="dennis p. walsh george w. bush democrat " data-party="D" data-chair="0"><td data-sort="dennis p. walsh">Dennis P. Walsh</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2006-01-17">17 January 2006</td><td class="nw" data-sort="2007-12-31">31 December 2007</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="peter n. kirsanow george w. bush republican " data-party="R" data-chair="0"><td data-sort="peter n. kirsanow">Peter N. Kirsanow</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2006-01-04">4 January 2006</td><td class="nw" data-sort="2007-12-31">31 December 2007</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="ronald e. meisburg george w. bush republican " data-party="R" data-chair="0"><td data-sort="ronald e. meisburg">Ronald E. Meisburg</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2004-01-12">12 January 2004</td><td class="nw" data-sort="2004-12-08">8 December 2004</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="peter c. schaumber george w. bush republican 19 mar 2008 to 19 jan 2009" data-party="R" data-chair="1"><td data-sort="peter c. schaumber">Peter C. Schaumber</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2002-12-17">17 December 2002</td><td class="nw" data-sort="2002-12-17"><span class="bd-muted">Not recorded</span></td><td data-sort="george w. bush">George W. Bush</td><td data-sort="19 mar 2008 to 19 jan 2009">19 Mar 2008 to 19 Jan 2009</td></tr><tr data-search="robert j. battista george w. bush republican 17 dec 2002 to 16 dec 2007" data-party="R" data-chair="1"><td data-sort="robert j. battista">Robert J. Battista</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2002-12-17">17 December 2002</td><td class="nw" data-sort="2007-12-16">16 December 2007</td><td data-sort="george w. bush">George W. Bush</td><td data-sort="17 dec 2002 to 16 dec 2007">17 Dec 2002 to 16 Dec 2007</td></tr><tr data-search="r. alexander acosta george w. bush republican " data-party="R" data-chair="0"><td data-sort="r. alexander acosta">R. Alexander Acosta</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2002-12-17">17 December 2002</td><td class="nw" data-sort="2003-08-21">21 August 2003</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="william b. cowen george w. bush republican " data-party="R" data-chair="0"><td data-sort="william b. cowen">William B. Cowen</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2002-01-22">22 January 2002</td><td class="nw" data-sort="2002-11-22">22 November 2002</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="michael j. bartlett george w. bush republican " data-party="R" data-chair="0"><td data-sort="michael j. bartlett">Michael J. Bartlett</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="2002-01-22">22 January 2002</td><td class="nw" data-sort="2002-11-22">22 November 2002</td><td data-sort="george w. bush">George W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="dennis p. walsh william j. clinton democrat " data-party="D" data-chair="0"><td data-sort="dennis p. walsh">Dennis P. Walsh</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="2000-12-30">30 December 2000</td><td class="nw" data-sort="2000-12-30"><span class="bd-muted">Not recorded</span></td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john c. truesdale william j. clinton democrat 4 dec 1998 to 14 may 2001" data-party="D" data-chair="1"><td data-sort="john c. truesdale">John C. Truesdale</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1998-12-04">4 December 1998</td><td class="nw" data-sort="2001-10-01">1 October 2001</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort="4 dec 1998 to 14 may 2001">4 Dec 1998 to 14 May 2001</td></tr><tr data-search="j. robert brame iii william j. clinton republican " data-party="R" data-chair="0"><td data-sort="j. robert brame iii">J. Robert Brame III</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1997-11-17">17 November 1997</td><td class="nw" data-sort="2000-08-27">27 August 2000</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="wilma b. liebman william j. clinton democrat 20 jan 2009 to 27 aug 2011" data-party="D" data-chair="1"><td data-sort="wilma b. liebman">Wilma B. Liebman</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1997-11-14">14 November 1997</td><td class="nw" data-sort="2011-08-27">27 August 2011</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort="20 jan 2009 to 27 aug 2011">20 Jan 2009 to 27 Aug 2011</td></tr><tr data-search="peter j. hurtgen william j. clinton republican 16 may 2001 to 1 aug 2002" data-party="R" data-chair="1"><td data-sort="peter j. hurtgen">Peter J. Hurtgen</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1997-11-14">14 November 1997</td><td class="nw" data-sort="1997-11-14"><span class="bd-muted">Not recorded</span></td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort="16 may 2001 to 1 aug 2002">16 May 2001 to 1 Aug 2002</td></tr><tr data-search="john e. higgins, jr. william j. clinton republican " data-party="R" data-chair="0"><td data-sort="john e. higgins, jr.">John E. Higgins, Jr.</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1996-09-03">3 September 1996</td><td class="nw" data-sort="1997-11-13">13 November 1997</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="sarah m. fox william j. clinton democrat " data-party="D" data-chair="0"><td data-sort="sarah m. fox">Sarah M. Fox</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1996-02-06">6 February 1996</td><td class="nw" data-sort="2000-12-15">15 December 2000</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john c. truesdale william j. clinton democrat " data-party="D" data-chair="0"><td data-sort="john c. truesdale">John C. Truesdale</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1994-12-23">23 December 1994</td><td class="nw" data-sort="1996-01-03">3 January 1996</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="charles i. cohen william j. clinton republican " data-party="R" data-chair="0"><td data-sort="charles i. cohen">Charles I. Cohen</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1994-03-18">18 March 1994</td><td class="nw" data-sort="1996-08-27">27 August 1996</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="margaret a. browning william j. clinton democrat " data-party="D" data-chair="0"><td data-sort="margaret a. browning">Margaret A. Browning</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1994-03-09">9 March 1994</td><td class="nw" data-sort="1997-02-28">28 February 1997</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="william b. gould iv william j. clinton democrat 7 mar 1994 to 27 aug 1998" data-party="D" data-chair="1"><td data-sort="william b. gould iv">William B. Gould IV</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1994-03-07">7 March 1994</td><td class="nw" data-sort="1998-08-27">27 August 1998</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort="7 mar 1994 to 27 aug 1998">7 Mar 1994 to 27 Aug 1998</td></tr><tr data-search="john c. truesdale william j. clinton democrat " data-party="D" data-chair="0"><td data-sort="john c. truesdale">John C. Truesdale</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1994-01-24">24 January 1994</td><td class="nw" data-sort="1994-03-03">3 March 1994</td><td data-sort="william j. clinton">William J. Clinton</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john n. raudabaugh george h.w. bush republican " data-party="R" data-chair="0"><td data-sort="john n. raudabaugh">John N. Raudabaugh</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1990-08-27">27 August 1990</td><td class="nw" data-sort="1993-11-26">26 November 1993</td><td data-sort="george h.w. bush">George H.W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="clifford r. oviatt george h.w. bush republican " data-party="R" data-chair="0"><td data-sort="clifford r. oviatt">Clifford R. Oviatt</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1989-12-14">14 December 1989</td><td class="nw" data-sort="1993-05-28">28 May 1993</td><td data-sort="george h.w. bush">George H.W. Bush</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="dennis m. devaney ronald reagan democrat " data-party="D" data-chair="0"><td data-sort="dennis m. devaney">Dennis M. Devaney</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1988-11-22">22 November 1988</td><td class="nw" data-sort="1994-12-16">16 December 1994</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john e. higgins, jr. ronald reagan republican " data-party="R" data-chair="0"><td data-sort="john e. higgins, jr.">John E. Higgins, Jr.</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1988-08-29">29 August 1988</td><td class="nw" data-sort="1989-11-22">22 November 1989</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="mary m. cracraft ronald reagan democrat " data-party="D" data-chair="0"><td data-sort="mary m. cracraft">Mary M. Cracraft</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1986-11-07">7 November 1986</td><td class="nw" data-sort="1991-08-27">27 August 1991</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="james m. stephens ronald reagan republican 17 dec 1987 to 6 mar 1994" data-party="R" data-chair="1"><td data-sort="james m. stephens">James M. Stephens</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1985-10-16">16 October 1985</td><td class="nw" data-sort="1995-08-27">27 August 1995</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort="17 dec 1987 to 6 mar 1994">17 Dec 1987 to 6 Mar 1994</td></tr><tr data-search="marshall b. babson ronald reagan democrat " data-party="D" data-chair="0"><td data-sort="marshall b. babson">Marshall B. Babson</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1985-07-01">1 July 1985</td><td class="nw" data-sort="1988-07-31">31 July 1988</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="wilford w. johansen ronald reagan republican " data-party="R" data-chair="0"><td data-sort="wilford w. johansen">Wilford W. Johansen</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1985-05-28">28 May 1985</td><td class="nw" data-sort="1989-06-15">15 June 1989</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="patricia diaz dennis ronald reagan democrat " data-party="D" data-chair="0"><td data-sort="patricia diaz dennis">Patricia Diaz Dennis</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1983-05-05">5 May 1983</td><td class="nw" data-sort="1986-06-24">24 June 1986</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="donald l. dotson ronald reagan republican 7 mar 1983 to 16 dec 1987" data-party="R" data-chair="1"><td data-sort="donald l. dotson">Donald L. Dotson</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1983-03-07">7 March 1983</td><td class="nw" data-sort="1987-12-16">16 December 1987</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort="7 mar 1983 to 16 dec 1987">7 Mar 1983 to 16 Dec 1987</td></tr><tr data-search="john c. miller ronald reagan republican 27 dec 1982 to 7 mar 1983" data-party="R" data-chair="1"><td data-sort="john c. miller">John C. Miller</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1982-12-23">23 December 1982</td><td class="nw" data-sort="1983-03-07">7 March 1983</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort="27 dec 1982 to 7 mar 1983">27 Dec 1982 to 7 Mar 1983</td></tr><tr data-search="john r. van de water ronald reagan republican 18 aug 1981 to 16 dec 1982" data-party="R" data-chair="1"><td data-sort="john r. van de water">John R. Van de Water</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1981-08-18">18 August 1981</td><td class="nw" data-sort="1982-12-16">16 December 1982</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort="18 aug 1981 to 16 dec 1982">18 Aug 1981 to 16 Dec 1982</td></tr><tr data-search="robert p. hunter ronald reagan republican " data-party="R" data-chair="0"><td data-sort="robert p. hunter">Robert P. Hunter</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1981-08-14">14 August 1981</td><td class="nw" data-sort="1985-08-27">27 August 1985</td><td data-sort="ronald reagan">Ronald Reagan</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john c. truesdale jimmy carter democrat " data-party="D" data-chair="0"><td data-sort="john c. truesdale">John C. Truesdale</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1980-10-23">23 October 1980</td><td class="nw" data-sort="1981-01-26">26 January 1981</td><td data-sort="jimmy carter">Jimmy Carter</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="don a. zimmerman jimmy carter independent " data-party="I" data-chair="0"><td data-sort="don a. zimmerman">Don A. Zimmerman</td><td data-sort="independent"><span class="bd-pill is-ind">Independent</span></td><td class="nw" data-sort="1980-09-17">17 September 1980</td><td class="nw" data-sort="1984-12-16">16 December 1984</td><td data-sort="jimmy carter">Jimmy Carter</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john c. truesdale jimmy carter democrat " data-party="D" data-chair="0"><td data-sort="john c. truesdale">John C. Truesdale</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1977-10-25">25 October 1977</td><td class="nw" data-sort="1980-08-27">27 August 1980</td><td data-sort="jimmy carter">Jimmy Carter</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="peter d. walther gerald r. ford republican " data-party="R" data-chair="0"><td data-sort="peter d. walther">Peter D. Walther</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1975-11-26">26 November 1975</td><td class="nw" data-sort="1977-08-31">31 August 1977</td><td data-sort="gerald r. ford">Gerald R. Ford</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="betty s. murphy gerald r. ford republican 18 feb 1975 to 13 apr 1977" data-party="R" data-chair="1"><td data-sort="betty s. murphy">Betty S. Murphy</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1975-02-18">18 February 1975</td><td class="nw" data-sort="1979-12-14">14 December 1979</td><td data-sort="gerald r. ford">Gerald R. Ford</td><td data-sort="18 feb 1975 to 13 apr 1977">18 Feb 1975 to 13 Apr 1977</td></tr><tr data-search="john a. penello richard m. nixon democrat " data-party="D" data-chair="0"><td data-sort="john a. penello">John A. Penello</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1972-02-22">22 February 1972</td><td class="nw" data-sort="1981-01-14">14 January 1981</td><td data-sort="richard m. nixon">Richard M. Nixon</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="ralph e. kennedy richard m. nixon republican " data-party="R" data-chair="0"><td data-sort="ralph e. kennedy">Ralph E. Kennedy</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1970-12-14">14 December 1970</td><td class="nw" data-sort="1975-07-31">31 July 1975</td><td data-sort="richard m. nixon">Richard M. Nixon</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="edward b. miller richard m. nixon republican 3 jun 1970 to 16 dec 1974" data-party="R" data-chair="1"><td data-sort="edward b. miller">Edward B. Miller</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1970-06-03">3 June 1970</td><td class="nw" data-sort="1974-12-16">16 December 1974</td><td data-sort="richard m. nixon">Richard M. Nixon</td><td data-sort="3 jun 1970 to 16 dec 1974">3 Jun 1970 to 16 Dec 1974</td></tr><tr data-search="sam zagoria lyndon b. johnson republican " data-party="R" data-chair="0"><td data-sort="sam zagoria">Sam Zagoria</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1965-04-20">20 April 1965</td><td class="nw" data-sort="1969-12-16">16 December 1969</td><td data-sort="lyndon b. johnson">Lyndon B. Johnson</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="howard jenkins, jr. john f. kennedy republican " data-party="R" data-chair="0"><td data-sort="howard jenkins, jr.">Howard Jenkins, Jr.</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1963-08-28">28 August 1963</td><td class="nw" data-sort="1983-08-27">27 August 1983</td><td data-sort="john f. kennedy">John F. Kennedy</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="gerald a. brown john f. kennedy democrat " data-party="D" data-chair="0"><td data-sort="gerald a. brown">Gerald A. Brown</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1961-04-14">14 April 1961</td><td class="nw" data-sort="1971-08-27">27 August 1971</td><td data-sort="john f. kennedy">John F. Kennedy</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="frank w. mcculloch john f. kennedy democrat 7 mar 1961 to 2 jun 1970" data-party="D" data-chair="1"><td data-sort="frank w. mcculloch">Frank W. McCulloch</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1961-03-07">7 March 1961</td><td class="nw" data-sort="1970-08-27">27 August 1970</td><td data-sort="john f. kennedy">John F. Kennedy</td><td data-sort="7 mar 1961 to 2 jun 1970">7 Mar 1961 to 2 Jun 1970</td></tr><tr data-search="arthur a. kimball dwight d. eisenhower republican " data-party="R" data-chair="0"><td data-sort="arthur a. kimball">Arthur A. Kimball</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1960-09-13">13 September 1960</td><td class="nw" data-sort="1961-03-06">6 March 1961</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john h. fanning dwight d. eisenhower democrat 19 feb 1974 to 19 feb 1975; 14 apr 1977 to 14 aug 1981" data-party="D" data-chair="1"><td data-sort="john h. fanning">John H. Fanning</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1957-12-20">20 December 1957</td><td class="nw" data-sort="1982-12-16">16 December 1982</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort="19 feb 1974 to 19 feb 1975; 14 apr 1977 to 14 aug 1981">19 Feb 1974 to 19 Feb 1975; 14 Apr 1977 to 14 Aug 1981</td></tr><tr data-search="joseph alton jenkins dwight d. eisenhower democrat " data-party="D" data-chair="0"><td data-sort="joseph alton jenkins">Joseph Alton Jenkins</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1957-03-28">28 March 1957</td><td class="nw" data-sort="1961-03-27">27 March 1961</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="stephen s. bean dwight d. eisenhower republican " data-party="R" data-chair="0"><td data-sort="stephen s. bean">Stephen S. Bean</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1955-12-01">1 December 1955</td><td class="nw" data-sort="1960-08-27">27 August 1960</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="boyd s. leedom dwight d. eisenhower republican 2 nov 1955 to 6 mar 1961" data-party="R" data-chair="1"><td data-sort="boyd s. leedom">Boyd S. Leedom</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1955-04-04">4 April 1955</td><td class="nw" data-sort="1964-12-16">16 December 1964</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort="2 nov 1955 to 6 mar 1961">2 Nov 1955 to 6 Mar 1961</td></tr><tr data-search="albert c. beeson dwight d. eisenhower republican " data-party="R" data-chair="0"><td data-sort="albert c. beeson">Albert C. Beeson</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1954-03-02">2 March 1954</td><td class="nw" data-sort="1954-12-16">16 December 1954</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="philip ray rodgers dwight d. eisenhower republican " data-party="R" data-chair="0"><td data-sort="philip ray rodgers">Philip Ray Rodgers</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1953-08-28">28 August 1953</td><td class="nw" data-sort="1963-08-27">27 August 1963</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="guy farmer dwight d. eisenhower republican 13 jul 1953 to 27 aug 1955" data-party="R" data-chair="1"><td data-sort="guy farmer">Guy Farmer</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1953-07-13">13 July 1953</td><td class="nw" data-sort="1955-08-27">27 August 1955</td><td data-sort="dwight d. eisenhower">Dwight D. Eisenhower</td><td data-sort="13 jul 1953 to 27 aug 1955">13 Jul 1953 to 27 Aug 1955</td></tr><tr data-search="ivar h. peterson harry s. truman republican " data-party="R" data-chair="0"><td data-sort="ivar h. peterson">Ivar H. Peterson</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1952-03-21">21 March 1952</td><td class="nw" data-sort="1956-08-27">27 August 1956</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="paul l. styles harry s. truman democrat " data-party="D" data-chair="0"><td data-sort="paul l. styles">Paul L. Styles</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1950-02-27">27 February 1950</td><td class="nw" data-sort="1953-08-31">31 August 1953</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="j. copeland gray harry s. truman republican " data-party="R" data-chair="0"><td data-sort="j. copeland gray">J. Copeland Gray</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1947-08-01">1 August 1947</td><td class="nw" data-sort="1949-12-16">16 December 1949</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="abe murdock harry s. truman democrat " data-party="D" data-chair="0"><td data-sort="abe murdock">Abe Murdock</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1947-08-01">1 August 1947</td><td class="nw" data-sort="1957-12-16">16 December 1957</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="james j. reynolds, jr. harry s. truman republican " data-party="R" data-chair="0"><td data-sort="james j. reynolds, jr.">James J. Reynolds, Jr.</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1946-08-28">28 August 1946</td><td class="nw" data-sort="1951-12-31">31 December 1951</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="paul m. herzog harry s. truman democrat 5 jul 1945 to 30 jun 1953" data-party="D" data-chair="1"><td data-sort="paul m. herzog">Paul M. Herzog</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1945-07-05">5 July 1945</td><td class="nw" data-sort="1953-06-30">30 June 1953</td><td data-sort="harry s. truman">Harry S. Truman</td><td data-sort="5 jul 1945 to 30 jun 1953">5 Jul 1945 to 30 Jun 1953</td></tr><tr data-search="john m. houston franklin d. roosevelt democrat " data-party="D" data-chair="0"><td data-sort="john m. houston">John M. Houston</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1943-03-15">15 March 1943</td><td class="nw" data-sort="1953-08-27">27 August 1953</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="gerard d. reilly franklin d. roosevelt republican " data-party="R" data-chair="0"><td data-sort="gerard d. reilly">Gerard D. Reilly</td><td data-sort="republican"><span class="bd-pill is-rep">Republican</span></td><td class="nw" data-sort="1941-10-11">11 October 1941</td><td class="nw" data-sort="1946-08-26">26 August 1946</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="harry a. millis franklin d. roosevelt democrat 26 nov 1940 to 4 jul 1945" data-party="D" data-chair="1"><td data-sort="harry a. millis">Harry A. Millis</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1940-11-26">26 November 1940</td><td class="nw" data-sort="1945-07-04">4 July 1945</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort="26 nov 1940 to 4 jul 1945">26 Nov 1940 to 4 Jul 1945</td></tr><tr data-search="william m. leiserson franklin d. roosevelt democrat " data-party="D" data-chair="0"><td data-sort="william m. leiserson">William M. Leiserson</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1939-06-01">1 June 1939</td><td class="nw" data-sort="1943-02-23">23 February 1943</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="donald wakefield smith franklin d. roosevelt democrat " data-party="D" data-chair="0"><td data-sort="donald wakefield smith">Donald Wakefield Smith</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1936-09-23">23 September 1936</td><td class="nw" data-sort="1939-05-31">31 May 1939</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="john m. carmody franklin d. roosevelt democrat " data-party="D" data-chair="0"><td data-sort="john m. carmody">John M. Carmody</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1935-08-27">27 August 1935</td><td class="nw" data-sort="1936-08-31">31 August 1936</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr><tr data-search="j. warren madden franklin d. roosevelt democrat 27 aug 1935 to 26 aug 1940" data-party="D" data-chair="1"><td data-sort="j. warren madden">J. Warren Madden</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1935-08-27">27 August 1935</td><td class="nw" data-sort="1940-08-26">26 August 1940</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort="27 aug 1935 to 26 aug 1940">27 Aug 1935 to 26 Aug 1940</td></tr><tr data-search="edwin s. smith franklin d. roosevelt democrat " data-party="D" data-chair="0"><td data-sort="edwin s. smith">Edwin S. Smith</td><td data-sort="democrat"><span class="bd-pill is-dem">Democrat</span></td><td class="nw" data-sort="1935-08-27">27 August 1935</td><td class="nw" data-sort="1941-08-27">27 August 1941</td><td data-sort="franklin d. roosevelt">Franklin D. Roosevelt</td><td data-sort=""><span class="bd-muted">-</span></td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="bs-footnote"><b>Methodology:</b> The Board's list records party, service dates, and chair stints, but not the appointing President. This site matches each start date against the U.S. House Historian's table. Duplicate rows for separate chair stints within a single term (Marvin E. Kaplan) are combined into one row. For 3 historical rows where the Board's own table leaves the end date blank, this table shows <i>Not recorded</i> rather than assuming the member is still serving.</div>
+
+  <footer class="site-footer">
+    <p class="sf-disc"><b>Not a government site.</b><br>Independent public-record index; nlrb.fyi is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>).</p>
+    <div class="sf-links"><a href="../sources.html#credits">Sources &amp; credits</a><span class="sf-sep">&middot;</span><a href="mailto:corrections@nlrb.fyi">corrections@nlrb.fyi</a></div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  document.querySelectorAll('[data-bd-table]').forEach(function(box){
+    var tbl=box.querySelector('table.bs-tbl');
+    if(!tbl)return;
+    var tbody=tbl.tBodies[0];
+    var rows=Array.prototype.slice.call(tbody.rows);
+    var qEl=box.querySelector('[data-bd-q]');
+    var pEl=box.querySelector('[data-bd-party]');
+    var cEl=box.querySelector('[data-bd-chair]');
+    var cntEl=box.querySelector('[data-bd-count]');
+    var sortCol=null,sortDir=-1;
+
+    function apply(){
+      var q=(qEl?qEl.value:'').trim().toLowerCase();
+      var p=pEl?pEl.value:'';
+      var chairOnly=cEl?cEl.checked:false;
+      var shown=0;
+      rows.forEach(function(r){
+        var ok=true;
+        if(q && r.dataset.search.indexOf(q)===-1)ok=false;
+        if(ok && p && r.dataset.party!==p)ok=false;
+        if(ok && chairOnly && r.dataset.chair!=='1')ok=false;
+        r.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      if(cntEl){
+        var total=rows.length;
+        cntEl.textContent=(shown===total)
+          ? ('Showing all '+total+' rows')
+          : ('Showing '+shown+' of '+total+' rows');
+      }
+    }
+
+    function sortBy(idx,type,th){
+      if(sortCol===idx){sortDir=-sortDir;}else{sortCol=idx;sortDir=(type==='date'?-1:1);}
+      rows.sort(function(a,b){
+        var av=a.cells[idx].dataset.sort||a.cells[idx].textContent.trim().toLowerCase();
+        var bv=b.cells[idx].dataset.sort||b.cells[idx].textContent.trim().toLowerCase();
+        if(av<bv)return -1*sortDir;
+        if(av>bv)return 1*sortDir;
+        return 0;
+      });
+      rows.forEach(function(r){tbody.appendChild(r);});
+      tbl.querySelectorAll('th.sortable').forEach(function(h){
+        h.classList.remove('is-sort');
+        var ar=h.querySelector('.ar');
+        if(ar)ar.textContent='↕';
+      });
+      th.classList.add('is-sort');
+      var ar=th.querySelector('.ar');
+      if(ar)ar.textContent=sortDir===1?'↑':'↓';
+      apply();
+    }
+
+    tbl.querySelectorAll('th.sortable').forEach(function(th){
+      th.addEventListener('click',function(){
+        sortBy(th.cellIndex,th.dataset.type||'text',th);
+      });
+    });
+    if(qEl)qEl.addEventListener('input',apply);
+    if(pEl)pEl.addEventListener('change',apply);
+    if(cEl)cEl.addEventListener('change',apply);
+    apply();
+  });
+})();
+</script>
+
+</body>
+</html>

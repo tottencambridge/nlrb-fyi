@@ -1,0 +1,67 @@
+{
+  "slug": "mgm-resorts",
+  "company": "MGM Resorts International",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 86,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 173,
+  "mapped_r_cases": 163,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      30
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      30
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      11
+    ],
+    [
+      "IATSE (Stage Employees)",
+      10
+    ],
+    [
+      "UBC (Carpenters)",
+      8
+    ],
+    [
+      "UAW",
+      7
+    ],
+    [
+      "IBEW",
+      5
+    ],
+    [
+      "URSO (Security Officers)",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 7,
+    "A_coord_snap": 12,
+    "B2_zip_match": 2,
+    "B_street_match": 4,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 135,
+    "E_unmapped_no_city": 10
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 79,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 6610
+}

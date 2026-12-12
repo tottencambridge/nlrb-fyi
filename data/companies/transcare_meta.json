@@ -1,0 +1,52 @@
+{
+  "slug": "transcare",
+  "company": "TransCare Corporation",
+  "unit_noun": "divisions",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 4,
+    "label": "Northeast states served (NY, PA, MD, and DE) prior to 2016 Chapter 7 bankruptcy",
+    "as_of": "2016-02-24",
+    "source": "U.S. Bankruptcy Court S.D.N.Y. (TransCare Corp.)",
+    "url": "https://www.nysb.uscourts.gov/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "ATU",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "LOCAL 500 INT'L ASSOCIATION OF EMT'S & PARAMEDICS",
+      1
+    ],
+    [
+      "Grandpa Bus Company",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 19,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1310
+}

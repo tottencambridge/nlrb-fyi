@@ -1,0 +1,39 @@
+{
+  "slug": "blackhawk-mining",
+  "company": "Blackhawk Mining",
+  "unit_noun": "complexes",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "United Mine Workers of America, Local Union No. 1702, AFL-CIO",
+      1
+    ],
+    [
+      "International Union, United Mine Workers of America, AFL-CIO",
+      1
+    ],
+    [
+      "United Mine Workers of America, Region II",
+      1
+    ],
+    [
+      "United Mine Workers of America International Union, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 653
+}

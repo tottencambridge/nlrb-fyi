@@ -1,0 +1,69 @@
+{
+  "slug": "cintas",
+  "company": "Cintas",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 496,
+    "label": "operational facilities and distribution centers (484 operational, 12 distribution)",
+    "as_of": "2026-05-31",
+    "source": "FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 560,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 146,
+  "mapped_r_cases": 132,
+  "unmapped_r_cases": 14,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      65
+    ],
+    [
+      "Workers United (SEIU)",
+      6
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "Laundry and Dry Cleaning International Union (LDC)",
+      2
+    ],
+    [
+      "Bakery, Laundry, Allied Sales Drivers and Warehousemen's Union, Local No. 289",
+      2
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      1
+    ],
+    [
+      "United Textile Workers of America (UTWA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 18,
+    "C2_campus_city_match": 11,
+    "C_unique_city_match": 46,
+    "D_city_centroid_fallback": 56,
+    "E_unmapped_no_city": 14,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 32,
+    "city_approx:voted_yes": 8,
+    "open:no_election": 510,
+    "open:voted_no_or_decert": 48,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 22103
+}

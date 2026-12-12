@@ -1,0 +1,68 @@
+{
+  "slug": "commonspirit",
+  "company": "CommonSpirit / Dignity Health",
+  "unit_noun": "care sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 417,
+  "historical_unlisted_pins": 12,
+  "total_r_cases": 269,
+  "mapped_r_cases": 266,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "SEIU",
+      131
+    ],
+    [
+      "National Nurses United",
+      14
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      9
+    ],
+    [
+      "IAMAW (Machinists)",
+      6
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "CWA",
+      4
+    ],
+    [
+      "Minnesota Nurses Association",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 18,
+    "A_coord_snap": 68,
+    "B_street_match": 9,
+    "C2_campus_city_match": 8,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 119,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 35
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 18,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 10,
+    "open:no_election": 343,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 70
+  },
+  "json_gzip_bytes": 18615
+}

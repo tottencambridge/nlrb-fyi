@@ -1,0 +1,44 @@
+{
+  "slug": "franz-family-bakeries",
+  "company": "Franz Family Bakeries",
+  "unit_noun": "bakeries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 84,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "BCTGM",
+      5
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Bakery, Confectionery, Tobacco Workers, and Grain Millers, Local 9",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 81,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3299
+}

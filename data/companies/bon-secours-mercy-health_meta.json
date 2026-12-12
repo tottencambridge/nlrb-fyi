@@ -1,0 +1,52 @@
+{
+  "slug": "bon-secours-mercy-health",
+  "company": "Bon Secours Mercy Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 273,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      7
+    ],
+    [
+      "UAW",
+      5
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "Ohio Patrolmen's Benevolent Association",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 6,
+    "D_city_centroid_fallback": 14,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 266,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 7668
+}

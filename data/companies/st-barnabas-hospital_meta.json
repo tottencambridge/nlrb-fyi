@@ -1,0 +1,59 @@
+{
+  "slug": "st-barnabas-hospital",
+  "company": "St. Barnabas Hospital (Bronx)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 22,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      2
+    ],
+    [
+      "1199 National Health & Human Service Employees Union, AFL-CIO",
+      2
+    ],
+    [
+      "Brotherhood of Security Personnel Office",
+      1
+    ],
+    [
+      "Local 971/550, National Security Officers Benevolent Association",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Special Patrolmen Benevolent Association, Local 1",
+      1
+    ],
+    [
+      "1199SEIU",
+      1
+    ],
+    [
+      "Levy Ratner, P.C.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 12,
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 3,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1029
+}

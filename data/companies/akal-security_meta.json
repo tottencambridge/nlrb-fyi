@@ -1,0 +1,69 @@
+{
+  "slug": "akal-security",
+  "company": "Akal Security",
+  "unit_noun": "courthouses",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 112,
+    "label": "federal courthouses protected across 12 states",
+    "as_of": "2016-09-07",
+    "source": "DOJ OIG Audit",
+    "url": "https://oig.justice.gov/archives/reports/2016/a1627.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 9,
+  "total_r_cases": 151,
+  "mapped_r_cases": 127,
+  "unmapped_r_cases": 24,
+  "union_breakdown": [
+    [
+      "USCSO (Court Security)",
+      16
+    ],
+    [
+      "UGSOA (Government Security)",
+      10
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      7
+    ],
+    [
+      "Local Independent Union",
+      6
+    ],
+    [
+      "IGUA (Guards Union)",
+      2
+    ],
+    [
+      "Court Security Officers Union-Central District of California a/k/a Court Security Officers Union-LA",
+      2
+    ],
+    [
+      "United Correctional Officers Federation Inc.",
+      2
+    ],
+    [
+      "Federation of Police-Security and Correction Officers",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 111,
+    "E_unmapped_no_city": 24
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 32,
+    "city_approx:voted_yes": 32,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 5284
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "iheartmedia",
+  "company": "iHeartMedia",
+  "unit_noun": "stations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 860,
+    "approx": true,
+    "label": "US broadcast radio stations across approximately 160 markets",
+    "as_of": "2025",
+    "source": "iHeartMedia, Inc. SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001400891"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 186,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SAG-AFTRA",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "open:no_election": 184,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 6751
+}

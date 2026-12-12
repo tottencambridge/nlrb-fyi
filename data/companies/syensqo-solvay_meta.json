@@ -1,0 +1,50 @@
+{
+  "slug": "syensqo-solvay",
+  "company": "Syensqo / Solvay (Cytec Industrial Materials)",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 118,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      7
+    ],
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "Brotherhood of Maintenance of Way Employes (BMWE)",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "International Chemical Workers Union (ICW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 7,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 114,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 4310
+}

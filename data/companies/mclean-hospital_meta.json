@@ -1,0 +1,51 @@
+{
+  "slug": "mclean-hospital",
+  "company": "McLean Hospital",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      7
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "American Nurses' Association (ANA)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "UNITED FERNSIDE WORKERS",
+      1
+    ],
+    [
+      "American Federation of State, County, and Municipal Employees, AFL-CIO Council 93",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 7,
+    "D_city_centroid_fallback": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 3,
+    "open:pending": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 799
+}

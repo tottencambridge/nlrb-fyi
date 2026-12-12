@@ -1,0 +1,28 @@
+{
+  "slug": "kaman",
+  "company": "Kaman Corporation",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 7
+  },
+  "json_gzip_bytes": 543
+}

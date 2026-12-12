@@ -1,0 +1,61 @@
+{
+  "slug": "lafarge-amrize",
+  "company": "Lafarge North America (Amrize)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 141,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 82,
+  "mapped_r_cases": 70,
+  "unmapped_r_cases": 12,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      19
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "Boilermakers",
+      3
+    ],
+    [
+      "General Drivers, Warehousemen and Helpers, Local 745",
+      2
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "United Mine Workers of America (UMWA)",
+      1
+    ],
+    [
+      "USWA, AFL-CIO, District 7, Sub-District 3",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 21,
+    "D_city_centroid_fallback": 47,
+    "E_unmapped_no_city": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 24,
+    "city_approx:voted_yes": 11,
+    "open:no_election": 126,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 7636
+}

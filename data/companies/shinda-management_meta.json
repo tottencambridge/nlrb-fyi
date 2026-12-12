@@ -1,0 +1,32 @@
+{
+  "slug": "shinda-management",
+  "company": "Shinda Management Corporation",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local 1032 League of International Federated Employees",
+      3
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 406
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "henry-ford-health",
+  "company": "Henry Ford Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "Michigan Association of Police (MAP)",
+      4
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 10,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 44,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 2072
+}

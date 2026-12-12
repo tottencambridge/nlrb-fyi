@@ -1,0 +1,43 @@
+{
+  "slug": "lindt-sprungli",
+  "company": "Lindt & Sprungli (Russell Stover / Ghirardelli)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 102,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      3
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      2
+    ],
+    [
+      "BAKERY, CONFECTIONERY & TOBACCO WORKERS UNION LOCAL 125",
+      1
+    ],
+    [
+      "BCTGM",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 101,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4213
+}

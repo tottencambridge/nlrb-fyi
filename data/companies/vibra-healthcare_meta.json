@@ -1,0 +1,31 @@
+{
+  "slug": "vibra-healthcare",
+  "company": "Vibra Healthcare",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 55,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      11
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 53,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 2582
+}

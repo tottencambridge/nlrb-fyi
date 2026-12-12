@@ -1,0 +1,40 @@
+{
+  "slug": "bfs-group",
+  "company": "BFS Group (Builders FirstSource)",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 715,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 35,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UBC (Carpenters)",
+      8
+    ],
+    [
+      "Teamsters",
+      7
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 4,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 14,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 691,
+    "open:voted_no_or_decert": 21,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 23854
+}

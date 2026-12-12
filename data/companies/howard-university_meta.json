@@ -1,0 +1,52 @@
+{
+  "slug": "howard-university",
+  "company": "Howard University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 49,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 25,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      4
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "National Association of Broadcast Employees & Technicians (NABET)",
+      1
+    ],
+    [
+      "Metropolitan Campus Police Officers Union (MCPOU)",
+      1
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ],
+    [
+      "National Nurses United",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 21,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 49
+  },
+  "json_gzip_bytes": 1820
+}

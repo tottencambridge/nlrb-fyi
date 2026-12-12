@@ -1,0 +1,51 @@
+{
+  "slug": "fiore-industries",
+  "company": "Fiore Industries",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Mather and Fort Irwin, California engineering and security contractor",
+    "as_of": "2026-09-01",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/20-CA-318776"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ],
+    [
+      "IAFF (Fire Fighters)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 637
+}

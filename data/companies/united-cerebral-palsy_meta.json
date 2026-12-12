@@ -1,0 +1,60 @@
+{
+  "slug": "united-cerebral-palsy",
+  "company": "United Cerebral Palsy",
+  "unit_noun": "affiliates",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 133,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 22,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "AFT (Teachers)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Local #2, United Federation of Teachers",
+      1
+    ],
+    [
+      "United Federation of Teacher Local 2",
+      1
+    ],
+    [
+      "UNITED FEDERATION OF TEACHERS, LOCAL 2",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 15,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 131,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 5457
+}

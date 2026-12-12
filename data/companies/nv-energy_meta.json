@@ -1,0 +1,36 @@
+{
+  "slug": "nv-energy",
+  "company": "NV Energy (Sierra Pacific Power)",
+  "unit_noun": "generating stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      19
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "D_city_centroid_fallback": 15,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 9,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1023
+}

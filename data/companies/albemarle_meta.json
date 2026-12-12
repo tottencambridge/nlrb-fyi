@@ -1,0 +1,28 @@
+{
+  "slug": "albemarle",
+  "company": "Albemarle Corporation",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 7,
+    "label": "US lithium and specialty chemical production sites plus Charlotte, NC headquarters",
+    "as_of": "2025-12-31",
+    "source": "Albemarle Corporation Form 10-K (SEC)",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000915913"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 294,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "open:no_election": 293,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 6595
+}

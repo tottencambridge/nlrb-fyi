@@ -1,0 +1,64 @@
+{
+  "slug": "goodwill",
+  "company": "Goodwill Industries",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7022,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 50,
+  "mapped_r_cases": 49,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      2
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "B_street_match": 6,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 31,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 11,
+    "open:no_election": 7009,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 208500
+}

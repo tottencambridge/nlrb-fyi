@@ -1,0 +1,53 @@
+{
+  "slug": "dow-union-carbide",
+  "company": "Dow Inc. (Dow Chemical / Union Carbide)",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 74,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ],
+    [
+      "Glass, Molders, Pottery, Plastics & Allied Workers, Local 197",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 74
+  },
+  "json_gzip_bytes": 3098
+}

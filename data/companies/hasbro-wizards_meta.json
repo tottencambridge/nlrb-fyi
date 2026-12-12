@@ -1,0 +1,38 @@
+{
+  "slug": "hasbro-wizards",
+  "company": "Hasbro / Wizards of the Coast",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "North American offices and studios (Renton, WA; Pawtucket/Boston; Montreal)",
+    "as_of": "2025-12-28",
+    "source": "Hasbro, Inc. FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000011/0000046080-26-000011-index.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 73,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Wizards of the Coast LLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 73
+  },
+  "json_gzip_bytes": 2533
+}

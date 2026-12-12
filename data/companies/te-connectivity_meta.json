@@ -1,0 +1,28 @@
+{
+  "slug": "te-connectivity",
+  "company": "TE Connectivity (Tyco Electronics)",
+  "unit_noun": "countries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 82,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 81,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2909
+}

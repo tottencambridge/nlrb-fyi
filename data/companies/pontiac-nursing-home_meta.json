@@ -1,0 +1,33 @@
+{
+  "slug": "pontiac-nursing-home",
+  "company": "Pontiac Nursing Home",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "80-bed skilled nursing facility in Oswego, NY",
+    "as_of": "2026-10-28",
+    "source": "Medicare Care Compare",
+    "url": "https://www.medicare.gov/care-compare/details/nursing-home/335590?city=Oswego&state=NY"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 351
+}

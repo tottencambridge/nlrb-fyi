@@ -1,0 +1,66 @@
+{
+  "slug": "johnson-controls",
+  "company": "Johnson Controls",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 237,
+  "historical_unlisted_pins": 13,
+  "total_r_cases": 149,
+  "mapped_r_cases": 127,
+  "unmapped_r_cases": 22,
+  "union_breakdown": [
+    [
+      "UA (Plumbers & Pipefitters)",
+      26
+    ],
+    [
+      "UAW",
+      13
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      13
+    ],
+    [
+      "IBEW",
+      8
+    ],
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "TWU (Transport Workers)",
+      6
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "International Brotherhood of Firemen and Oilers (IBFO)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 14,
+    "A_coord_snap": 5,
+    "C_unique_city_match": 28,
+    "D_city_centroid_fallback": 79,
+    "E_unmapped_no_city": 22,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 31,
+    "city_approx:voted_yes": 23,
+    "closed_or_unlisted:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_yes": 5,
+    "open:no_election": 213,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 12,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 13798
+}

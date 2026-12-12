@@ -1,0 +1,56 @@
+{
+  "slug": "petro-home-services",
+  "company": "Petro Home Services (Star Group)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 123,
+    "label": "principal operating locations (42) and depots (81) across 12 states and DC",
+    "as_of": "2025-09-30",
+    "source": "Star Group FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/sgu-20250930.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 32,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      3
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      2
+    ],
+    [
+      "SHEET METAL WORKERS INTERNATIONAL ASSOCIATION LOCAL UNION 19, AFL-CIO",
+      1
+    ],
+    [
+      "INTERNATIONAL UNION OF ELECTRICAL RADIO AND MACHINE WORKERS LOCAL 463",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 2,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 21
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 36,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 2791
+}

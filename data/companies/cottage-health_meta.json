@@ -1,0 +1,22 @@
+{
+  "slug": "cottage-health",
+  "company": "Cottage Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 30
+  },
+  "json_gzip_bytes": 1105
+}

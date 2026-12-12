@@ -1,0 +1,58 @@
+{
+  "slug": "six-flags",
+  "company": "Six Flags Entertainment",
+  "unit_noun": "parks",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 126,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 18,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 1,
+    "C2_campus_city_match": 3,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 4,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 124,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3892
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "compass-coffee",
+  "company": "Compass Coffee",
+  "unit_noun": "cafes",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Workers United (SEIU)",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 17,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 909
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "aps",
+  "company": "Arizona Public Service (APS)",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 314,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      4
+    ],
+    [
+      "UWUA (Utility Workers)",
+      3
+    ],
+    [
+      "United Security Professionals of America, International Union (USPA) and its Local #08",
+      2
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "UNITED SECURITY PROFESSIONALS OF AMERICA, INTERNATIONAL UNION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 16,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 314
+  },
+  "json_gzip_bytes": 11111
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "kaiser-aluminum",
+  "company": "Kaiser Aluminum",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "approx": true,
+    "label": "major US rolling and extrusion plants (3+)",
+    "as_of": "2024-12-31",
+    "source": "FY2024 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/811596/000095017025024313/kalu-20241231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 736
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "alliance-entertainment",
+  "company": "Alliance Entertainment",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "primary US executive and automated distribution facilities in Plantation FL and Shepherdsville KY",
+    "as_of": "2025",
+    "source": "Alliance Entertainment Holding Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001823584"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Workers United (SEIU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 459
+}

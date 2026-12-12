@@ -1,0 +1,43 @@
+{
+  "slug": "global-partners",
+  "company": "Global Partners (Global GP)",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 54,
+    "label": "liquid energy terminals from Maine to Florida and US Gulf States",
+    "as_of": "2026-11-06",
+    "source": "Global Partners Q3 2026 Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1323468/000110465926123608/tm2629013d1_ex99-1.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "LOCAL 419 PETROLEUM TRADES EMPLOYEES UNION AN AFFILIATE OF THE ATLANTIC INDEPENDENT UNION A/W LOCAL",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3,
+    "open:no_election": 29,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1647
+}

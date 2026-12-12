@@ -1,0 +1,51 @@
+{
+  "slug": "chugach",
+  "company": "Chugach Government Solutions",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 64,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 36,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      9
+    ],
+    [
+      "IBEW",
+      8
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Metal Trades Council, AFL-CIO",
+      1
+    ],
+    [
+      "SMART (Sheet Metal)",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 32,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 63,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2965
+}

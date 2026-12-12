@@ -1,0 +1,35 @@
+{
+  "slug": "summit-academy-management",
+  "company": "Summit Academy Management",
+  "unit_noun": "schools",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "AFT (Teachers)",
+      2
+    ],
+    [
+      "SUMMIT ACADEMY YOUNGSTOWN EDUCATION ASSOCIATION A/W OHIO EDUCATION ASSOCIATION/NATIONAL EDUCATION ASSOCIATION",
+      1
+    ],
+    [
+      "Summit Academy Youngstown Education Association a/w Ohio Education Association/National Education Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3
+  },
+  "json_gzip_bytes": 484
+}

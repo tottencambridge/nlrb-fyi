@@ -1,0 +1,61 @@
+{
+  "slug": "greif",
+  "company": "Greif",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 117,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      2
+    ],
+    [
+      "Graphic Communications International Union (GCIU)",
+      1
+    ],
+    [
+      "United Garment Workers of America (UGW)",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial, Chemcial and Energy (PACE) International Union, AFL-CIO/ CLC",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Printing Packaging & Production Workers Union of North America, Local 527M",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 8,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 107,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 5256
+}

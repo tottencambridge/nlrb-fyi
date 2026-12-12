@@ -1,0 +1,75 @@
+{
+  "slug": "starbucks",
+  "company": "Starbucks",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 9974,
+    "label": "US company-operated stores",
+    "as_of": "2026-09-27",
+    "source": "FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 19892,
+  "historical_unlisted_pins": 71,
+  "total_r_cases": 1120,
+  "mapped_r_cases": 1120,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Workers United (SEIU)",
+      930
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Chicago Midwest Regional Joint Board",
+      2
+    ],
+    [
+      "Central and Rock Partners Union",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Starbucks Corporation",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 74,
+    "A_coord_snap": 792,
+    "B2_zip_match": 4,
+    "B_street_match": 27,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 22,
+    "D_city_centroid_fallback": 188,
+    "M1_multi_street_match": 8
+  },
+  "pin_states": {
+    "city_approx:pending": 18,
+    "city_approx:voted_no_or_decert": 74,
+    "city_approx:voted_yes": 44,
+    "closed_or_unlisted:voted_no_or_decert": 14,
+    "closed_or_unlisted:voted_yes": 57,
+    "open:no_election": 19117,
+    "open:pending": 17,
+    "open:voted_no_or_decert": 155,
+    "open:voted_yes": 603
+  },
+  "json_gzip_bytes": 611167
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "trees-llc",
+  "company": "Trees, LLC",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IBEW",
+      3
+    ],
+    [
+      "Elec. Wkrs, Local 1245",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 447
+}

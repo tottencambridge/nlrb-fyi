@@ -1,0 +1,50 @@
+{
+  "slug": "graphic-packaging",
+  "company": "Graphic Packaging International",
+  "unit_noun": "US mills",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 83,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical and Energy Workers, P.A.C.E., AFL-CIO",
+      1
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN AND HELPERS LOCAL UNION NO. 89",
+      1
+    ],
+    [
+      "Local One-L Amalgamated Lithographers of America, PPPWU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 77,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3609
+}

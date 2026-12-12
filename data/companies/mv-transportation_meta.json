@@ -1,0 +1,65 @@
+{
+  "slug": "mv-transportation",
+  "company": "MV Transportation",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 72,
+  "historical_unlisted_pins": 37,
+  "total_r_cases": 254,
+  "mapped_r_cases": 241,
+  "unmapped_r_cases": 13,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      79
+    ],
+    [
+      "ATU",
+      46
+    ],
+    [
+      "IAMAW (Machinists)",
+      7
+    ],
+    [
+      "United Transportation Union",
+      4
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "WHOLESALE DELIVERY DRIVERS, GENERAL TRUCK DRIVERS, CHAUFFEURS, WAREHOUSE, SALES, INDUSTRIAL AND ALLI",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 46,
+    "A_coord_snap": 32,
+    "B_street_match": 9,
+    "C_unique_city_match": 70,
+    "D_city_centroid_fallback": 84,
+    "E_unmapped_no_city": 13
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 26,
+    "city_approx:voted_yes": 28,
+    "closed_or_unlisted:voted_no_or_decert": 7,
+    "closed_or_unlisted:voted_yes": 30,
+    "open:no_election": 31,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 28
+  },
+  "json_gzip_bytes": 9983
+}

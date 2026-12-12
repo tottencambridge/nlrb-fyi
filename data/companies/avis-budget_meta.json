@@ -1,0 +1,65 @@
+{
+  "slug": "avis-budget",
+  "company": "Avis Budget Group (AB Car Rental)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3900,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 279,
+  "mapped_r_cases": 256,
+  "unmapped_r_cases": 23,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      153
+    ],
+    [
+      "IAMAW (Machinists)",
+      15
+    ],
+    [
+      "CWA",
+      7
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      2
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 22,
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 15,
+    "D_city_centroid_fallback": 212,
+    "E_unmapped_no_city": 23
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 38,
+    "city_approx:voted_yes": 36,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 3870,
+    "open:voted_no_or_decert": 16,
+    "open:voted_yes": 14
+  },
+  "json_gzip_bytes": 127152
+}

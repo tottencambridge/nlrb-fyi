@@ -1,0 +1,23 @@
+{
+  "slug": "central-state-community",
+  "company": "Central State Community Services",
+  "unit_noun": "counties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 544
+}

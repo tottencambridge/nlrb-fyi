@@ -1,0 +1,41 @@
+{
+  "slug": "fox-television-stations",
+  "company": "Fox Television Stations",
+  "unit_noun": "stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CWA",
+      7
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "National Association of Broadcast Employees & Technicians (NABET)",
+      1
+    ],
+    [
+      "LOCAL 819, TELEVISION BROADCAST STUDIO EMPLOYEES",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 1007
+}

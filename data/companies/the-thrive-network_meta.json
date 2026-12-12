@@ -1,0 +1,37 @@
+{
+  "slug": "the-thrive-network",
+  "company": "The Thrive Network (EDCSPIN)",
+  "unit_noun": "programs",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "United Construction Trades & Industrial Employees Union Local 621 UCTIE",
+      1
+    ],
+    [
+      "Local 621 (United Construction Trades & Industrial Employees Union)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 503
+}

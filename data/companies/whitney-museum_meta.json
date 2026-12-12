@@ -1,0 +1,50 @@
+{
+  "slug": "whitney-museum",
+  "company": "Whitney Museum of American Art",
+  "unit_noun": "museums",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "WHITNEY MUSEUM SECURITY OFFICERS BENEVOLENT ASSOCIATION",
+      1
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ],
+    [
+      "LEOSU (Law Enforcement Security)",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Local One Security Officers Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 1,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 4,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 676
+}

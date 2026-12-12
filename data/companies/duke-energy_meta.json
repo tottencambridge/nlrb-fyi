@@ -1,0 +1,31 @@
+{
+  "slug": "duke-energy",
+  "company": "Duke Energy",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 210,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "open:no_election": 206,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 6860
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "knight-protective",
+  "company": "Knight Protective Service",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "federal and commercial security contractor in the Washington, D.C. region",
+    "as_of": "2019-09-12",
+    "source": "U.S. ICE FOIA Library",
+    "url": "https://www.ice.gov/foia/knight-protective-service-inc-and-national-association-special-police-and-security-officers-0"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 49,
+  "mapped_r_cases": 37,
+  "unmapped_r_cases": 12,
+  "union_breakdown": [
+    [
+      "NASPSO (Special Police & Security)",
+      6
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      5
+    ],
+    [
+      "UGSOA (Government Security)",
+      3
+    ],
+    [
+      "National Union of Protective Services Associations",
+      1
+    ],
+    [
+      "National Association of Special Police & Security Officers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 33,
+    "E_unmapped_no_city": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 1751
+}

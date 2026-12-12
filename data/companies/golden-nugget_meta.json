@@ -1,0 +1,42 @@
+{
+  "slug": "golden-nugget",
+  "company": "Golden Nugget (Landry's)",
+  "unit_noun": "casinos",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 73,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "UNITE HERE",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 10,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 72,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2952
+}

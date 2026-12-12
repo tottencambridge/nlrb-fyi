@@ -1,0 +1,50 @@
+{
+  "slug": "prospect-airport-services",
+  "company": "Prospect Airport Services",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "UNITED CONSTRUCTION TRADES AND INDUSTRIAL EMPLOYEES UNION LOCAL 621",
+      1
+    ],
+    [
+      "Local 621 UCTIE Union a/w United Construction Trades & Industrial Employees",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1048
+}

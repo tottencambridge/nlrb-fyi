@@ -1,0 +1,29 @@
+{
+  "slug": "lear-corp",
+  "company": "Lear Corporation",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "global automotive supplier operating segments (Seating and E-Systems) with plants worldwide",
+    "as_of": "2025",
+    "source": "Lear Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000842162"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 28,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 26,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 1286
+}

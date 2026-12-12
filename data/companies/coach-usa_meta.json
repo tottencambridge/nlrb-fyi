@@ -1,0 +1,61 @@
+{
+  "slug": "coach-usa",
+  "company": "Coach USA",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 35,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 45,
+  "mapped_r_cases": 40,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      19
+    ],
+    [
+      "TWU (Transport Workers)",
+      8
+    ],
+    [
+      "ATU",
+      4
+    ],
+    [
+      "SMART (Sheet Metal)",
+      2
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      1
+    ],
+    [
+      "United Transportation Union, Local 1589",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "United Service Workers of America, Local 955, TCU, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 25,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 12,
+    "open:no_election": 29,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 3160
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "promedica-manorcare",
+  "company": "ProMedica Senior Care / ManorCare",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 207,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 36,
+  "mapped_r_cases": 36,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      8
+    ],
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "LIUNA (Laborers)",
+      4
+    ],
+    [
+      "NUHHCE (District 1199)",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "1199SEIU",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 1,
+    "B_street_match": 9,
+    "C_unique_city_match": 12,
+    "D_city_centroid_fallback": 13
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 3,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 199,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 7811
+}

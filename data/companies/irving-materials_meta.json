@@ -1,0 +1,58 @@
+{
+  "slug": "irving-materials",
+  "company": "Irving Materials (IMI)",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 297,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 51,
+  "mapped_r_cases": 46,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      25
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN & HELPERS, LOCAL UNION NO. 89",
+      1
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN & HELPERS LOCAL 89",
+      1
+    ],
+    [
+      "COAL, ICE, BUILDING MATERIAL, SUPPLY DRIVERS, RIGGERS, HEAVY HAULERS, WAREHOUSEMEN AND HELPERS LOCAL UNION NO. 716",
+      1
+    ],
+    [
+      "General Drivers, Warehousemen and Helpers Local Union No. 89",
+      1
+    ],
+    [
+      "General Drivers, Warehousemen & Helpers Local Union No. 89",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 6,
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 12,
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 5,
+    "M1_multi_street_match": 8,
+    "M2_multi_city_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 262,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 23
+  },
+  "json_gzip_bytes": 10625
+}

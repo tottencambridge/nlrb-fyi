@@ -1,0 +1,42 @@
+{
+  "slug": "alta-equipment",
+  "company": "Alta Equipment Group",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 66,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 20,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      8
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 4,
+    "M1_multi_street_match": 5,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 44,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 13
+  },
+  "json_gzip_bytes": 3006
+}

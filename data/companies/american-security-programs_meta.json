@@ -1,0 +1,61 @@
+{
+  "slug": "american-security-programs",
+  "company": "American Security Programs",
+  "unit_noun": "agencies",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 83,
+  "mapped_r_cases": 81,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "URSO (Security Officers)",
+      11
+    ],
+    [
+      "NLJSP (Justice & Security)",
+      11
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      5
+    ],
+    [
+      "UGSOA (Government Security)",
+      5
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      4
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      3
+    ],
+    [
+      "National Association of Special Police & Security Officers",
+      3
+    ],
+    [
+      "Union of Patriots Plaza",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "B2_zip_match": 1,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 71,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 11,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2546
+}

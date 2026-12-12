@@ -1,0 +1,34 @@
+{
+  "slug": "el-paso-electric",
+  "company": "El Paso Electric Company",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "regulated electric utility serving west Texas and southern New Mexico",
+    "as_of": "2020-01-01",
+    "source": "El Paso Electric Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/31978/000003197820000006/a201910-k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IBEW",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 10
+  },
+  "json_gzip_bytes": 773
+}

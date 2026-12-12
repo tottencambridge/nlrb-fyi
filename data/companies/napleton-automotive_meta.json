@@ -1,0 +1,23 @@
+{
+  "slug": "napleton-automotive",
+  "company": "Napleton Automotive Group",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 94,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 92,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 2755
+}

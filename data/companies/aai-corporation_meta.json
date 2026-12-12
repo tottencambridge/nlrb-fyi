@@ -1,0 +1,29 @@
+{
+  "slug": "aai-corporation",
+  "company": "AAI Corporation (Textron Systems)",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 8
+  },
+  "json_gzip_bytes": 750
+}

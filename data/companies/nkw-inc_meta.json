@@ -1,0 +1,28 @@
+{
+  "slug": "nkw-inc",
+  "company": "NKW, Inc.",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Mesa, Arizona drywall and finishing contractor",
+    "as_of": "2008-08-15",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/28-RD-000980"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 6
+  },
+  "pin_states": {
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 622
+}

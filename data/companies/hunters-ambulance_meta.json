@@ -1,0 +1,32 @@
+{
+  "slug": "hunters-ambulance",
+  "company": "Hunter's Ambulance Service (Hartford HealthCare)",
+  "unit_noun": "bases",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "NAGE / IAEP",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5,
+    "M2_multi_city_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 480
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "vail-resorts",
+  "company": "Vail Resorts",
+  "unit_noun": "resorts",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CWA",
+      8
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 19,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 1243
+}

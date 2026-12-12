@@ -1,0 +1,21 @@
+{
+  "slug": "konica-minolta",
+  "company": "Konica Minolta Business Solutions",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 191,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 1,
+  "mapped_r_cases": 0,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [],
+  "match_tiers": {
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:no_election": 191
+  },
+  "json_gzip_bytes": 7145
+}

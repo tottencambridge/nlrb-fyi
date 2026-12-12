@@ -1,0 +1,64 @@
+{
+  "slug": "caesars-entertainment",
+  "company": "Caesars Entertainment (Paris Las Vegas)",
+  "unit_noun": "resorts",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 151,
+  "mapped_r_cases": 142,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "UAW",
+      15
+    ],
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      11
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      9
+    ],
+    [
+      "IATSE (Stage Employees)",
+      4
+    ],
+    [
+      "IUPAT (Painters)",
+      3
+    ],
+    [
+      "H.E.R.E., Local 54",
+      2
+    ],
+    [
+      "TWU (Transport Workers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 138,
+    "E_unmapped_no_city": 9,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 9,
+    "open:voted_no_or_decert": 5
+  },
+  "json_gzip_bytes": 4001
+}

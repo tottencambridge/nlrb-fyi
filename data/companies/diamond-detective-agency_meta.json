@@ -1,0 +1,35 @@
+{
+  "slug": "diamond-detective-agency",
+  "company": "Diamond Detective Agency",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "United Government Services Officers of America, Local 242",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 563
+}

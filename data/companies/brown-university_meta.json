@@ -1,0 +1,52 @@
+{
+  "slug": "brown-university",
+  "company": "Brown University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 82,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 22,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "United Service and Allied Workers of Rhode Island",
+      4
+    ],
+    [
+      "UNITED SERVICE AND ALLIED WORKERS OF RHODE ISLAND",
+      3
+    ],
+    [
+      "UNITED SERVICE & ALLIED WORKERS OF RHODE ISLAND",
+      3
+    ],
+    [
+      "AFT (Teachers)",
+      2
+    ],
+    [
+      "Service Employees Local 134",
+      1
+    ],
+    [
+      "UNITED SERVICE AND ALLIED WORKERS",
+      1
+    ],
+    [
+      "International Brotherhood of Police Officers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 22
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 82
+  },
+  "json_gzip_bytes": 2513
+}

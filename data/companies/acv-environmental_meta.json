@@ -1,0 +1,32 @@
+{
+  "slug": "acv-environmental",
+  "company": "ACV Environmental Services",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "licensed hazardous waste transporter (Rahway, NJ HQ)",
+    "as_of": "2026-05-01",
+    "source": "MassDEP",
+    "url": "https://www.mass.gov/doc/massdep-licensed-hazardous-waste-transporter-list-may-2026/download"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 289
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "ferrovial",
+  "company": "Ferrovial US (Cintra / Ferrovial Construction)",
+  "unit_noun": "projects",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Uni\u00f3n de Carpinteros de Puerto Rico",
+      5
+    ],
+    [
+      "Sindicato Empleados de Equipo Pesado, Construcci\u00f3n y ramas Anexas de Puerto Rico",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 8
+  },
+  "json_gzip_bytes": 822
+}

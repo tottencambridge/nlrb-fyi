@@ -1,0 +1,36 @@
+{
+  "slug": "lehigh-valley-health",
+  "company": "Lehigh Valley Health Network (Jefferson Health)",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 78,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 4,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "open:no_election": 77,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2300
+}

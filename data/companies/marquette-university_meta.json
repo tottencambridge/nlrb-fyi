@@ -1,0 +1,39 @@
+{
+  "slug": "marquette-university",
+  "company": "Marquette University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 37,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Marquette University Police Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 37
+  },
+  "json_gzip_bytes": 1122
+}

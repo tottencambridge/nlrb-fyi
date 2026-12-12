@@ -1,0 +1,49 @@
+{
+  "slug": "home-depot",
+  "company": "Home Depot",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2020,
+    "approx": true,
+    "label": "US retail stores (approx.)",
+    "as_of": "2026-02-01",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2223,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 15,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Vincent Quiles",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "open:no_election": 2218,
+    "open:voted_no_or_decert": 5
+  },
+  "json_gzip_bytes": 69074
+}

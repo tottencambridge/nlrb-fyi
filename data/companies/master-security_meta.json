@@ -1,0 +1,61 @@
+{
+  "slug": "master-security",
+  "company": "Master Security",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 49,
+  "mapped_r_cases": 47,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      5
+    ],
+    [
+      "URSO (Security Officers)",
+      5
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      3
+    ],
+    [
+      "UGSOA (Government Security)",
+      3
+    ],
+    [
+      "NLJSP (Justice & Security)",
+      2
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      2
+    ],
+    [
+      "GUSP (Security Professionals)",
+      2
+    ],
+    [
+      "Protective Services Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 42,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 6,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 9,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2030
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "green-thumb-industries",
+  "company": "Green Thumb Industries (GTI / RISE)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 51,
+    "label": "US cannabis retail locations (RISE and Essence)",
+    "as_of": "2020-12-31",
+    "source": "Green Thumb Industries Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795139/000119312521084882/d113558d10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 26,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      8
+    ],
+    [
+      "Teamsters",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 9,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 22,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1776
+}

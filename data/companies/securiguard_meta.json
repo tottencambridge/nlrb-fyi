@@ -1,0 +1,60 @@
+{
+  "slug": "securiguard",
+  "company": "SecuriGuard",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 17,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      3
+    ],
+    [
+      "United Union of Security Guards",
+      2
+    ],
+    [
+      "United Government of Security Officers of America, Local 278",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "National Union of Protective Services Associations",
+      1
+    ],
+    [
+      "National Union of Protective Services Association",
+      1
+    ],
+    [
+      "National Association Special Police & Security Officers",
+      1
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1023
+}

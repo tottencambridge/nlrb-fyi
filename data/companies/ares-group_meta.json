@@ -1,0 +1,41 @@
+{
+  "slug": "ares-group",
+  "company": "ARES Group",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Alexandria, Virginia HQ federal security guard contractor",
+    "as_of": "2006-05-05",
+    "source": "SAM.gov",
+    "url": "https://sam.gov/opp/33ccc9dce07f0da5f90b73a9e0e90285/view"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "NASPSO (Special Police & Security)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "FIRST RESPONDERS POLICE & SECURITY UNION (FRPSU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 557
+}

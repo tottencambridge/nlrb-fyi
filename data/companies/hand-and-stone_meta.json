@@ -1,0 +1,29 @@
+{
+  "slug": "hand-and-stone",
+  "company": "Hand & Stone Massage and Facial Spa",
+  "unit_noun": "spas",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 769,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 768,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 24388
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "enloe-medical",
+  "company": "Enloe Health (Enloe Medical Center)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 66,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "Health Care Workers Union Local 250",
+      2
+    ],
+    [
+      "C.N.A",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 54,
+    "open:voted_yes": 12
+  },
+  "json_gzip_bytes": 2193
+}

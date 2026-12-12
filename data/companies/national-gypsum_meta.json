@@ -1,0 +1,49 @@
+{
+  "slug": "national-gypsum",
+  "company": "National Gypsum",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 36,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      4
+    ],
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "United Paperworkers International Union, Local 5111",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 4,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 30,
+    "open:voted_no_or_decert": 6
+  },
+  "json_gzip_bytes": 2006
+}

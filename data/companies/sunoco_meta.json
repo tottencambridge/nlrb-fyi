@@ -1,0 +1,47 @@
+{
+  "slug": "sunoco",
+  "company": "Sunoco",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 160,
+    "approx": true,
+    "label": "midstream terminals (160+, plus 14,000+ pipeline miles)",
+    "as_of": "2025-12-31",
+    "source": "Energy Transfer FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1050,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      4
+    ],
+    [
+      "PACE Local 2-901",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 14,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 1048,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 31622
+}

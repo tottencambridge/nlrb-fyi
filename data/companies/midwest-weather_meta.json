@@ -1,0 +1,54 @@
+{
+  "slug": "midwest-weather",
+  "company": "Midwest Weather",
+  "unit_noun": "contracts",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "FAA Contract Weather Observation service areas (St. Peters, MO HQ)",
+    "as_of": "2023-05-08",
+    "source": "SAM.gov",
+    "url": "https://sam.gov/opp/4cd5376ff0a94303a29e161fbb178a4e/view"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "SEIU",
+      11
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "POTAC",
+      1
+    ],
+    [
+      "Service Employees Internatioal Union, Local 100",
+      1
+    ],
+    [
+      "S.E.I.U., Local 100",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 8
+  },
+  "json_gzip_bytes": 1260
+}

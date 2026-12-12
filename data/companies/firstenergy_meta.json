@@ -1,0 +1,46 @@
+{
+  "slug": "firstenergy",
+  "company": "FirstEnergy (Ohio Edison / JCP&L)",
+  "unit_noun": "utilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 39,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 61,
+  "mapped_r_cases": 61,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      23
+    ],
+    [
+      "UWUA (Utility Workers)",
+      22
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 4,
+    "C_unique_city_match": 11,
+    "D_city_centroid_fallback": 40,
+    "M1_multi_street_match": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 6,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 26,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 3256
+}

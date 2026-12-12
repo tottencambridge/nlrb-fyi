@@ -1,0 +1,63 @@
+{
+  "slug": "ascension",
+  "company": "Ascension",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1951,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 72,
+  "mapped_r_cases": 70,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      10
+    ],
+    [
+      "Illinois Nurses Association",
+      7
+    ],
+    [
+      "National Nurses United",
+      7
+    ],
+    [
+      "SEIU",
+      6
+    ],
+    [
+      "Unlisted",
+      2
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 7,
+    "B_street_match": 6,
+    "C2_campus_city_match": 8,
+    "C_unique_city_match": 22,
+    "D_city_centroid_fallback": 27,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 8,
+    "open:no_election": 1938,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 58078
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "midwest-drywall",
+  "company": "Midwest Drywall Co.",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "UBC (Carpenters)",
+      4
+    ],
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "Kaw Valley & Vicinity District Council of the UBC",
+      1
+    ],
+    [
+      "UBC and Locals 201 and 1022",
+      1
+    ],
+    [
+      "UBC & Local 918",
+      1
+    ],
+    [
+      "Painters, DC 3, Local Union 76",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 8,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1141
+}

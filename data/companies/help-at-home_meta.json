@@ -1,0 +1,40 @@
+{
+  "slug": "help-at-home",
+  "company": "Help at Home",
+  "unit_noun": "providers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 212,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      10
+    ],
+    [
+      "Service Employee Int'l Union",
+      1
+    ],
+    [
+      "1199SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 207,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 7887
+}

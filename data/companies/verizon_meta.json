@@ -1,0 +1,49 @@
+{
+  "slug": "verizon",
+  "company": "Verizon",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9211,
+  "historical_unlisted_pins": 8,
+  "total_r_cases": 74,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 11,
+  "union_breakdown": [
+    [
+      "CWA",
+      24
+    ],
+    [
+      "IBEW",
+      16
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "LOCAL UNION 723 INTERNATIONAL BROTHERHOOD OF ELECRICAL WORKERS",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 3,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 33,
+    "E_unmapped_no_city": 11,
+    "M1_multi_street_match": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 15,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 9193,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 15
+  },
+  "json_gzip_bytes": 276553
+}

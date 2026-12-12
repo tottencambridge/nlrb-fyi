@@ -1,0 +1,56 @@
+{
+  "slug": "mayo-clinic",
+  "company": "Mayo Clinic",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 190,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Minnesota Nurses Association",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "AFSCME",
+      3
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "AMERICAN FEDERATION OF STATE, COUNTY, AND MUNICIPAL EMPLOYEES #105",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "General Drivers Union, Local 120",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 186,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 5624
+}

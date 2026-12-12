@@ -1,0 +1,35 @@
+{
+  "slug": "csi-corporation-dc",
+  "company": "CSI Corporation of DC",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Washington, D.C. HQ security services contractor",
+    "as_of": "2017-07-15",
+    "source": "D.C. Office of Contracting and Procurement",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/Report%20of%20Contracting%20Activity%20-%20Part%20I%20-%20July%2015%202017_0.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UGSOA (Government Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 392
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "rxo",
+  "company": "RXO",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 171,
+    "label": "principal North American offices, branches, and customer-dedicated sites",
+    "as_of": "2025-12-31",
+    "source": "RXO, Inc. Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001929561"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 145,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 144,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 5452
+}

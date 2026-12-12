@@ -1,0 +1,36 @@
+{
+  "slug": "la-z-boy",
+  "company": "La-Z-Boy",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 378,
+    "approx": true,
+    "label": "North American Furniture Galleries retail stores plus 4 US manufacturing plants",
+    "as_of": "2025-04-26",
+    "source": "La-Z-Boy Incorporated Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000057131"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 483,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 482,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 15692
+}

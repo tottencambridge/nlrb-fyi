@@ -1,0 +1,57 @@
+{
+  "slug": "alutiiq",
+  "company": "Alutiiq (Afognak Native Corporation)",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 34,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      6
+    ],
+    [
+      "UGSOA (Government Security)",
+      3
+    ],
+    [
+      "GUSP (Security Professionals)",
+      2
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      2
+    ],
+    [
+      "NATIONAL UNION OF PROTECTIVE SERVICES ASSOCIATION",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "SSOBA (Special & Superior Officers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 33,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 15,
+    "open:no_election": 9
+  },
+  "json_gzip_bytes": 1995
+}

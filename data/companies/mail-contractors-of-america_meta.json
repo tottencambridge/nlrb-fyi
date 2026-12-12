@@ -1,0 +1,36 @@
+{
+  "slug": "mail-contractors-of-america",
+  "company": "Mail Contractors of America",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "APWU (Postal Workers)",
+      5
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 865
+}

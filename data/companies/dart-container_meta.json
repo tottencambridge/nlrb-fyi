@@ -1,0 +1,43 @@
+{
+  "slug": "dart-container",
+  "company": "Dart Container",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 29,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "Association of Western Pulp and Paper Workers (AWPPW)",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 5,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "open:no_election": 25,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1610
+}

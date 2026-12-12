@@ -1,0 +1,36 @@
+{
+  "slug": "ccs-surebuilt",
+  "company": "CCS Contractor Equipment & Supply (SureBuilt)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Melrose Park, IL concrete forming and accessories manufacturing facility",
+    "as_of": "2025-06-10",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/13-RC-367226"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUPAT (Painters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 2,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 419
+}

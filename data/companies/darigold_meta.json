@@ -1,0 +1,38 @@
+{
+  "slug": "darigold",
+  "company": "Darigold",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 15,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 13,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1179
+}

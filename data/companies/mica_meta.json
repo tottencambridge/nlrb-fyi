@@ -1,0 +1,29 @@
+{
+  "slug": "mica",
+  "company": "Maryland Institute College of Art (MICA)",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 145,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 144,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4878
+}

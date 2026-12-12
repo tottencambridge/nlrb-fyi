@@ -1,0 +1,64 @@
+{
+  "slug": "mastec",
+  "company": "MasTec",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Coral Gables, FL headquarters (infrastructure and telecom engineering contractor)",
+    "as_of": "2026-06-30",
+    "source": "Q2 2026 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/15615/000001561526000093/mtz-20260630.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 71,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 51,
+  "mapped_r_cases": 49,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IBEW",
+      14
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "United Workers of America",
+      1
+    ],
+    [
+      "Laborers Pacific Southwest Regional Organizing Coalition",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 40,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 11,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 67,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 4657
+}

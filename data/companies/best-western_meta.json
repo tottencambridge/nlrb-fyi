@@ -1,0 +1,48 @@
+{
+  "slug": "best-western",
+  "company": "Best Western (BWH Hotels)",
+  "unit_noun": "hotels",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2554,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "UNITE HERE",
+      1
+    ],
+    [
+      "NOITU / IUJAT",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 2547,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 78859
+}

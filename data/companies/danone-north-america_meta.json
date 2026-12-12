@@ -1,0 +1,36 @@
+{
+  "slug": "danone-north-america",
+  "company": "Danone North America (Dannon / WhiteWave)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 17,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 1510
+}

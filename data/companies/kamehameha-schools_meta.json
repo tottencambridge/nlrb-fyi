@@ -1,0 +1,45 @@
+{
+  "slug": "kamehameha-schools",
+  "company": "Kamehameha Schools",
+  "unit_noun": "K-12 campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "American Nurses' Association (ANA)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Kamehameha Schools Faculty Association",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "KAMEHAMEHA SCHOOLS FACULTY ASSOCIATION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 22
+  },
+  "json_gzip_bytes": 1137
+}

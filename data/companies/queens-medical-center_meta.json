@@ -1,0 +1,44 @@
+{
+  "slug": "queens-medical-center",
+  "company": "The Queen's Medical Center",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "OPEIU (Office & Professional)",
+      10
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "Graphic Communications International Union (GCIU)",
+      1
+    ],
+    [
+      "Hawaii Nurses Association",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 16,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 759
+}

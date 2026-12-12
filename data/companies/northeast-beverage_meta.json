@@ -1,0 +1,36 @@
+{
+  "slug": "northeast-beverage",
+  "company": "Northeast Beverage Corp.",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Warwick, Rhode Island and Connecticut beverage distributor",
+    "as_of": "2025-01-10",
+    "source": "Rhode Island Dept. of Health",
+    "url": "https://health.ri.gov/find/foodprocessors"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 590
+}

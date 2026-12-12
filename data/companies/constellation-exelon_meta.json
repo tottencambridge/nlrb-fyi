@@ -1,0 +1,58 @@
+{
+  "slug": "constellation-exelon",
+  "company": "Exelon Nuclear Security (Constellation Energy)",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "nuclear power plant security subsidiary (spun off with Constellation Energy in 2022)",
+    "as_of": "2026-03-20",
+    "source": "Constellation Energy Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000155278126000142/e26100_ceg-ars.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 37,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 17,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      3
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "LEOSU (Law Enforcement Security)",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 4,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 34,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2243
+}

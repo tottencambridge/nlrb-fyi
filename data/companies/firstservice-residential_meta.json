@@ -1,0 +1,44 @@
+{
+  "slug": "firstservice-residential",
+  "company": "FirstService Residential",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 100,
+    "approx": true,
+    "label": "North American offices managing 9,000+ residential communities",
+    "as_of": "2025-12-31",
+    "source": "FirstService Corporation Form 40-F",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001637810"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 109,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "Service Empoyees International Union, Local 32BJ",
+      1
+    ],
+    [
+      "NOITU / IUJAT",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 5
+  },
+  "pin_states": {
+    "open:no_election": 106,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4368
+}

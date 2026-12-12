@@ -1,0 +1,49 @@
+{
+  "slug": "naes",
+  "company": "NAES Corporation",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      9
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "UWUA (Utility Workers)",
+      2
+    ],
+    [
+      "International Brotherhood of Electrical Worker, Local No. 340",
+      1
+    ],
+    [
+      "Inlandboatmen's Union of the Pacific",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1730
+}

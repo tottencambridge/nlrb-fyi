@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chain Tracker | The Labor Board FYI</title>
+<meta name="description" content="Time-lapse map of union organizing across 20 national chains, built from the NLRB public record. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chain Tracker | The Labor Board FYI">
+<meta property="og:description" content="Time-lapse map of union organizing across 20 national chains, built from the NLRB public record. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chain Tracker | The Labor Board FYI">
+<meta name="twitter:description" content="Time-lapse map of union organizing across 20 national chains, built from the NLRB public record. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css?v=20261210zb">
+</head>
+<body>
+<header class="phero-sub">
+  <img class="bg" src="../../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><a href="../../workplaces/index.html">Workplaces</a><a href="../../elections/index.html">Elections</a><a href="../../charges/index.html">Charges</a><a href="../../unions/index.html">Unions</a></nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="page-head">
+    <div class="head-top">
+      <h1 id="chain-title">Chain Tracker</h1>
+      <div class="headline-stat" id="headline-stat">Loading...</div>
+    </div>
+    <div class="lookup">
+      <div class="lookup-row">
+        <input id="q" type="text" placeholder="City, state, ZIP, or chain name" aria-label="City, state, ZIP, or chain name">
+        <button id="near-me" type="button" class="near-btn">Near me</button>
+        <button id="go" type="button">Find</button>
+      </div>
+      <p class="meta geo-note" id="geo-note" hidden></p>
+    </div>
+  </div>
+
+  <div class="tl-bar" id="tl-bar">
+    <button type="button" id="tl-play" class="tl-play" aria-label="Play time-lapse">▶ Play growth</button>
+    <input type="range" id="tl-slider" class="tl-slider" min="0" max="0" value="0" aria-label="Month timeline">
+    <div class="tl-readout" id="tl-readout">Loading...</div>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="mapbox">
+      <div class="map-legend" aria-label="Filter map pins by status">
+        <span class="leg-title">Pin ring</span>
+        <button type="button" class="fbtn" data-state="voted_yes" aria-pressed="true"><span class="dot yes"></span>Unionized</button>
+        <button type="button" class="fbtn" data-state="pending" aria-pressed="true"><span class="dot pending"></span>Vote pending</button>
+      </div>
+      <div class="map-body">
+        <aside class="chain-rail" id="chain-strip" role="group" aria-label="Filter by chain"></aside>
+        <div id="map" aria-label="Interactive street map of unionized and pending stores"></div>
+      </div>
+    </div>
+    <div class="panel" id="results-panel" hidden>
+      <div class="sheet-handle" id="sheet-handle" role="button" tabindex="0" aria-label="Resize results panel"><span></span></div>
+      <div class="panel-head"><h3 id="panel-title">Stores</h3><button type="button" id="panel-close" class="panel-close" aria-label="Close panel">&times;</button></div>
+      <div id="nearest-list"></div>
+    </div>
+  </div>
+
+  <div class="colophon">
+    <p><b>Not a government site.</b> The Labor Board FYI (nlrb.fyi) is an independent project and is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>) or any government agency. Where a number here disagrees with the Board's, the Board is right: tell us at corrections@nlrb.fyi · <a href="../../sources.html">Sources</a>.</p>
+  </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="map.js?v=20261210zc" defer></script>
+</body>
+</html>

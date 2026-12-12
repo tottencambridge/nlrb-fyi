@@ -1,0 +1,57 @@
+{
+  "slug": "corizon-health",
+  "company": "Corizon Health / YesCare",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 36,
+  "mapped_r_cases": 27,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      9
+    ],
+    [
+      "SEIU",
+      7
+    ],
+    [
+      "NUHHCE (District 1199)",
+      4
+    ],
+    [
+      "Unlisted",
+      4
+    ],
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      4
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "State Federation of Labor",
+      3
+    ],
+    [
+      "CWA",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 27,
+    "E_unmapped_no_city": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 15,
+    "open:no_election": 5
+  },
+  "json_gzip_bytes": 2019
+}

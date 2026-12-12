@@ -1,0 +1,67 @@
+{
+  "slug": "aramark",
+  "company": "Aramark",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 386,
+  "historical_unlisted_pins": 26,
+  "total_r_cases": 237,
+  "mapped_r_cases": 210,
+  "unmapped_r_cases": 27,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      31
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      21
+    ],
+    [
+      "UNITE HERE",
+      12
+    ],
+    [
+      "SEIU",
+      11
+    ],
+    [
+      "UFCW",
+      9
+    ],
+    [
+      "UAW",
+      5
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      5
+    ],
+    [
+      "Workers United (SEIU)",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 29,
+    "A_coord_snap": 2,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 29,
+    "D_city_centroid_fallback": 147,
+    "E_unmapped_no_city": 27
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 48,
+    "city_approx:voted_yes": 51,
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 9,
+    "closed_or_unlisted:voted_yes": 16,
+    "open:no_election": 363,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 20867
+}

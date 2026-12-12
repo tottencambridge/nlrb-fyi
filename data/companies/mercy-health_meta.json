@@ -1,0 +1,61 @@
+{
+  "slug": "mercy-health",
+  "company": "Mercy Health (Ohio & Kentucky)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 662,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 125,
+  "mapped_r_cases": 125,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      52
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      1
+    ],
+    [
+      "Mercy Health Muskegon",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Michigan Union of Healthcare Workers (MUHW)",
+      1
+    ],
+    [
+      "OHIO COUNCIL 8, AMERICAN FEDERATION OF STATE, COUNTY & MUNICIPAL EMPLOYEES, AFL-CIO",
+      1
+    ],
+    [
+      "Michigan Nurses Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 24,
+    "C2_campus_city_match": 8,
+    "D_city_centroid_fallback": 74,
+    "M1_multi_street_match": 19
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 645,
+    "open:voted_no_or_decert": 10,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 18185
+}

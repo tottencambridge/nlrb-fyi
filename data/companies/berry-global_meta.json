@@ -1,0 +1,43 @@
+{
+  "slug": "berry-global",
+  "company": "Berry Global (AEP Industries)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 100,
+    "approx": true,
+    "label": "North American plastic packaging and engineered materials plants (Evansville, IN HQ)",
+    "as_of": "2024-09-28",
+    "source": "Berry Global Group Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001378992"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 133,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "UNITED INDUSTRIAL & SERVICE WORKERS OF AMERICA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 129,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 4568
+}

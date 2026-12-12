@@ -1,0 +1,39 @@
+{
+  "slug": "mid-city-security",
+  "company": "Mid-City Security Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "Special Patrolman's Benevolent Association",
+      1
+    ],
+    [
+      "SSOBA (Special & Superior Officers)",
+      1
+    ],
+    [
+      "Special Patrolman Benevolent Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 405
+}

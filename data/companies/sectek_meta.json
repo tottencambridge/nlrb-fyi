@@ -1,0 +1,59 @@
+{
+  "slug": "sectek",
+  "company": "SecTek, Inc.",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 75,
+  "mapped_r_cases": 57,
+  "unmapped_r_cases": 18,
+  "union_breakdown": [
+    [
+      "UGSOA (Government Security)",
+      7
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      6
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      6
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      4
+    ],
+    [
+      "URSO (Security Officers)",
+      2
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      2
+    ],
+    [
+      "Peace Keepers and Security Officers Union",
+      1
+    ],
+    [
+      "United Union of Security Guards",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "D_city_centroid_fallback": 55,
+    "E_unmapped_no_city": 18
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 2408
+}

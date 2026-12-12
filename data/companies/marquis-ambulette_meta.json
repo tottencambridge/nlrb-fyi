@@ -1,0 +1,39 @@
+{
+  "slug": "marquis-ambulette",
+  "company": "Marquis Ambulette (MR Transportation)",
+  "unit_noun": "bases",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "Inwood (Nassau) and Brooklyn medical ambulette transport bases",
+    "as_of": "2025-01-01",
+    "source": "USDOT Motor Carrier Registry",
+    "url": "https://safer.fmcsa.dot.gov"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local 713 I.B.O.T.U., I.L.A., AFL-CIO",
+      1
+    ],
+    [
+      "ATU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 388
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "good-samaritan-society",
+  "company": "Good Samaritan Society (Sanford Health)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 240,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 232,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 7741
+}

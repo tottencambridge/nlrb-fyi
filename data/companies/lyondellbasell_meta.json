@@ -1,0 +1,45 @@
+{
+  "slug": "lyondellbasell",
+  "company": "LyondellBasell",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 94,
+    "label": "manufacturing and technology sites across 32 countries",
+    "as_of": "2025",
+    "source": "LyondellBasell Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001489393",
+    "approx": true
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 51,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 2,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 48,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 2022
+}

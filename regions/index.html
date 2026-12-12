@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regional offices | The Labor Board FYI</title>
+<meta name="description" content="All 26 active NLRB regional offices and 11 historical region codes: U.S. map, jurisdictions, addresses, and indexed case counts.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Regional offices | The Labor Board FYI">
+<meta property="og:description" content="All 26 active NLRB regional offices and 11 historical region codes: U.S. map, jurisdictions, addresses, and indexed case counts.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Regional offices | The Labor Board FYI">
+<meta name="twitter:description" content="All 26 active NLRB regional offices and 11 historical region codes: U.S. map, jurisdictions, addresses, and indexed case counts.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="../style.css?v=20261211m">
+<style>
+.rg-crumb{margin:16px 0 -10px;font:500 12.5px/1.4 var(--sans);color:var(--ink-faint)}
+.rg-crumb a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--rule)}
+.rg-crumb a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.rg-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0 18px;
+  border:1.5px solid var(--ink);border-radius:3px;background:var(--paper);overflow:hidden}
+.rg-kpi{padding:14px 16px;border-right:1px solid var(--rule-soft);display:flex;flex-direction:column;gap:4px}
+.rg-kpi:last-child{border-right:0}
+.rg-kpi-n{font:600 clamp(22px,2.5vw,28px)/1.1 var(--serif);letter-spacing:-.02em;
+  color:var(--ink);font-variant-numeric:tabular-nums}
+.rg-kpi-n.is-blue{color:#1f5a8a}
+.rg-kpi-n.is-orange{color:#d97706}
+.rg-kpi-l{font:500 12.5px/1.35 var(--sans);color:var(--ink-soft)}
+.rg-states{font:400 13.5px/1.45 var(--sans);color:var(--ink-soft);max-width:44ch}
+.rg-hist-note{font:400 13px/1.4 var(--sans);color:var(--ink-faint)}
+.rg-pill{display:inline-block;margin-left:7px;padding:1px 7px;border-radius:2px;
+  font:600 10.5px/1.45 var(--sans);letter-spacing:.04em;text-transform:uppercase;vertical-align:middle;
+  border:1px solid rgba(217,119,6,.42);background:rgba(217,119,6,.10);color:#9a5204}
+.rg-meta-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin:18px 0 22px}
+.rg-card{border:1px solid var(--rule);border-top:2px solid var(--ink);background:var(--paper);padding:16px 18px}
+.rg-card h2{margin:0 0 10px;font:700 11px/1.2 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-faint)}
+.rg-dl{margin:0;display:grid;grid-template-columns:86px 1fr;gap:7px 12px;font:400 14px/1.45 var(--sans)}
+.rg-dl dt{font-weight:600;color:var(--ink-soft)}
+.rg-dl dd{margin:0;color:var(--ink)}
+.rg-dl a{color:#1f5a8a;text-decoration:none;border-bottom:1px solid rgba(31,90,138,.35)}
+.rg-dl a:hover{border-bottom-color:#1f5a8a}
+.rg-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
+.rg-stat{padding:10px 12px;background:var(--paper-2);border:1px solid var(--rule-soft)}
+.rg-stat-n{display:block;font:600 22px/1.15 var(--serif);font-variant-numeric:tabular-nums;color:var(--ink)}
+.rg-stat-n.is-blue{color:#1f5a8a}
+.rg-stat-n.is-orange{color:#d97706}
+.rg-stat-l{display:block;margin-top:3px;font:500 12px/1.3 var(--sans);color:var(--ink-soft)}
+.rg-stat-sub{margin:0;font:400 12.5px/1.45 var(--sans);color:var(--ink-faint)}
+.rg-stat-sub a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--rule)}
+.rg-stat-sub a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.rg-sec-h{margin:26px 0 10px;font:600 20px/1.25 var(--serif);letter-spacing:-.01em}
+.rg-badge{display:inline-block;padding:2px 7px;border-radius:2px;font:700 11px/1.3 var(--sans);
+  letter-spacing:.03em;white-space:nowrap}
+.rg-badge.is-c{border:1px solid rgba(31,90,138,.38);background:rgba(31,90,138,.10);color:#1f5a8a}
+.rg-badge.is-r{border:1px solid rgba(217,119,6,.42);background:rgba(217,119,6,.11);color:#9a5204}
+.rg-badge.is-o{border:1px solid var(--rule);background:var(--paper-2);color:var(--ink-soft)}
+.rg-docket{font:500 12.5px/1.35 var(--mono,ui-monospace,monospace);white-space:nowrap}
+.rg-docket a{color:#1f5a8a;text-decoration:none;border-bottom:1px solid rgba(31,90,138,.35)}
+.rg-docket a:hover{border-bottom-color:#1f5a8a}
+.rg-submeta{display:block;margin-top:3px;font:400 12px/1.35 var(--sans);color:var(--ink-faint)}
+.rg-unit{display:block;margin-top:4px;font:400 12.5px/1.45 var(--sans);color:var(--ink-soft);max-width:56ch}
+.rg-navrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  margin:22px 0 0;padding-top:14px;border-top:1px solid var(--rule-soft);font:600 13px/1.4 var(--sans)}
+.rg-navrow a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.rg-navrow a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.rg-hidden{display:none!important}
+.rg-mapcard{margin:0 0 18px;border:1.5px solid var(--ink);border-radius:3px;background:var(--paper);overflow:hidden}
+.rg-mapbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 14px;
+  padding:10px 16px;background:#0c0e11;color:#faf9f6}
+.rg-mapbar-t{font:700 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#faf9f6}
+.rg-zooms{display:flex;flex-wrap:wrap;gap:4px}
+.rg-zooms button{appearance:none;border:1px solid rgba(250,249,246,.28);background:transparent;color:rgba(250,249,246,.82);
+  padding:4px 9px;border-radius:2px;font:600 11px/1.2 var(--sans);cursor:pointer;letter-spacing:.03em}
+.rg-zooms button:hover{border-color:#faf9f6;color:#fff}
+.rg-zooms button.on{background:#faf9f6;border-color:#faf9f6;color:#0c0e11}
+.rg-mapstage{position:relative;background:#faf9f6;padding:8px 10px 4px}
+.rg-svg{display:block;width:100%;height:auto;max-height:500px;user-select:none}
+.rg-ter{stroke:#faf9f6;stroke-width:.75;vector-effect:non-scaling-stroke;cursor:pointer;
+  transition:opacity 120ms ease,filter 120ms ease}
+.rg-ter.is-t0{fill:#5b9bd5}
+.rg-ter.is-t1{fill:#f4a236}
+.rg-ter.is-t2{fill:#8e7cc3}
+.rg-ter.is-t3{fill:#4dbbd5}
+.rg-ter.is-t4{fill:#f2d06b}
+.rg-ter.is-t5{fill:#c77da6}
+.rg-ter.is-t6{fill:#7f95ad}
+.rg-ter:hover{filter:brightness(.92)}
+.rg-ter.is-hi{stroke:#0c0e11;stroke-width:1.8;filter:brightness(.95)}
+.rg-ter.is-dim{opacity:.22}
+.rg-st-line{fill:none;stroke:#faf9f6;stroke-width:1.15;vector-effect:non-scaling-stroke;pointer-events:none;opacity:.85}
+.rg-st-outer{fill:none;stroke:#2c2a26;stroke-width:.7;vector-effect:non-scaling-stroke;pointer-events:none;opacity:.45}
+.rg-leader{stroke:#0c0e11;stroke-width:1.2;stroke-dasharray:2 1.5;pointer-events:none}
+.rg-pin{cursor:pointer}
+.rg-pin circle{fill:#0c0e11;stroke:#faf9f6;stroke-width:2;transition:fill 120ms ease,stroke 120ms ease}
+.rg-pin.is-t0 circle{fill:#1f5a8a}
+.rg-pin.is-t1 circle{fill:#c26606}
+.rg-pin.is-t2 circle{fill:#5a468c}
+.rg-pin.is-t3 circle{fill:#177b94}
+.rg-pin.is-t4 circle{fill:#9e7306}
+.rg-pin.is-t5 circle{fill:#8a3f68}
+.rg-pin.is-t6 circle{fill:#3b4f66}
+.rg-pin text{fill:#faf9f6;font:700 8.8px/1 var(--sans);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.rg-pin:hover circle,.rg-pin.is-hi circle{fill:#0c0e11;stroke:#faf9f6;stroke-width:2.6}
+.rg-pin.is-dim{opacity:.22}
+.rg-dot{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:middle}
+.rg-dot.is-t0{background-color:#5b9bd5;border:1px solid #1f5a8a}
+.rg-dot.is-t1{background-color:#f4a236;border:1px solid #c26606}
+.rg-dot.is-t2{background-color:#8e7cc3;border:1px solid #5a468c}
+.rg-dot.is-t3{background-color:#4dbbd5;border:1px solid #177b94}
+.rg-dot.is-t4{background-color:#f2d06b;border:1px solid #9e7306}
+.rg-dot.is-t5{background-color:#c77da6;border:1px solid #8a3f68}
+.rg-dot.is-t6{background-color:#7f95ad;border:1px solid #3b4f66}
+.rg-dot.is-p1{background-image:repeating-linear-gradient(-45deg,transparent,transparent 2px,rgba(255,255,255,.45) 2px,rgba(255,255,255,.45) 4px)}
+.rg-dot.is-p2{background-image:repeating-linear-gradient(45deg,transparent,transparent 2px,rgba(12,14,17,.22) 2px,rgba(12,14,17,.22) 4px)}
+.rg-dot.is-p3{background-image:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(255,255,255,.45) 2px,rgba(255,255,255,.45) 4px)}
+.rg-row-id{display:flex;align-items:center;gap:11px}
+.rg-thumb{flex:none;width:62px;height:44px;border-radius:2px;object-fit:cover;object-position:50% 35%;
+  border:1px solid var(--rule);background:var(--paper-2);display:block}
+.rg-row-txt{min-width:0}
+.rg-bldg{display:block;margin-top:2px;font:400 12px/1.35 var(--sans);color:var(--ink-faint);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:28ch}
+.rg-mapthumb{width:46px;height:34px;border-radius:2px;object-fit:cover;border:1px solid var(--rule);
+  flex:none;background:var(--paper)}
+.rg-mapinfo-main{display:flex;align-items:center;gap:10px;min-width:0}
+.rg-office-fig{margin:0 0 12px}
+.rg-office-img{display:block;width:100%;height:168px;object-fit:cover;object-position:50% 35%;
+  border-radius:2px;border:1px solid var(--rule-soft);background:var(--paper-2)}
+.rg-office-cap{margin:5px 0 0;font:400 11.5px/1.4 var(--sans);color:var(--ink-faint)}
+.rg-office-cap a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.rg-office-cap a:hover{color:#1f5a8a;border-bottom-color:#1f5a8a}
+.rg-mapinfo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px;
+  min-height:56px;padding:10px 16px;border-top:1px solid var(--rule-soft);background:var(--paper-2);
+  font:400 13.5px/1.45 var(--sans);color:var(--ink-soft)}
+.rg-mapinfo b{color:var(--ink);font-weight:600}
+.rg-mapinfo a{color:#1f5a8a;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(31,90,138,.35)}
+.rg-mapinfo a:hover{border-bottom-color:#1f5a8a}
+.rg-clear{appearance:none;border:1px solid var(--rule);background:var(--paper);color:var(--ink);
+  padding:4px 10px;border-radius:2px;font:600 12px/1.2 var(--sans);cursor:pointer}
+.rg-clear:hover{border-color:var(--ink);background:#0c0e11;color:#faf9f6}
+.rg-mapleg{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:8px 16px;
+  border-top:1px solid var(--rule-soft);font:400 12px/1.4 var(--sans);color:var(--ink-faint);background:var(--paper)}
+.rg-leg-item{display:inline-flex;align-items:center;gap:6px}
+.rg-leg-dot{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
+  background:#0c0e11;color:#faf9f6;font:700 9px/1 var(--sans)}
+.rg-leg-dot.is-orange{background:#d97706}
+.rg-leg-swatch{display:inline-block;width:16px;height:12px;border:1px solid #78746c;border-radius:1px;
+  background:repeating-linear-gradient(-45deg,#faf9f6,#faf9f6 3px,#d7d2c6 3px,#d7d2c6 5px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    .rg-mapstage{background:#181a1f}
+  .rg-ter{stroke:#181a1f}
+  .rg-st-line{stroke:#181a1f}
+  .rg-st-outer{stroke:#faf9f6;opacity:.25}
+  .rg-pin:hover circle,.rg-pin.is-hi circle{fill:#faf9f6;stroke:#d97706}
+  .rg-pin:hover text,.rg-pin.is-hi text{fill:#0c0e11}
+  .rg-mapinfo a{color:#7eb6e6}
+}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  .rg-kpi-n.is-blue,.rg-stat-n.is-blue,.rg-dl a,.rg-docket a{color:#7eb6e6}
+  .rg-kpi-n.is-orange,.rg-stat-n.is-orange{color:#f5b041}
+  .rg-pill,.rg-badge.is-r{color:#f5b041;border-color:rgba(245,176,65,.35);background:rgba(217,119,6,.18)}
+  .rg-badge.is-c{color:#7eb6e6;border-color:rgba(126,182,230,.35);background:rgba(31,90,138,.22)}
+}}
+@media(max-width:780px){
+  .rg-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rg-kpi{border-right:0;border-bottom:1px solid var(--rule-soft)}
+  .rg-kpi:nth-child(odd){border-right:1px solid var(--rule-soft)}
+  .rg-kpi:nth-last-child(-n+2){border-bottom:0}
+  .rg-meta-grid{grid-template-columns:1fr}
+  .rg-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .rg-dl{grid-template-columns:1fr;gap:2px 0}
+  .rg-dl dt{margin-top:8px}
+  .rg-dl dt:first-child{margin-top:0}
+}
+</style>
+</head>
+<body>
+<header class="phero-sub">
+  <img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><a href="../workplaces/index.html">Workplaces</a><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a href="../unions/index.html">Unions</a><a href="../explainers/index.html">How it works</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="rg-crumb"><a href="../explore.html">&larr; Explore the record</a></p>
+<div class="bs-head">
+  <h1>Regional offices</h1>
+  <p class="lead">A charge or union election petition is filed with the NLRB regional office covering the workplace, not Washington. Each of the 26 regional offices investigates unfair labor practice charges, decides whether to issue complaints, and runs union elections across its territory.</p>
+</div>
+<section class="rg-mapcard" aria-label="Map of U.S. NLRB regional offices">
+  <div class="rg-mapbar">
+    <span class="rg-mapbar-t">U.S. map by NLRB region</span>
+    <div class="rg-zooms" role="group" aria-label="Zoom map"><button type="button" class="on" data-vb="-70 0 1000 600">All US</button><button type="button" data-vb="621 26 370 222">Northeast</button><button type="button" data-vb="277 35 521 312">Midwest</button><button type="button" data-vb="240 192 633 380">South</button><button type="button" data-vb="-167 -17 766 459">West</button></div>
+  </div>
+  <div class="rg-mapstage">
+    <svg id="rg-svg" class="rg-svg" viewBox="-70 0 1000 600" role="img" aria-label="Map of the United States showing all 26 active NLRB regional offices and their regional territories">
+      <defs id="rg-defs"></defs>
+      <g id="rg-states"></g>
+      <g id="rg-outlines"></g>
+      <g id="rg-leaders"></g>
+      <g id="rg-pins"></g>
+    </svg>
+  </div>
+  <div class="rg-mapinfo" id="rg-mapinfo">
+    <span>Hover any <b>colored region</b>, <b>badge</b>, or <b>table row</b> to isolate its territory &middot; Click a <b>region</b> on the map to filter the table, or click its <b>badge</b> to open its page.</span>
+  </div>
+  <div class="rg-mapleg">
+    <span class="rg-leg-item"><span class="rg-leg-dot" style="background:#1f5a8a">01</span> Active NLRB regional office (click badge to open)</span>
+    <span class="rg-leg-item">Each color &amp; pattern shows a distinct regional territory &middot; Sub-state splits estimated from 500,000+ filings (2007 to 2026)</span>
+  </div>
+</section>
+<div class="bs-bar">
+  <label class="dx-lbl" for="rg-q">Filter</label>
+  <input id="rg-q" class="dx-find" type="search" autocomplete="off" placeholder="Search by region number, city, or state (e.g. Boston, California, 13)…">
+</div>
+<div class="bs-meta"><span id="rg-count">Showing 26 regional offices</span><span>Click any column heading to sort</span></div>
+<div class="bs-tbl-wrap">
+  <table class="bs-tbl" id="rg-tbl">
+    <thead>
+      <tr>
+        <th class="sortable is-sort" data-sort="code" data-dir="asc">Region <span class="ar">&uarr;</span></th>
+        <th>Jurisdiction</th>
+        <th class="num sortable" data-sort="cases">Cases <span class="ar">&varr;</span></th>
+        <th class="num sortable" data-sort="charges">Charges <span class="ar">&varr;</span></th>
+        <th class="num sortable" data-sort="petitions">Petitions <span class="ar">&varr;</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-code="01" data-search="region 01 01 boston connecticut, massachusetts, maine, new hampshire, rhode island, vermont" data-cases="37175" data-charges="32102" data-petitions="4670"><td class="bs-sec nw"><div class="rg-row-id"><a href="01.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/01.jpg?v=20261211" alt="Thomas P. O'Neill Jr. Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t0 is-p0" aria-hidden="true"></span><a href="01.html">Region 01: Boston</a><span class="rg-bldg" title="Thomas P. O'Neill Jr. Federal Building">Thomas P. O'Neill Jr. Federal Building</span></div></div></td><td class="rg-states">Connecticut, Massachusetts, Maine, New Hampshire, Rhode Island, Vermont</td><td class="num">37,175</td><td class="num">32,102</td><td class="num">4,670</td></tr><tr data-code="02" data-search="region 02 02 new york new york" data-cases="28930" data-charges="25631" data-petitions="3053"><td class="bs-sec nw"><div class="rg-row-id"><a href="02.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/02.jpg?v=20261211" alt="Jacob K. Javits Federal Building (26 Federal Plaza)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t2 is-p1" aria-hidden="true"></span><a href="02.html">Region 02: New York</a><span class="rg-bldg" title="Jacob K. Javits Federal Building (26 Federal Plaza)">Jacob K. Javits Federal Building (26 Federal Plaza)</span></div></div></td><td class="rg-states">New York</td><td class="num">28,930</td><td class="num">25,631</td><td class="num">3,053</td></tr><tr data-code="03" data-search="region 03 03 buffalo new york, vermont" data-cases="19023" data-charges="15946" data-petitions="2761"><td class="bs-sec nw"><div class="rg-row-id"><a href="03.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/03.jpg?v=20261211" alt="Buffalo City Hall &amp; Niagara Square (near 130 S Elmwood Ave)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t1 is-p0" aria-hidden="true"></span><a href="03.html">Region 03: Buffalo</a><span class="rg-bldg" title="Buffalo City Hall &amp; Niagara Square (near 130 S Elmwood Ave)">Buffalo City Hall &amp; Niagara Square (near 130 S Elmwood Ave)</span></div></div></td><td class="rg-states">New York, Vermont</td><td class="num">19,023</td><td class="num">15,946</td><td class="num">2,761</td></tr><tr data-code="04" data-search="region 04 04 philadelphia delaware, new jersey, pennsylvania" data-cases="29346" data-charges="24620" data-petitions="4425"><td class="bs-sec nw"><div class="rg-row-id"><a href="04.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/04.jpg?v=20261211" alt="Wanamaker Building (100 E Penn Square)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t5 is-p0" aria-hidden="true"></span><a href="04.html">Region 04: Philadelphia</a><span class="rg-bldg" title="Wanamaker Building (100 E Penn Square)">Wanamaker Building (100 E Penn Square)</span></div></div></td><td class="rg-states">Delaware, New Jersey, Pennsylvania</td><td class="num">29,346</td><td class="num">24,620</td><td class="num">4,425</td></tr><tr data-code="05" data-search="region 05 05 baltimore district of columbia, delaware, maryland, pennsylvania, virginia, west virginia" data-cases="31508" data-charges="26920" data-petitions="4261"><td class="bs-sec nw"><div class="rg-row-id"><a href="05.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/05.jpg?v=20261211" alt="Edward A. Garmatz U.S. Courthouse" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t0 is-p1" aria-hidden="true"></span><a href="05.html">Region 05: Baltimore</a><span class="rg-bldg" title="Edward A. Garmatz U.S. Courthouse">Edward A. Garmatz U.S. Courthouse</span></div></div></td><td class="rg-states">District of Columbia, Delaware, Maryland, Pennsylvania, Virginia, West Virginia</td><td class="num">31,508</td><td class="num">26,920</td><td class="num">4,261</td></tr><tr data-code="06" data-search="region 06 06 pittsburgh maryland, pennsylvania, virginia, west virginia" data-cases="18968" data-charges="16186" data-petitions="2533"><td class="bs-sec nw"><div class="rg-row-id"><a href="06.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/06.jpg?v=20261211" alt="William S. Moorhead Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t4 is-p1" aria-hidden="true"></span><a href="06.html">Region 06: Pittsburgh</a><span class="rg-bldg" title="William S. Moorhead Federal Building">William S. Moorhead Federal Building</span></div></div></td><td class="rg-states">Maryland, Pennsylvania, Virginia, West Virginia</td><td class="num">18,968</td><td class="num">16,186</td><td class="num">2,533</td></tr><tr data-code="07" data-search="region 07 07 detroit michigan" data-cases="35124" data-charges="31284" data-petitions="3578"><td class="bs-sec nw"><div class="rg-row-id"><a href="07.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/07.jpg?v=20261211" alt="Patrick V. McNamara Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t2 is-p2" aria-hidden="true"></span><a href="07.html">Region 07: Detroit</a><span class="rg-bldg" title="Patrick V. McNamara Federal Building">Patrick V. McNamara Federal Building</span></div></div></td><td class="rg-states">Michigan</td><td class="num">35,124</td><td class="num">31,284</td><td class="num">3,578</td></tr><tr data-code="08" data-search="region 08 08 cleveland ohio" data-cases="22909" data-charges="20301" data-petitions="2396"><td class="bs-sec nw"><div class="rg-row-id"><a href="08.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/08.jpg?v=20261211" alt="Anthony J. Celebrezze Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t3 is-p1" aria-hidden="true"></span><a href="08.html">Region 08: Cleveland</a><span class="rg-bldg" title="Anthony J. Celebrezze Federal Building">Anthony J. Celebrezze Federal Building</span></div></div></td><td class="rg-states">Ohio</td><td class="num">22,909</td><td class="num">20,301</td><td class="num">2,396</td></tr><tr data-code="09" data-search="region 09 09 cincinnati indiana, kentucky, ohio, west virginia" data-cases="27934" data-charges="24840" data-petitions="2876"><td class="bs-sec nw"><div class="rg-row-id"><a href="09.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/09.jpg?v=20261211" alt="John Weld Peck Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t1 is-p1" aria-hidden="true"></span><a href="09.html">Region 09: Cincinnati</a><span class="rg-bldg" title="John Weld Peck Federal Building">John Weld Peck Federal Building</span></div></div></td><td class="rg-states">Indiana, Kentucky, Ohio, West Virginia</td><td class="num">27,934</td><td class="num">24,840</td><td class="num">2,876</td></tr><tr data-code="10" data-search="region 10 10 atlanta alabama, georgia, kentucky, north carolina, south carolina, tennessee, virginia, west virginia" data-cases="35185" data-charges="32615" data-petitions="2498"><td class="bs-sec nw"><div class="rg-row-id"><a href="10.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/10.jpg?v=20261211" alt="401 West Peachtree Street NW" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t4 is-p0" aria-hidden="true"></span><a href="10.html">Region 10: Atlanta</a><span class="rg-bldg" title="401 West Peachtree Street NW">401 West Peachtree Street NW</span></div></div></td><td class="rg-states">Alabama, Georgia, Kentucky, North Carolina, South Carolina, Tennessee, Virginia, West Virginia</td><td class="num">35,185</td><td class="num">32,615</td><td class="num">2,498</td></tr><tr data-code="12" data-search="region 12 12 tampa florida, georgia, puerto rico, u.s. virgin islands" data-cases="30438" data-charges="27426" data-petitions="2826"><td class="bs-sec nw"><div class="rg-row-id"><a href="12.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/12.jpg?v=20261211" alt="One Tampa City Center (201 E Kennedy Blvd)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t3 is-p2" aria-hidden="true"></span><a href="12.html">Region 12: Tampa</a><span class="rg-bldg" title="One Tampa City Center (201 E Kennedy Blvd)">One Tampa City Center (201 E Kennedy Blvd)</span></div></div></td><td class="rg-states">Florida, Georgia, Puerto Rico, U.S. Virgin Islands</td><td class="num">30,438</td><td class="num">27,426</td><td class="num">2,826</td></tr><tr data-code="13" data-search="region 13 13 chicago illinois, indiana" data-cases="34810" data-charges="30053" data-petitions="4423"><td class="bs-sec nw"><div class="rg-row-id"><a href="13.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/13.jpg?v=20261211" alt="Dirksen Federal Building (219 S Dearborn St)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t4 is-p2" aria-hidden="true"></span><a href="13.html">Region 13: Chicago</a><span class="rg-bldg" title="Dirksen Federal Building (219 S Dearborn St)">Dirksen Federal Building (219 S Dearborn St)</span></div></div></td><td class="rg-states">Illinois, Indiana</td><td class="num">34,810</td><td class="num">30,053</td><td class="num">4,423</td></tr><tr data-code="14" data-search="region 14 14 st. louis iowa, illinois, kansas, missouri, nebraska, oklahoma" data-cases="24361" data-charges="21320" data-petitions="2864"><td class="bs-sec nw"><div class="rg-row-id"><a href="14.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/14.jpg?v=20261211" alt="Robert A. Young Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t2 is-p0" aria-hidden="true"></span><a href="14.html">Region 14: St. Louis</a><span class="rg-bldg" title="Robert A. Young Federal Building">Robert A. Young Federal Building</span></div></div></td><td class="rg-states">Iowa, Illinois, Kansas, Missouri, Nebraska, Oklahoma</td><td class="num">24,361</td><td class="num">21,320</td><td class="num">2,864</td></tr><tr data-code="15" data-search="region 15 15 new orleans alabama, arkansas, florida, louisiana, mississippi, tennessee" data-cases="23296" data-charges="21683" data-petitions="1558"><td class="bs-sec nw"><div class="rg-row-id"><a href="15.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/15.jpg?v=20261211" alt="F. Edward Hebert Federal Building (600 S Maestri Pl)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t0 is-p3" aria-hidden="true"></span><a href="15.html">Region 15: New Orleans</a><span class="rg-bldg" title="F. Edward Hebert Federal Building (600 S Maestri Pl)">F. Edward Hebert Federal Building (600 S Maestri Pl)</span></div></div></td><td class="rg-states">Alabama, Arkansas, Florida, Louisiana, Mississippi, Tennessee</td><td class="num">23,296</td><td class="num">21,683</td><td class="num">1,558</td></tr><tr data-code="16" data-search="region 16 16 fort worth arkansas, texas" data-cases="29407" data-charges="27311" data-petitions="2026"><td class="bs-sec nw"><div class="rg-row-id"><a href="16.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/16.jpg?v=20261211" alt="Fritz G. Lanham Federal Building (819 Taylor St)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t1 is-p2" aria-hidden="true"></span><a href="16.html">Region 16: Fort Worth</a><span class="rg-bldg" title="Fritz G. Lanham Federal Building (819 Taylor St)">Fritz G. Lanham Federal Building (819 Taylor St)</span></div></div></td><td class="rg-states">Arkansas, Texas</td><td class="num">29,407</td><td class="num">27,311</td><td class="num">2,026</td></tr><tr data-code="18" data-search="region 18 18 minneapolis iowa, michigan, minnesota, north dakota, south dakota, wisconsin" data-cases="26091" data-charges="21514" data-petitions="4205"><td class="bs-sec nw"><div class="rg-row-id"><a href="18.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/18.jpg?v=20261211" alt="Downtown Minneapolis Federal District (212 3rd Ave S)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t0 is-p2" aria-hidden="true"></span><a href="18.html">Region 18: Minneapolis</a><span class="rg-bldg" title="Downtown Minneapolis Federal District (212 3rd Ave S)">Downtown Minneapolis Federal District (212 3rd Ave S)</span></div></div></td><td class="rg-states">Iowa, Michigan, Minnesota, North Dakota, South Dakota, Wisconsin</td><td class="num">26,091</td><td class="num">21,514</td><td class="num">4,205</td></tr><tr data-code="19" data-search="region 19 19 seattle alaska, idaho, montana, oregon, washington" data-cases="31444" data-charges="25901" data-petitions="5138"><td class="bs-sec nw"><div class="rg-row-id"><a href="19.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/19.jpg?v=20261211" alt="Henry M. Jackson Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t2 is-p3" aria-hidden="true"></span><a href="19.html">Region 19: Seattle</a><span class="rg-bldg" title="Henry M. Jackson Federal Building">Henry M. Jackson Federal Building</span></div></div></td><td class="rg-states">Alaska, Idaho, Montana, Oregon, Washington</td><td class="num">31,444</td><td class="num">25,901</td><td class="num">5,138</td></tr><tr data-code="20" data-search="region 20 20 san francisco california, guam, hawaii" data-cases="29115" data-charges="26336" data-petitions="2561"><td class="bs-sec nw"><div class="rg-row-id"><a href="20.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/20.jpg?v=20261211" alt="Phillip Burton Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t1 is-p3" aria-hidden="true"></span><a href="20.html">Region 20: San Francisco</a><span class="rg-bldg" title="Phillip Burton Federal Building">Phillip Burton Federal Building</span></div></div></td><td class="rg-states">California, Guam, Hawaii</td><td class="num">29,115</td><td class="num">26,336</td><td class="num">2,561</td></tr><tr data-code="21" data-search="region 21 21 los angeles california" data-cases="24013" data-charges="20834" data-petitions="3002"><td class="bs-sec nw"><div class="rg-row-id"><a href="21.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/21.jpg?v=20261211" alt="Spring Street U.S. Courthouse (312 N Spring St)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t3 is-p1" aria-hidden="true"></span><a href="21.html">Region 21: Los Angeles</a><span class="rg-bldg" title="Spring Street U.S. Courthouse (312 N Spring St)">Spring Street U.S. Courthouse (312 N Spring St)</span></div></div></td><td class="rg-states">California</td><td class="num">24,013</td><td class="num">20,834</td><td class="num">3,002</td></tr><tr data-code="22" data-search="region 22 22 newark new jersey" data-cases="19590" data-charges="16524" data-petitions="2814"><td class="bs-sec nw"><div class="rg-row-id"><a href="22.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/22.jpg?v=20261211" alt="20 Washington Place, Newark" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t3 is-p3" aria-hidden="true"></span><a href="22.html">Region 22: Newark</a><span class="rg-bldg" title="20 Washington Place, Newark">20 Washington Place, Newark</span></div></div></td><td class="rg-states">New Jersey</td><td class="num">19,590</td><td class="num">16,524</td><td class="num">2,814</td></tr><tr data-code="25" data-search="region 25 25 indianapolis iowa, illinois, indiana, kentucky" data-cases="20484" data-charges="18196" data-petitions="2142"><td class="bs-sec nw"><div class="rg-row-id"><a href="25.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/25.jpg?v=20261211" alt="Minton-Capehart Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t5 is-p1" aria-hidden="true"></span><a href="25.html">Region 25: Indianapolis</a><span class="rg-bldg" title="Minton-Capehart Federal Building">Minton-Capehart Federal Building</span></div></div></td><td class="rg-states">Iowa, Illinois, Indiana, Kentucky</td><td class="num">20,484</td><td class="num">18,196</td><td class="num">2,142</td></tr><tr data-code="27" data-search="region 27 27 denver colorado, idaho, montana, nebraska, utah, wyoming" data-cases="17576" data-charges="15611" data-petitions="1836"><td class="bs-sec nw"><div class="rg-row-id"><a href="27.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/27.jpg?v=20261211" alt="Byron G. Rogers Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t3 is-p0" aria-hidden="true"></span><a href="27.html">Region 27: Denver</a><span class="rg-bldg" title="Byron G. Rogers Federal Building">Byron G. Rogers Federal Building</span></div></div></td><td class="rg-states">Colorado, Idaho, Montana, Nebraska, Utah, Wyoming</td><td class="num">17,576</td><td class="num">15,611</td><td class="num">1,836</td></tr><tr data-code="28" data-search="region 28 28 phoenix arizona, new mexico, nevada, texas" data-cases="27331" data-charges="24569" data-petitions="2654"><td class="bs-sec nw"><div class="rg-row-id"><a href="28.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/28.jpg?v=20261211" alt="Midtown Phoenix (2600 N Central Ave)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t0 is-p0" aria-hidden="true"></span><a href="28.html">Region 28: Phoenix</a><span class="rg-bldg" title="Midtown Phoenix (2600 N Central Ave)">Midtown Phoenix (2600 N Central Ave)</span></div></div></td><td class="rg-states">Arizona, New Mexico, Nevada, Texas</td><td class="num">27,331</td><td class="num">24,569</td><td class="num">2,654</td></tr><tr data-code="29" data-search="region 29 29 brooklyn new york" data-cases="24739" data-charges="20882" data-petitions="3617"><td class="bs-sec nw"><div class="rg-row-id"><a href="29.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/29.jpg?v=20261211" alt="One MetroTech Center, Brooklyn" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t4 is-p3" aria-hidden="true"></span><a href="29.html">Region 29: Brooklyn</a><span class="rg-bldg" title="One MetroTech Center, Brooklyn">One MetroTech Center, Brooklyn</span></div></div></td><td class="rg-states">New York</td><td class="num">24,739</td><td class="num">20,882</td><td class="num">3,617</td></tr><tr data-code="31" data-search="region 31 31 los angeles california" data-cases="23094" data-charges="20275" data-petitions="2619"><td class="bs-sec nw"><div class="rg-row-id"><a href="31.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/31.jpg?v=20261211" alt="West Los Angeles (11500 W Olympic Blvd)" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t5 is-p2" aria-hidden="true"></span><a href="31.html">Region 31: Los Angeles</a><span class="rg-bldg" title="West Los Angeles (11500 W Olympic Blvd)">West Los Angeles (11500 W Olympic Blvd)</span></div></div></td><td class="rg-states">California</td><td class="num">23,094</td><td class="num">20,275</td><td class="num">2,619</td></tr><tr data-code="32" data-search="region 32 32 oakland california, nevada" data-cases="21724" data-charges="18846" data-petitions="2714"><td class="bs-sec nw"><div class="rg-row-id"><a href="32.html" style="border:0"><img class="rg-thumb" src="../assets/img/regions/32.jpg?v=20261211" alt="Ronald V. Dellums Federal Building" loading="lazy" width="62" height="44"></a><div class="rg-row-txt"><span class="rg-dot is-t4 is-p1" aria-hidden="true"></span><a href="32.html">Region 32: Oakland</a><span class="rg-bldg" title="Ronald V. Dellums Federal Building">Ronald V. Dellums Federal Building</span></div></div></td><td class="rg-states">California, Nevada</td><td class="num">21,724</td><td class="num">18,846</td><td class="num">2,714</td></tr>
+    </tbody>
+  </table>
+</div>
+<footer class="site-footer">
+  <p class="sf-disc"><b>Not a government site.</b><br>Independent public-record index; nlrb.fyi is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>).</p>
+  <div class="sf-links"><a href="../sources.html#credits">Sources &amp; credits</a><span class="sf-sep">&middot;</span><a href="mailto:corrections@nlrb.fyi">corrections@nlrb.fyi</a></div>
+</footer>
+</main><script id="rg-mapdata" type="application/json">{"regions":{"01":{"code":"01","city":"Boston","tone":0,"pat":0,"states":["CT","MA","ME","NH","RI","VT"],"statesText":"Connecticut, Massachusetts, Maine, New Hampshire, Rhode Island, Vermont","cases":37175,"charges":32102,"petitions":4670,"ax":853.5,"ay":150.1,"lx":853.5,"ly":150.1,"img":"../assets/img/regions/01.jpg?v=20261211","bldg":"Thomas P. O'Neill Jr. Federal Building"},"02":{"code":"02","city":"New York","tone":2,"pat":1,"states":["NY"],"statesText":"New York","cases":28930,"charges":25631,"petitions":3053,"ax":818.6,"ay":194.8,"lx":835.0,"ly":179.0,"img":"../assets/img/regions/02.jpg?v=20261211","bldg":"Jacob K. Javits Federal Building (26 Federal Plaza)"},"03":{"code":"03","city":"Buffalo","tone":1,"pat":0,"states":["NY","VT"],"statesText":"New York, Vermont","cases":19023,"charges":15946,"petitions":2761,"ax":735.7,"ay":164.9,"lx":735.7,"ly":164.9,"img":"../assets/img/regions/03.jpg?v=20261211","bldg":"Buffalo City Hall & Niagara Square (near 130 S Elmwood Ave)"},"04":{"code":"04","city":"Philadelphia","tone":5,"pat":0,"states":["DE","NJ","PA"],"statesText":"Delaware, New Jersey, Pennsylvania","cases":29346,"charges":24620,"petitions":4425,"ax":803.6,"ay":212.2,"lx":811.0,"ly":221.0,"img":"../assets/img/regions/04.jpg?v=20261211","bldg":"Wanamaker Building (100 E Penn Square)"},"05":{"code":"05","city":"Baltimore","tone":0,"pat":1,"states":["DC","DE","MD","PA","VA","WV"],"statesText":"District of Columbia, Delaware, Maryland, Pennsylvania, Virginia, West Virginia","cases":31508,"charges":26920,"petitions":4261,"ax":784.0,"ay":231.5,"lx":784.0,"ly":231.5,"img":"../assets/img/regions/05.jpg?v=20261211","bldg":"Edward A. Garmatz U.S. Courthouse"},"06":{"code":"06","city":"Pittsburgh","tone":4,"pat":1,"states":["MD","PA","VA","WV"],"statesText":"Maryland, Pennsylvania, Virginia, West Virginia","cases":18968,"charges":16186,"petitions":2533,"ax":727.8,"ay":217.9,"lx":727.8,"ly":217.9,"img":"../assets/img/regions/06.jpg?v=20261211","bldg":"William S. Moorhead Federal Building"},"07":{"code":"07","city":"Detroit","tone":2,"pat":2,"states":["MI"],"statesText":"Michigan","cases":35124,"charges":31284,"petitions":3578,"ax":674.3,"ay":185.3,"lx":674.3,"ly":185.3,"img":"../assets/img/regions/07.jpg?v=20261211","bldg":"Patrick V. McNamara Federal Building"},"08":{"code":"08","city":"Cleveland","tone":3,"pat":1,"states":["OH"],"statesText":"Ohio","cases":22909,"charges":20301,"petitions":2396,"ax":698.4,"ay":200.8,"lx":698.4,"ly":200.8,"img":"../assets/img/regions/08.jpg?v=20261211","bldg":"Anthony J. Celebrezze Federal Building"},"09":{"code":"09","city":"Cincinnati","tone":1,"pat":1,"states":["IN","KY","OH","WV"],"statesText":"Indiana, Kentucky, Ohio, West Virginia","cases":27934,"charges":24840,"petitions":2876,"ax":661.4,"ay":254.9,"lx":661.4,"ly":254.9,"img":"../assets/img/regions/09.jpg?v=20261211","bldg":"John Weld Peck Federal Building"},"10":{"code":"10","city":"Atlanta","tone":4,"pat":0,"states":["AL","GA","KY","NC","SC","TN","VA","WV"],"statesText":"Alabama, Georgia, Kentucky, North Carolina, South Carolina, Tennessee, Virginia, West Virginia","cases":35185,"charges":32615,"petitions":2498,"ax":676.3,"ay":365.7,"lx":676.3,"ly":365.7,"img":"../assets/img/regions/10.jpg?v=20261211","bldg":"401 West Peachtree Street NW"},"12":{"code":"12","city":"Tampa","tone":3,"pat":2,"states":["FL","GA","PR","VI"],"statesText":"Florida, Georgia, Puerto Rico, U.S. Virgin Islands","cases":30438,"charges":27426,"petitions":2826,"ax":726.0,"ay":479.7,"lx":726.0,"ly":479.7,"img":"../assets/img/regions/12.jpg?v=20261211","bldg":"One Tampa City Center (201 E Kennedy Blvd)"},"13":{"code":"13","city":"Chicago","tone":4,"pat":2,"states":["IL","IN"],"statesText":"Illinois, Indiana","cases":34810,"charges":30053,"petitions":4423,"ax":606.5,"ay":204.3,"lx":606.5,"ly":204.3,"img":"../assets/img/regions/13.jpg?v=20261211","bldg":"Dirksen Federal Building (219 S Dearborn St)"},"14":{"code":"14","city":"St. Louis","tone":2,"pat":0,"states":["IA","IL","KS","MO","NE","OK"],"statesText":"Iowa, Illinois, Kansas, Missouri, Nebraska, Oklahoma","cases":24361,"charges":21320,"petitions":2864,"ax":571.6,"ay":273.6,"lx":571.6,"ly":273.6,"img":"../assets/img/regions/14.jpg?v=20261211","bldg":"Robert A. Young Federal Building"},"15":{"code":"15","city":"New Orleans","tone":0,"pat":3,"states":["AL","AR","FL","LA","MS","TN"],"statesText":"Alabama, Arkansas, Florida, Louisiana, Mississippi, Tennessee","cases":23296,"charges":21683,"petitions":1558,"ax":587.9,"ay":450.9,"lx":587.9,"ly":450.9,"img":"../assets/img/regions/15.jpg?v=20261211","bldg":"F. Edward Hebert Federal Building (600 S Maestri Pl)"},"16":{"code":"16","city":"Fort Worth","tone":1,"pat":2,"states":["AR","TX"],"statesText":"Arkansas, Texas","cases":29407,"charges":27311,"petitions":2026,"ax":456.8,"ay":397.8,"lx":456.8,"ly":397.8,"img":"../assets/img/regions/16.jpg?v=20261211","bldg":"Fritz G. Lanham Federal Building (819 Taylor St)"},"18":{"code":"18","city":"Minneapolis","tone":0,"pat":2,"states":["IA","MI","MN","ND","SD","WI"],"statesText":"Iowa, Michigan, Minnesota, North Dakota, South Dakota, Wisconsin","cases":26091,"charges":21514,"petitions":4205,"ax":519.7,"ay":144.6,"lx":519.7,"ly":144.6,"img":"../assets/img/regions/18.jpg?v=20261211","bldg":"Downtown Minneapolis Federal District (212 3rd Ave S)"},"19":{"code":"19","city":"Seattle","tone":2,"pat":3,"states":["AK","ID","MT","OR","WA"],"statesText":"Alaska, Idaho, Montana, Oregon, Washington","cases":31444,"charges":25901,"petitions":5138,"ax":116.4,"ay":39.9,"lx":116.4,"ly":39.9,"img":"../assets/img/regions/19.jpg?v=20261211","bldg":"Henry M. Jackson Federal Building"},"20":{"code":"20","city":"San Francisco","tone":1,"pat":3,"states":["CA","GU","HI"],"statesText":"California, Guam, Hawaii","cases":29115,"charges":26336,"petitions":2561,"ax":49.8,"ay":233.7,"lx":39.0,"ly":229.0,"img":"../assets/img/regions/20.jpg?v=20261211","bldg":"Phillip Burton Federal Building"},"21":{"code":"21","city":"Los Angeles","tone":3,"pat":1,"states":["CA"],"statesText":"California","cases":24013,"charges":20834,"petitions":3002,"ax":103.8,"ay":327.8,"lx":117.0,"ly":338.0,"img":"../assets/img/regions/21.jpg?v=20261211","bldg":"Spring Street U.S. Courthouse (312 N Spring St)"},"22":{"code":"22","city":"Newark","tone":3,"pat":3,"states":["NJ"],"statesText":"New Jersey","cases":19590,"charges":16524,"petitions":2814,"ax":814.8,"ay":194.4,"lx":800.0,"ly":186.0,"img":"../assets/img/regions/22.jpg?v=20261211","bldg":"20 Washington Place, Newark"},"25":{"code":"25","city":"Indianapolis","tone":5,"pat":1,"states":["IA","IL","IN","KY"],"statesText":"Iowa, Illinois, Indiana, Kentucky","cases":20484,"charges":18196,"petitions":2142,"ax":634.3,"ay":244.7,"lx":634.3,"ly":244.7,"img":"../assets/img/regions/25.jpg?v=20261211","bldg":"Minton-Capehart Federal Building"},"27":{"code":"27","city":"Denver","tone":3,"pat":0,"states":["CO","ID","MT","NE","UT","WY"],"statesText":"Colorado, Idaho, Montana, Nebraska, Utah, Wyoming","cases":17576,"charges":15611,"petitions":1836,"ax":340.9,"ay":246.5,"lx":340.9,"ly":246.5,"img":"../assets/img/regions/27.jpg?v=20261211","bldg":"Byron G. Rogers Federal Building"},"28":{"code":"28","city":"Phoenix","tone":0,"pat":0,"states":["AZ","NM","NV","TX"],"statesText":"Arizona, New Mexico, Nevada, Texas","cases":27331,"charges":24569,"petitions":2654,"ax":207.1,"ay":358.5,"lx":207.1,"ly":358.5,"img":"../assets/img/regions/28.jpg?v=20261211","bldg":"Midtown Phoenix (2600 N Central Ave)"},"29":{"code":"29","city":"Brooklyn","tone":4,"pat":3,"states":["NY"],"statesText":"New York","cases":24739,"charges":20882,"petitions":3617,"ax":818.6,"ay":195.4,"lx":837.0,"ly":204.0,"img":"../assets/img/regions/29.jpg?v=20261211","bldg":"One MetroTech Center, Brooklyn"},"31":{"code":"31","city":"Los Angeles","tone":5,"pat":2,"states":["CA"],"statesText":"California","cases":23094,"charges":20275,"petitions":2619,"ax":103.8,"ay":327.8,"lx":91.0,"ly":317.0,"img":"../assets/img/regions/31.jpg?v=20261211","bldg":"West Los Angeles (11500 W Olympic Blvd)"},"32":{"code":"32","city":"Oakland","tone":4,"pat":1,"states":["CA","NV"],"statesText":"California, Nevada","cases":21724,"charges":18846,"petitions":2714,"ax":62.5,"ay":236.4,"lx":73.0,"ly":241.0,"img":"../assets/img/regions/32.jpg?v=20261211","bldg":"Ronald V. Dellums Federal Building"}},"states":{"CT":["01"],"MA":["01"],"ME":["01"],"NH":["01"],"RI":["01"],"VT":["01","03"],"NY":["02","03","29"],"DE":["04","05"],"NJ":["04","22"],"PA":["04","05","06"],"DC":["05"],"MD":["05","06"],"VA":["05","06","10"],"WV":["05","06","09","10"],"MI":["07","18"],"OH":["08","09"],"IN":["09","13","25"],"KY":["09","10","25"],"AL":["10","15"],"GA":["10","12"],"NC":["10"],"SC":["10"],"TN":["10","15"],"FL":["12","15"],"PR":["12"],"VI":["12"],"IL":["13","14","25"],"IA":["14","18","25"],"KS":["14"],"MO":["14"],"NE":["14","27"],"OK":["14"],"AR":["15","16"],"LA":["15"],"MS":["15"],"TX":["16","28"],"MN":["18"],"ND":["18"],"SD":["18"],"WI":["18"],"AK":["19"],"ID":["19","27"],"MT":["19","27"],"OR":["19"],"WA":["19"],"CA":["20","21","31","32"],"GU":["20"],"HI":["20"],"CO":["27"],"UT":["27"],"WY":["27"],"AZ":["28"],"NM":["28"],"NV":["28","32"]},"stateNames":{"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","DC":"District of Columbia","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming","PR":"Puerto Rico","VI":"U.S. Virgin Islands","GU":"Guam","AS":"American Samoa","MP":"Northern Mariana Islands"},"splitPolys":{"AL":[["10","M606.5,395.8L606.5,339.0L677.0,339.0L677.0,392.5Z"],["15","M606.5,395.8L677.0,392.5L677.0,448.5L606.5,448.5Z"]],"AR":[["15","M498.5,346.8L498.5,314.0L589.0,314.0L589.0,396.5L562.0,396.5Z"],["16","M498.5,346.8L562.0,396.5L498.5,396.5Z"]],"CA":[["20","M40.5,240.1L40.5,139.5L179.5,139.5L179.5,214.0Z"],["21","M40.5,369.1L179.5,283.6L179.5,371.5L40.5,371.5Z"],["31","M40.5,369.1L40.5,304.0L179.5,245.2L179.5,283.6Z"],["32","M40.5,304.0L40.5,240.1L179.5,214.0L179.5,245.2Z"]],"DE":[["04","M791.0,233.3L791.0,213.0L816.0,213.0L816.0,223.0Z"],["05","M791.0,233.3L816.0,223.0L816.0,249.5L791.0,249.5Z"]],"FL":[["12","M719.5,416.0L780.5,416.0L780.5,552.5L657.2,552.5Z"],["15","M623.5,416.0L719.5,416.0L657.2,552.5L623.5,552.5Z"]],"GA":[["10","M649.5,421.5L649.5,333.5L746.5,333.5L746.5,367.7Z"],["12","M649.5,421.5L746.5,367.7L746.5,434.0L649.5,434.0Z"]],"IA":[["14","M466.5,169.5L486.3,169.5L520.0,242.5L466.5,242.5Z"],["18","M486.3,169.5L551.9,169.5L530.9,242.5L520.0,242.5Z"],["25","M551.9,169.5L573.0,169.5L573.0,242.5L530.9,242.5Z"]],"ID":[["19","M159.0,114.9L159.0,27.0L264.5,27.0L264.5,109.4Z"],["27","M159.0,114.9L264.5,109.4L264.5,192.5L159.0,192.5Z"]],"IL":[["13","M571.7,187.0L619.0,187.0L619.0,243.6Z"],["14","M546.0,245.4L619.0,247.4L619.0,310.5L546.0,310.5Z"],["25","M546.0,245.4L546.0,187.0L571.7,187.0L619.0,243.6L619.0,247.4Z"]],"IN":[["09","M603.5,268.7L661.5,243.2L661.5,292.5L603.5,292.5Z"],["13","M603.5,238.8L603.5,197.5L655.3,197.5Z"],["25","M603.5,268.7L603.5,238.8L655.3,197.5L661.5,197.5L661.5,243.2Z"]],"KY":[["09","M646.9,296.8L634.7,251.0L710.0,251.0L710.0,321.0L660.5,321.0Z"],["10","M581.5,292.5L646.9,296.8L660.5,321.0L581.5,321.0Z"],["25","M581.5,292.5L581.5,251.0L634.7,251.0L646.9,296.8Z"]],"MD":[["05","M767.1,216.0L816.0,216.0L816.0,261.0L764.4,261.0Z"],["06","M734.0,216.0L767.1,216.0L764.4,261.0L734.0,261.0Z"]],"MI":[["07","M687.0,88.0L687.0,208.5L561.0,208.5Z"],["18","M555.0,70.5L687.0,70.5L687.0,88.0L561.0,208.5L555.0,208.5Z"]],"MT":[["19","M199.5,29.5L291.7,29.5L265.6,143.5L199.5,143.5Z"],["27","M291.7,29.5L374.0,29.5L374.0,143.5L265.6,143.5Z"]],"NE":[["14","M424.9,176.5L495.0,176.5L495.0,252.0L405.5,252.0Z"],["27","M352.0,176.5L424.9,176.5L405.5,252.0L352.0,252.0Z"]],"NJ":[["04","M794.5,202.7L824.5,209.3L824.5,237.5L794.5,237.5Z"],["22","M794.5,202.7L794.5,179.5L824.5,179.5L824.5,209.3Z"]],"NV":[["28","M99.5,273.1L211.5,223.6L211.5,325.5L99.5,325.5Z"],["32","M99.5,273.1L99.5,157.0L211.5,157.0L211.5,223.6Z"]],"NY":[["02","M844.2,101.0L852.0,101.0L852.0,127.6L813.1,203.0L776.0,203.0Z"],["03","M720.5,101.0L844.2,101.0L776.0,203.0L720.5,203.0Z"],["29","M852.0,127.6L852.0,203.0L813.1,203.0Z"]],"OH":[["08","M646.5,206.4L646.5,184.0L723.0,184.0L723.0,250.4Z"],["09","M646.5,206.4L723.0,250.4L723.0,270.0L646.5,270.0Z"]],"PA":[["04","M762.2,180.3L761.3,168.5L813.0,168.5L813.0,238.0L799.8,238.0Z"],["05","M762.2,180.3L799.8,238.0L750.2,238.0Z"],["06","M710.5,168.5L761.3,168.5L762.2,180.3L750.2,238.0L710.5,238.0Z"]],"TN":[["10","M621.3,297.0L718.0,297.0L718.0,353.0L635.4,353.0Z"],["15","M571.0,297.0L621.3,297.0L635.4,353.0L571.0,353.0Z"]],"TX":[["16","M397.8,312.5L527.5,312.5L527.5,544.5L362.2,544.5Z"],["28","M291.0,312.5L397.8,312.5L362.2,544.5L291.0,544.5Z"]],"VA":[["05","M740.8,252.1L759.4,229.5L815.0,229.5L815.0,309.5L777.5,309.5Z"],["06","M677.5,255.4L677.5,229.5L759.4,229.5L740.8,252.1Z"],["10","M677.5,255.4L740.8,252.1L777.5,309.5L677.5,309.5Z"]],"VT":[["01","M808.3,94.5L838.0,94.5L838.0,149.7Z"],["03","M802.5,94.5L808.3,94.5L838.0,149.7L838.0,154.5L802.5,154.5Z"]],"WV":[["05","M741.3,256.3L737.6,211.5L770.5,211.5L770.5,278.7Z"],["06","M724.1,258.1L689.5,239.8L689.5,211.5L737.6,211.5L741.3,256.3Z"],["09","M689.5,239.8L724.1,258.1L705.3,292.5L689.5,292.5Z"],["10","M724.1,258.1L741.3,256.3L770.5,278.7L770.5,292.5L705.3,292.5Z"]]},"zooms":[["All US","-70 0 1000 600"],["Northeast","621 26 370 222"],["Midwest","277 35 521 312"],["South","240 192 633 380"],["West","-167 -17 766 459"]]}</script><script>(function(){
+var tbl=document.getElementById("rg-tbl"),tbody=tbl&&tbl.tBodies[0],q=document.getElementById("rg-q"),
+    cnt=document.getElementById("rg-count"),
+    ths=tbl?tbl.querySelectorAll("th.sortable"):[],sortKey="code",sortDir="asc",
+    lockedRegion=null,mdEl=document.getElementById("rg-mapdata"),MD=mdEl?JSON.parse(mdEl.textContent):null;
+if(!tbody)return;
+var rows=Array.prototype.slice.call(tbody.rows);
+function fmt(n){return Number(n).toLocaleString("en-US");}
+function apply(){
+  var term=(q?q.value:"").trim().toLowerCase(),shown=0;
+  rows.forEach(function(tr){
+    var code=tr.getAttribute("data-code");
+    var okView=!lockedRegion||code===lockedRegion;
+    var okQ=!term||tr.getAttribute("data-search").indexOf(term)!==-1;
+    var show=okView&&okQ;
+    tr.classList.toggle("rg-hidden",!show);
+    if(show)shown++;
+  });
+  var lbl=lockedRegion&&MD&&MD.regions[lockedRegion]?("Region "+lockedRegion+" ("+MD.regions[lockedRegion].city+")"):"regional offices";
+  if(cnt)cnt.textContent="Showing "+shown+" "+lbl+(term?" matching \u201c"+q.value.trim()+"\u201d":"");
+}
+function sortRows(key){
+  if(sortKey===key){sortDir=sortDir==="asc"?"desc":"asc";}
+  else{sortKey=key;sortDir=(key==="code")?"asc":"desc";}
+  rows.sort(function(a,b){
+    var av=a.getAttribute("data-"+sortKey),bv=b.getAttribute("data-"+sortKey);
+    var d=(sortKey==="code")?av.localeCompare(bv):((+av)-(+bv));
+    return sortDir==="asc"?d:-d;
+  });
+  rows.forEach(function(tr){tbody.appendChild(tr);});
+  ths.forEach(function(th){
+    var on=th.getAttribute("data-sort")===sortKey;
+    th.classList.toggle("is-sort",on);
+    var ar=th.querySelector(".ar");
+    if(ar)ar.innerHTML=on?(sortDir==="asc"?"&uarr;":"&darr;"):"&#8597;";
+  });
+}
+if(q)q.addEventListener("input",apply);
+ths.forEach(function(th){th.addEventListener("click",function(){sortRows(th.getAttribute("data-sort"));});});
+
+/* ---- Interactive US regional territory map */
+if(!MD)return;
+var svg=document.getElementById("rg-svg"),defs=document.getElementById("rg-defs"),
+    gSt=document.getElementById("rg-states"),gOut=document.getElementById("rg-outlines"),
+    gLd=document.getElementById("rg-leaders"),gPn=document.getElementById("rg-pins"),
+    info=document.getElementById("rg-mapinfo"),zBtns=document.querySelectorAll(".rg-zooms button"),
+    NS="http://www.w3.org/2000/svg",terEls=[],pinEls={},
+    defaultInfo="<span>Hover any <b>colored region</b>, <b>badge</b>, or <b>table row</b> to isolate its territory &middot; Click a <b>region</b> on the map to filter the table, or click its <b>badge</b> to open its page.</span>";
+
+function setInfo(html){if(info)info.innerHTML=html;}
+function clearHi(){
+  terEls.forEach(function(el){el.classList.remove("is-hi","is-dim");});
+  Object.keys(pinEls).forEach(function(k){pinEls[k].forEach(function(el){el.classList.remove("is-hi","is-dim");});});
+}
+function hiRegion(code,isLocked){
+  var r=MD.regions[code];if(!r)return;
+  clearHi();
+  terEls.forEach(function(el){
+    var on=el.getAttribute("data-rc")===code;
+    el.classList.toggle("is-hi",on);
+    el.classList.toggle("is-dim",!on);
+  });
+  Object.keys(pinEls).forEach(function(k){
+    pinEls[k].forEach(function(el){
+      el.classList.toggle("is-hi",k===code);
+      el.classList.toggle("is-dim",k!==code);
+    });
+  });
+  var clr=isLocked?"<button type=\"button\" class=\"rg-clear\" id=\"rg-clr\">Show all regions</button>":"";
+  var thumb=r.img?("<img class=\"rg-mapthumb\" src=\""+r.img+"\" alt=\""+(r.bldg||r.city)+"\">"):"";
+  setInfo("<span class=\"rg-mapinfo-main\">"+thumb+"<span><b>Region "+r.code+": "+r.city+"</b> &middot; Covers "+r.statesText+" &middot; "+fmt(r.cases)+" cases ("+fmt(r.charges)+" charges, "+fmt(r.petitions)+" petitions)</span></span><span style=\"display:inline-flex;gap:10px;align-items:center\"><a href=\""+r.code+".html\">Open Region "+r.code+" &rarr;</a>"+clr+"</span>");
+  var cb=document.getElementById("rg-clr");
+  if(cb)cb.addEventListener("click",function(){lockedRegion=null;resetMap();apply();});
+}
+function resetMap(){
+  if(lockedRegion){hiRegion(lockedRegion,true);return;}
+  clearHi();
+  setInfo(defaultInfo);
+}
+window.__rgResetMap=resetMap;
+
+zBtns.forEach(function(b){
+  b.addEventListener("click",function(){
+    if(svg)svg.setAttribute("viewBox",b.getAttribute("data-vb"));
+    zBtns.forEach(function(x){x.classList.toggle("on",x===b);});
+  });
+});
+
+rows.forEach(function(tr){
+  var code=tr.getAttribute("data-code");
+  if(!MD.regions[code])return;
+  tr.addEventListener("mouseenter",function(){if(!lockedRegion)hiRegion(code,false);});
+  tr.addEventListener("mouseleave",function(){if(!lockedRegion)resetMap();});
+});
+
+function bindTer(el,code){
+  el.setAttribute("data-rc",code);
+  el.addEventListener("mouseenter",function(){if(!lockedRegion)hiRegion(code,false);});
+  el.addEventListener("mouseleave",function(){if(!lockedRegion)resetMap();});
+  el.addEventListener("click",function(){
+    lockedRegion=(lockedRegion===code)?null:code;
+    if(lockedRegion){hiRegion(lockedRegion,true);}else{resetMap();}
+    apply();
+  });
+  terEls.push(el);
+}
+
+fetch("../assets/us_states.json").then(function(res){return res.json();}).then(function(us){
+  var baseFills=["#5b9bd5","#f4a236","#8e7cc3","#4dbbd5","#f2d06b","#c77da6","#7f95ad"];
+  var madePat={};
+  function patFill(tone,pat){
+    if(!pat)return null;
+    var id="rg-p-"+tone+"-"+pat;
+    if(!madePat[id]){
+      madePat[id]=true;
+      var pEl=document.createElementNS(NS,"pattern");
+      pEl.setAttribute("id",id);pEl.setAttribute("width","8");pEl.setAttribute("height","8");
+      pEl.setAttribute("patternUnits","userSpaceOnUse");
+      if(pat===1)pEl.setAttribute("patternTransform","rotate(45)");
+      else if(pat===2)pEl.setAttribute("patternTransform","rotate(-45)");
+      var bg=document.createElementNS(NS,"rect");
+      bg.setAttribute("width","8");bg.setAttribute("height","8");bg.setAttribute("fill",baseFills[tone]||baseFills[0]);
+      var ln=document.createElementNS(NS,"rect");
+      ln.setAttribute("x","0");ln.setAttribute("y","0");
+      if(pat===3){ln.setAttribute("width","8");ln.setAttribute("height","2.4");}
+      else{ln.setAttribute("width","2.6");ln.setAttribute("height","8");}
+      ln.setAttribute("fill",pat===2?"rgba(12,14,17,0.20)":"rgba(255,255,255,0.36)");
+      pEl.appendChild(bg);pEl.appendChild(ln);
+      if(defs)defs.appendChild(pEl);
+    }
+    return "url(#"+id+")";
+  }
+  function styleTer(p,rc){
+    var rm=MD.regions[rc]||{};
+    var tone=rm.tone||0,pat=rm.pat||0;
+    p.setAttribute("class","rg-ter is-t"+tone);
+    var pf=patFill(tone,pat);
+    if(pf)p.style.fill=pf;
+  }
+  Object.keys(us).sort().forEach(function(sc){
+    var splits=MD.splitPolys&&MD.splitPolys[sc];
+    if(splits&&splits.length){
+      var cp=document.createElementNS(NS,"clipPath");
+      cp.setAttribute("id","rg-clip-"+sc);
+      var cpp=document.createElementNS(NS,"path");
+      cpp.setAttribute("d",us[sc]);
+      cp.appendChild(cpp);
+      if(defs)defs.appendChild(cp);
+      var g=document.createElementNS(NS,"g");
+      g.setAttribute("clip-path","url(#rg-clip-"+sc+")");
+      splits.forEach(function(pair){
+        var rc=pair[0],dStr=pair[1];
+        var p=document.createElementNS(NS,"path");
+        p.setAttribute("d",dStr);
+        styleTer(p,rc);
+        bindTer(p,rc);
+        g.appendChild(p);
+      });
+      gSt.appendChild(g);
+    }else{
+      var codes=MD.states[sc]||[];
+      var rc=codes[0]||"01";
+      var p=document.createElementNS(NS,"path");
+      p.setAttribute("d",us[sc]);
+      styleTer(p,rc);
+      bindTer(p,rc);
+      gSt.appendChild(p);
+    }
+    var o1=document.createElementNS(NS,"path");
+    o1.setAttribute("d",us[sc]);o1.setAttribute("class","rg-st-line");
+    gOut.appendChild(o1);
+    var o2=document.createElementNS(NS,"path");
+    o2.setAttribute("d",us[sc]);o2.setAttribute("class","rg-st-outer");
+    gOut.appendChild(o2);
+  });
+  function addPin(r,x,y,radius,ariaSuffix){
+    var a=document.createElementNS(NS,"a");
+    a.setAttribute("href",r.code+".html");
+    a.setAttribute("class","rg-pin is-t"+(r.tone||0));
+    a.setAttribute("aria-label","Region "+r.code+": "+r.city+(ariaSuffix||""));
+    a.setAttribute("transform","translate("+x+","+y+")");
+    var c=document.createElementNS(NS,"circle");
+    c.setAttribute("r",String(radius));
+    var t=document.createElementNS(NS,"text");
+    t.textContent=r.code;
+    a.appendChild(c);a.appendChild(t);
+    a.addEventListener("mouseenter",function(){hiRegion(r.code,lockedRegion===r.code);});
+    a.addEventListener("mouseleave",function(){resetMap();});
+    gPn.appendChild(a);
+    if(!pinEls[r.code])pinEls[r.code]=[];
+    pinEls[r.code].push(a);
+  }
+  Object.keys(MD.regions).sort().forEach(function(code){
+    var r=MD.regions[code];
+    if(r.lx==null||r.ly==null)return;
+    if(Math.hypot(r.lx-r.ax,r.ly-r.ay)>4){
+      var ln=document.createElementNS(NS,"line");
+      ln.setAttribute("x1",r.ax);ln.setAttribute("y1",r.ay);
+      ln.setAttribute("x2",r.lx);ln.setAttribute("y2",r.ly);
+      ln.setAttribute("class","rg-leader");
+      gLd.appendChild(ln);
+    }
+    addPin(r,r.lx,r.ly,10.5,"");
+  });
+  [["19",116,496," (Alaska)"],["20",346,554," (Hawaii)"],["12",852,559," (Puerto Rico)"]].forEach(function(it){
+    var r=MD.regions[it[0]];
+    if(r)addPin(r,it[1],it[2],9.5,it[3]);
+  });
+});
+})();</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "slug": "weather-one-services",
+  "company": "Weather One Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "FAA contract weather observation provider",
+    "as_of": "2012-08-14",
+    "source": "U.S. Department of Transportation",
+    "url": "https://www.transportation.gov/sites/dot.gov/files/docs/fy2012_service_contract_inventory_report_rvsd_format_12-12-12.pdf"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 437
+}

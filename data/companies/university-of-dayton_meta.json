@@ -1,0 +1,39 @@
+{
+  "slug": "university-of-dayton",
+  "company": "University of Dayton",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 25,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      2
+    ],
+    [
+      "University of Dayton Police Officers Association",
+      1
+    ],
+    [
+      "University of Dayton Communications Officers Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 25
+  },
+  "json_gzip_bytes": 932
+}

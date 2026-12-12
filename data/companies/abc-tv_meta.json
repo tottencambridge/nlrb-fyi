@@ -1,0 +1,56 @@
+{
+  "slug": "abc-tv",
+  "company": "ABC (American Broadcasting Company)",
+  "unit_noun": "owned-and-operated stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6679,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 20,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "National Association of Broadcast Employees & Technicians (NABET)",
+      5
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "American Federation of Television & Radio Artists (AFTRA)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Screen Directors Guild",
+      1
+    ],
+    [
+      "National Association of Broadcast Employees and Technicians Local 16",
+      1
+    ],
+    [
+      "SAG-AFTRA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 17,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 6677,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 191724
+}

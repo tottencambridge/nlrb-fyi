@@ -1,0 +1,35 @@
+{
+  "slug": "w-w-grainger",
+  "company": "W.W. Grainger",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 374,
+    "label": "North American industrial supply branches plus regional distribution centers",
+    "as_of": "2025-12-31",
+    "source": "W.W. Grainger Form 10-K (SEC)",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000277135"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 531,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 530,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 16653
+}

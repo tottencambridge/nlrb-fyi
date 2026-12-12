@@ -1,0 +1,38 @@
+{
+  "slug": "telecare",
+  "company": "Telecare Corporation",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      6
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 4,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 6,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3,
+    "open:no_election": 45,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2349
+}

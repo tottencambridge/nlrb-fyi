@@ -1,0 +1,33 @@
+{
+  "slug": "berkshire-hathaway-energy",
+  "company": "Berkshire Hathaway Energy",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 10,
+    "label": "major utility, pipeline, transmission, and renewable energy businesses",
+    "as_of": "2025",
+    "source": "Berkshire Hathaway Energy Company Form 10-K (SEC CIK 0001081316)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001081316&type=10-K"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 368
+}

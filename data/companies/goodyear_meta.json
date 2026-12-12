@@ -1,0 +1,68 @@
+{
+  "slug": "goodyear",
+  "company": "Goodyear Tire & Rubber",
+  "unit_noun": "outlets",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 970,
+    "label": "retail outlets (785) and Wingfoot commercial centers (185)",
+    "as_of": "2006-12-31",
+    "source": "Goodyear 2006 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/42582/000095015207001224/l24626ae10vk.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1440,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 63,
+  "mapped_r_cases": 57,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      30
+    ],
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "United Rubber, Cork, Linoleum & Plastic Workers of America (URW)",
+      4
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "Union code 053",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 23,
+    "D_city_centroid_fallback": 32,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 9,
+    "open:no_election": 1424,
+    "open:voted_no_or_decert": 12,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 45330
+}

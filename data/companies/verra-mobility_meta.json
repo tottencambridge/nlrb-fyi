@@ -1,0 +1,28 @@
+{
+  "slug": "verra-mobility",
+  "company": "Verra Mobility (American Traffic Solutions)",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "smart mobility operating segments (Commercial Services, Government Solutions, and Parking Solutions)",
+    "as_of": "2025",
+    "source": "Verra Mobility Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001682745"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 5
+  },
+  "json_gzip_bytes": 462
+}

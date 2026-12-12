@@ -1,0 +1,60 @@
+{
+  "slug": "upenn",
+  "company": "University of Pennsylvania / Penn Medicine",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 117,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 25,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "International Brotherhood of Firemen and Oilers (IBFO)",
+      1
+    ],
+    [
+      "NUHHCE, District 1199C",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 22,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 113,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 4003
+}

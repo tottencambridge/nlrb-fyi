@@ -1,0 +1,34 @@
+{
+  "slug": "foremost-farms-usa",
+  "company": "Foremost Farms USA",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "Drivers, Warehouse and Dairy Employees, Local Union No. 695",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 946
+}

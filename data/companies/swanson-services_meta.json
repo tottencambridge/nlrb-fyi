@@ -1,0 +1,37 @@
+{
+  "slug": "swanson-services",
+  "company": "Swanson Services Corporation",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "correctional commissary provider",
+    "as_of": "2026-01-01",
+    "source": "Jefferson County NY",
+    "url": "https://www.jeffersoncountyny.gov/departments/SheriffsOffice/correctional-facility"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "LEOSU (Law Enforcement Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 483
+}

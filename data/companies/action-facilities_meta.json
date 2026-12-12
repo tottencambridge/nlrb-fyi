@@ -1,0 +1,41 @@
+{
+  "slug": "action-facilities",
+  "company": "Action Facilities Management",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      6
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "United Security Forces of America, International Union and its Local No. 616",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 7,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 860
+}

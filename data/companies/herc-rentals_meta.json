@@ -1,0 +1,45 @@
+{
+  "slug": "herc-rentals",
+  "company": "Herc Rentals",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 600,
+    "approx": true,
+    "label": "North America equipment rental branches (600+)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Annual Report",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000078/a2025annualreportfiling.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 598,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 6,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 591,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 19435
+}

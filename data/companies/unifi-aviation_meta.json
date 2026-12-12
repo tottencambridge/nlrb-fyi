@@ -1,0 +1,34 @@
+{
+  "slug": "unifi-aviation",
+  "company": "Unifi Aviation",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 9,
+  "total_r_cases": 15,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      9
+    ],
+    [
+      "NAGE / IAEP",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 6
+  },
+  "json_gzip_bytes": 969
+}

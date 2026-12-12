@@ -1,0 +1,45 @@
+{
+  "slug": "nelson-tree-service",
+  "company": "Nelson Tree Service",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 34,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "IBEW",
+      16
+    ],
+    [
+      "UWUA (Utility Workers)",
+      2
+    ],
+    [
+      "International Brotherhood of Electrical",
+      2
+    ],
+    [
+      "Union code 186",
+      1
+    ],
+    [
+      "FEDERATION OF PRIVATE EMPLOYEES A DIVISION OF THE NATIONAL FEDERATION OF PUBLIC AND PRIVATE EMPLOYEE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 29,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 1569
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "dz-atlantic",
+  "company": "DZ Atlantic (The Atlantic Group)",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 25,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      3
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "PACE Local 5-508",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "International Union of Operating Enginee",
+      1
+    ],
+    [
+      "PACE",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "NUCLEAR PROFESSIONALS UNION OF AMERICA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 24,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 8,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 1509
+}

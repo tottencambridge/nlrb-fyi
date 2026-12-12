@@ -1,0 +1,33 @@
+{
+  "slug": "movement-gym",
+  "company": "Movement Climbing Gyms",
+  "unit_noun": "gyms",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 56,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Workers United (SEIU)",
+      8
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 52,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 2669
+}

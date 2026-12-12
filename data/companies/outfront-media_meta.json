@@ -1,0 +1,44 @@
+{
+  "slug": "outfront-media",
+  "company": "Outfront Media",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUPAT (Painters)",
+      2
+    ],
+    [
+      "DISTRICT COUNCIL #9",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "SHEET METAL WORKERS UNION, LOCAL 41",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 46,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 2313
+}

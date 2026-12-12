@@ -1,0 +1,65 @@
+{
+  "slug": "mvm-inc",
+  "company": "MVM, Inc.",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Ashburn, VA headquarters (federal security and transportation contractor)",
+    "as_of": "2026-08-03",
+    "source": "USAspending.gov",
+    "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000053_7012_70CDCR24D00000002_7012"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 81,
+  "mapped_r_cases": 61,
+  "unmapped_r_cases": 20,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      12
+    ],
+    [
+      "UGSOA (Government Security)",
+      4
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "National Union of Protective Services Associations",
+      3
+    ],
+    [
+      "Security Force Armed Division",
+      2
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      2
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      2
+    ],
+    [
+      "Plant Guard Organizing Committee",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 55,
+    "E_unmapped_no_city": 20
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 16,
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3009
+}

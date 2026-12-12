@@ -1,0 +1,35 @@
+{
+  "slug": "college-of-saint-rose",
+  "company": "The College of Saint Rose",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "SECURITY OFFICERS AND DRIVERS, ASSOCIATION EMPLOYED BY THE COLLEGE OF SAINT ROSE",
+      1
+    ],
+    [
+      "UNITED PROFESSIONAL AND SERVICE EMPLOYEES UNION LOCAL 1222",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 9
+  },
+  "pin_states": {
+    "open:no_election": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 566
+}

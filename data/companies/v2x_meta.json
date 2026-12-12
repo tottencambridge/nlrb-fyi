@@ -1,0 +1,43 @@
+{
+  "slug": "v2x",
+  "company": "V2X",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 56,
+  "mapped_r_cases": 53,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      27
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Seafarers' International Union of North America (SIU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 52,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 27,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 2437
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "msa-security",
+  "company": "MSA Security",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 13,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      7
+    ],
+    [
+      "United Federation of K-9 Handlers",
+      3
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 786
+}

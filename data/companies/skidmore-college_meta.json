@@ -1,0 +1,32 @@
+{
+  "slug": "skidmore-college",
+  "company": "Skidmore College",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "United Professional and Service Employees Local 1222",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 3,
+    "E_unmapped_no_city": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 474
+}

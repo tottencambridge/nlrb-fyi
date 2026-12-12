@@ -1,0 +1,36 @@
+{
+  "slug": "village-super-market",
+  "company": "Village Super Market (ShopRite)",
+  "unit_noun": "supermarkets",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      7
+    ],
+    [
+      "United Food and Commerical Workers Local 464-A",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 678
+}

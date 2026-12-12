@@ -1,0 +1,40 @@
+{
+  "slug": "frontline-security",
+  "company": "Frontline Security",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "LOCAL 821 UNITED SECURITY OFFICERS OF AMERICA",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ],
+    [
+      "GUSP (Security Professionals)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 845
+}

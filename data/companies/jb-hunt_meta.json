@@ -1,0 +1,35 @@
+{
+  "slug": "jb-hunt",
+  "company": "J.B. Hunt Transport",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 5,
+    "label": "North American freight and intermodal business segments (31,750 employees)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774926005294/jbht20251231_10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 184,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "open:no_election": 183,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 6678
+}

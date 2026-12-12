@@ -1,0 +1,35 @@
+{
+  "slug": "vivint",
+  "company": "Vivint Smart Home",
+  "unit_noun": "subscribers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2000000,
+    "approx": true,
+    "label": "smart-home subscribers in North America (approx. 2 million)",
+    "as_of": "2025-12-31",
+    "source": "NRG Energy FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926030902/tm265626d2_ars.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 358,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 358
+  },
+  "json_gzip_bytes": 11398
+}

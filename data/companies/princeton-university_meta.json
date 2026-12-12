@@ -1,0 +1,55 @@
+{
+  "slug": "princeton-university",
+  "company": "Princeton University",
+  "unit_noun": "buildings",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 47,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "IUPAT (Painters)",
+      2
+    ],
+    [
+      "Service Employees' International Union, Local 175",
+      2
+    ],
+    [
+      "Painters Union Local #694",
+      1
+    ],
+    [
+      "IAFF (Fire Fighters)",
+      1
+    ],
+    [
+      "NEW JERSEY STATE FIREFIGHTERS MUTUAL BENEVOLENT ASSOCIATION",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 11
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 47
+  },
+  "json_gzip_bytes": 1528
+}

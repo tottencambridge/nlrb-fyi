@@ -1,0 +1,69 @@
+{
+  "slug": "ryder",
+  "company": "Ryder",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 918,
+  "historical_unlisted_pins": 20,
+  "total_r_cases": 295,
+  "mapped_r_cases": 268,
+  "unmapped_r_cases": 27,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      143
+    ],
+    [
+      "IAMAW (Machinists)",
+      33
+    ],
+    [
+      "UAW",
+      10
+    ],
+    [
+      "LIUNA (Laborers)",
+      3
+    ],
+    [
+      "ATU",
+      3
+    ],
+    [
+      "AFT (Teachers)",
+      3
+    ],
+    [
+      "United Transport Service Employees (UTSE)",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 21,
+    "A_coord_snap": 20,
+    "B_street_match": 3,
+    "C2_campus_city_match": 10,
+    "C_unique_city_match": 84,
+    "D_city_centroid_fallback": 128,
+    "E_unmapped_no_city": 27,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 54,
+    "city_approx:voted_yes": 23,
+    "closed_or_unlisted:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_yes": 12,
+    "open:no_election": 840,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 49,
+    "open:voted_yes": 28
+  },
+  "json_gzip_bytes": 37781
+}

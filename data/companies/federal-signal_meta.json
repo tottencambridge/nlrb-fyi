@@ -1,0 +1,49 @@
+{
+  "slug": "federal-signal",
+  "company": "Federal Signal Corporation (TBEI / Rugby)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 20,
+    "label": "principal manufacturing plants across North America, Europe, and South Africa",
+    "as_of": "2025",
+    "source": "Federal Signal Corporation Form 10-K (SEC CIK 0000277509)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000277509&type=10-K",
+    "approx": true
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 4,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 9,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 839
+}

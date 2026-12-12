@@ -1,0 +1,27 @@
+{
+  "slug": "penn-state-health",
+  "company": "Penn State Health (Milton S. Hershey Medical Center)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 122,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 122
+  },
+  "json_gzip_bytes": 3397
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "avantor-vwr",
+  "company": "Avantor / VWR",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 65,
+    "approx": true,
+    "label": "US facilities across 20 states (approx. 200 globally)",
+    "as_of": "2025-12-31",
+    "source": "Avantor FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1722482/000162828026007118/avtr-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 17,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 15,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 997
+}

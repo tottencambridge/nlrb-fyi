@@ -1,0 +1,63 @@
+{
+  "slug": "suiza-dairy",
+  "company": "Suiza Dairy",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "Puerto Rico dairy plants (Rio Piedras, Aguadilla, Ponce)",
+    "as_of": "2026-03-30",
+    "source": "U.S. Department of Justice",
+    "url": "https://www.justice.gov/archives/opa/pr/settlement-suiza-dairy-corporation-violations-facilities-puerto-rico-will-make-facilities"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 40,
+  "mapped_r_cases": 36,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "CGT (Puerto Rico)",
+      13
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "BCTGM",
+      2
+    ],
+    [
+      "Uni=n Insular de Trabajadores Industriales y Construcciones ElTctricas",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Uni\u00f3n Insular de Trabajadores Industriales y Construcciones El\u00e9ctricas",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 36,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 1521
+}

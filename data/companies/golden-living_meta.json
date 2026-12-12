@@ -1,0 +1,70 @@
+{
+  "slug": "golden-living",
+  "company": "Golden LivingCenter",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 11,
+    "label": "Massachusetts skilled nursing facilities (multi-state operator)",
+    "as_of": "2015-07-01",
+    "source": "Massachusetts Executive Office of Health and Human Services",
+    "url": "https://www.mass.gov/doc/nursing-facility-bed-census-as-of-july-2015-0/download"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 210,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 104,
+  "mapped_r_cases": 103,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      27
+    ],
+    [
+      "UFCW",
+      8
+    ],
+    [
+      "1199SEIU",
+      6
+    ],
+    [
+      "NUHHCE (District 1199)",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      4
+    ],
+    [
+      "United Mine Workers of America, Region 1, AFL-CIO, CLC",
+      3
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "B2_zip_match": 1,
+    "B_street_match": 14,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 37,
+    "D_city_centroid_fallback": 48,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 13,
+    "city_approx:voted_yes": 19,
+    "open:no_election": 172,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 25
+  },
+  "json_gzip_bytes": 9939
+}

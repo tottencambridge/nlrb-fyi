@@ -1,0 +1,61 @@
+{
+  "slug": "crozer-chester",
+  "company": "Crozer-Chester Medical Center",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 30,
+  "mapped_r_cases": 30,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "PASNAP (PA Nurses)",
+      8
+    ],
+    [
+      "NUHHCE (District 1199)",
+      5
+    ],
+    [
+      "Professional and Public Service Employees, Local Union 1310 a/w Laborers\u2019 International Union of North America, AFL-CIO",
+      2
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "Laborers Local 1310 - International Union of North America",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "Professional and Public Service Employees, Local Union 1310, affiliated with Laborers\u2019 International Union of North America, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 8,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 8,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 1259
+}

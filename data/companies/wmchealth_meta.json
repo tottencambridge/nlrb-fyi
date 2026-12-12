@@ -1,0 +1,40 @@
+{
+  "slug": "wmchealth",
+  "company": "WMCHealth (HealthAlliance / MidHudson Regional)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      8
+    ],
+    [
+      "New York State Nurses Association",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "D_city_centroid_fallback": 12
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3,
+    "closed_or_unlisted:voted_yes": 1
+  },
+  "json_gzip_bytes": 724
+}

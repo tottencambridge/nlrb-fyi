@@ -1,0 +1,27 @@
+{
+  "slug": "frontier-systems-integrators",
+  "company": "Frontier Systems Integrators",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Fairfax, VA-headquartered federal security contractor",
+    "as_of": "2010-01-20",
+    "source": "NLRB Case 05-RC-016345",
+    "url": "https://www.nlrb.gov/case/05-RC-016345"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 292
+}

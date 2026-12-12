@@ -1,0 +1,36 @@
+{
+  "slug": "c-and-d-security",
+  "company": "C & D Security",
+  "unit_noun": "cities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "United Union of Security Guards",
+      1
+    ],
+    [
+      "UGSOA (Government Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 13,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 3
+  },
+  "json_gzip_bytes": 647
+}

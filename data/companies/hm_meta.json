@@ -1,0 +1,37 @@
+{
+  "slug": "hm",
+  "company": "H&M",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 915,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "LOCAL 99, UNITE",
+      1
+    ],
+    [
+      "United Food Commercial Workers Union, Local 1625",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 911,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 30473
+}

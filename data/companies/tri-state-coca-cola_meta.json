@@ -1,0 +1,27 @@
+{
+  "slug": "tri-state-coca-cola",
+  "company": "Tri-State Coca-Cola Bottling",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Cincinnati, OH bottling operation",
+    "as_of": "2026-01-01",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/09-CA-043562"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 255
+}

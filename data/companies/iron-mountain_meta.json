@@ -1,0 +1,54 @@
+{
+  "slug": "iron-mountain",
+  "company": "Iron Mountain",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1343,
+    "label": "leased and owned facilities worldwide (1,111 leased, 232 owned)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056926000013/irm-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 978,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 64,
+  "mapped_r_cases": 59,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      31
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "EXCAVATING, GRADING, ASPHALT, PRIVATE SCAVENGERS & RECYCLERS, AUTOMOBILE SALESROOM GARAGE ATTENDANTS, LINEN & LAUNDRY AND MACHINERY, SCRAP IRON, STEEL & METAL TRADE CHAUFFEURS, HANDLERS, HELPERS & ALLOY FABRICATORS LOCAL UNION NO. 731",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 9,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 14,
+    "D_city_centroid_fallback": 31,
+    "E_unmapped_no_city": 5,
+    "M1_multi_street_match": 2,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 15,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 959,
+    "open:voted_no_or_decert": 17,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 30869
+}

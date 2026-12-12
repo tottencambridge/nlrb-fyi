@@ -1,0 +1,41 @@
+{
+  "slug": "fedex-freight",
+  "company": "FedEx Freight",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 315,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 33,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "Truck Drivers Union Local No. 407",
+      2
+    ],
+    [
+      "INTERNATIONAL BROTHERHOOD OFTEAMSTERS, LOCAL 701",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 20,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 307,
+    "open:voted_no_or_decert": 8
+  },
+  "json_gzip_bytes": 11766
+}

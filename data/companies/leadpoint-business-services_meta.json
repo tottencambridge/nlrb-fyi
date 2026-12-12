@@ -1,0 +1,27 @@
+{
+  "slug": "leadpoint-business-services",
+  "company": "Leadpoint Business Services",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 1,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 296
+}

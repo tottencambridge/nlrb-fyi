@@ -1,0 +1,28 @@
+{
+  "slug": "carbide-industries",
+  "company": "Carbide Industries",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "Kentucky calcium carbide manufacturing plants (Louisville and Calvert City)",
+    "as_of": "2012-10-03",
+    "source": "Kentucky Public Service Commission",
+    "url": "https://psc.ky.gov/pscecf/2012-00222/mkurtz%40bkllawfirm.com/10032012d/Direct_Testimony_of_John_Gant_%28LGE%29_-_FINAL.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 4
+  },
+  "pin_states": {
+    "open:no_election": 2,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 371
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "smurfit-westrock",
+  "company": "WestRock (Smurfit Westrock)",
+  "unit_noun": "corrugated plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 514,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 61,
+  "mapped_r_cases": 52,
+  "unmapped_r_cases": 9,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      12
+    ],
+    [
+      "USW (Steelworkers)",
+      10
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      6
+    ],
+    [
+      "UBC (Carpenters)",
+      3
+    ],
+    [
+      "Graphic Communications International Union (GCIU)",
+      2
+    ],
+    [
+      "General Drivers, Warehousemen, and Helpe",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical and Energy Workers International Union, No. 1992, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 7,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 33,
+    "E_unmapped_no_city": 9
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 499,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 17298
+}

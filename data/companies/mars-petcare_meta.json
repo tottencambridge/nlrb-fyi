@@ -1,0 +1,43 @@
+{
+  "slug": "mars-petcare",
+  "company": "Mars, Incorporated (Mars Petcare / Mars Wrigley)",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 33,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "BCTGM",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 32,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1866
+}

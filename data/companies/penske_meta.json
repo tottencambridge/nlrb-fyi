@@ -1,0 +1,68 @@
+{
+  "slug": "penske",
+  "company": "Penske",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4288,
+  "historical_unlisted_pins": 13,
+  "total_r_cases": 183,
+  "mapped_r_cases": 175,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      67
+    ],
+    [
+      "IAMAW (Machinists)",
+      28
+    ],
+    [
+      "UAW",
+      7
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      2
+    ],
+    [
+      "National Maritime Union of America (NMU)",
+      1
+    ],
+    [
+      "Food Drivers, Helpers & Warehousemen, L",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 17,
+    "A_coord_snap": 11,
+    "B2_zip_match": 2,
+    "B_street_match": 1,
+    "C_unique_city_match": 39,
+    "D_city_centroid_fallback": 96,
+    "E_unmapped_no_city": 8,
+    "M1_multi_street_match": 7,
+    "M2_multi_city_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 46,
+    "city_approx:voted_yes": 15,
+    "closed_or_unlisted:voted_no_or_decert": 6,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 4234,
+    "open:voted_no_or_decert": 33,
+    "open:voted_yes": 21
+  },
+  "json_gzip_bytes": 132010
+}

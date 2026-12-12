@@ -1,0 +1,41 @@
+{
+  "slug": "entergy",
+  "company": "Entergy",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 85,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 34,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "IBEW",
+      12
+    ],
+    [
+      "UWUA (Utility Workers)",
+      4
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 24,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 81,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3527
+}

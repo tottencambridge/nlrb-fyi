@@ -1,0 +1,33 @@
+{
+  "slug": "el-super-bodega-latina",
+  "company": "El Super (Bodega Latina / Chedraui USA)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 177,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 169,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 5844
+}

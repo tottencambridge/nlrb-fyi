@@ -1,0 +1,50 @@
+{
+  "slug": "laz-parking",
+  "company": "LAZ Parking",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 653,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "ATU",
+      2
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "GARAGE EMPLOYEES UNION LOCAL 272",
+      1
+    ],
+    [
+      "Laz Parking NY/NJ LLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 4,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 649,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 15889
+}

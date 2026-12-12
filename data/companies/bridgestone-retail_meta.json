@@ -1,0 +1,54 @@
+{
+  "slug": "bridgestone-retail",
+  "company": "Bridgestone Retail Operations",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2611,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 44,
+  "mapped_r_cases": 36,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "SEIU",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "United Rubber, Cork, Linoleum & Plastic Workers of America (URW)",
+      3
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 24,
+    "E_unmapped_no_city": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 2599,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 77482
+}

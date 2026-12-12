@@ -1,0 +1,41 @@
+{
+  "slug": "southland-transit",
+  "company": "Southland Transit",
+  "unit_noun": "projects",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UNITED TRANSPORTATION UNION, AFL-CIO",
+      2
+    ],
+    [
+      "UNITED TRANSPORTATION UNION",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "ATU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 488
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "pro-tec-fire",
+  "company": "Pro-Tec Fire Services",
+  "unit_noun": "stations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAFF (Fire Fighters)",
+      3
+    ],
+    [
+      "International Assoc of Fire Fighters Local I-77",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "Palomar Airport Firefighters Association",
+      1
+    ],
+    [
+      "Kelly Airfield Professional Firefighters Local I-107",
+      1
+    ],
+    [
+      "Trenton-Mercer Airport Fire Department Local I-77",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 9,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1272
+}

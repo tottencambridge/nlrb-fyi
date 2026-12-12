@@ -1,0 +1,39 @@
+{
+  "slug": "bentley-university",
+  "company": "Bentley University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "NEW ENGLAND COALITION OF PUBLIC SAFETY",
+      1
+    ],
+    [
+      "UMASS MEMORIAL PUBLIC SAFETY UNION",
+      1
+    ],
+    [
+      "Bentley University Public Safety Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 6
+  },
+  "pin_states": {
+    "open:no_election": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 517
+}

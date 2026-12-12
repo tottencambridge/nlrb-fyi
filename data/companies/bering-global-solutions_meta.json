@@ -1,0 +1,59 @@
+{
+  "slug": "bering-global-solutions",
+  "company": "Bering Global Solutions (BSNC)",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "Fraternity of American Protective Officers (FAPO)",
+      1
+    ],
+    [
+      "GUSP (Security Professionals)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 20
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 9,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1250
+}

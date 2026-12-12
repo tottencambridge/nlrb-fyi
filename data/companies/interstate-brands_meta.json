@@ -1,0 +1,59 @@
+{
+  "slug": "interstate-brands",
+  "company": "Interstate Brands (Hostess)",
+  "unit_noun": "bakeries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 13,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 120,
+  "mapped_r_cases": 104,
+  "unmapped_r_cases": 16,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      37
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      25
+    ],
+    [
+      "BCTGM",
+      7
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "UAW",
+      3
+    ],
+    [
+      "RWDSU (UFCW)",
+      3
+    ],
+    [
+      "International Brotherhood of Teasmsters",
+      1
+    ],
+    [
+      "Bakery, Confectionery, Tobacco Workers a",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 103,
+    "E_unmapped_no_city": 16
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 39,
+    "city_approx:voted_yes": 32,
+    "open:no_election": 12,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4914
+}

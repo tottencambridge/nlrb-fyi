@@ -1,0 +1,40 @@
+{
+  "slug": "argonne-national-laboratory",
+  "company": "Argonne National Laboratory (UChicago Argonne)",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Lemont, Illinois DOE national laboratory campus",
+    "as_of": "2026-01-01",
+    "source": "Argonne National Laboratory",
+    "url": "https://www.anl.gov/"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "PACE Local 8-0652",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 3,
+    "D_city_centroid_fallback": 2,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 3,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 565
+}

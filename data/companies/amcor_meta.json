@@ -1,0 +1,51 @@
+{
+  "slug": "amcor",
+  "company": "Amcor (Bemis)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 230,
+    "label": "global packaging manufacturing and support locations across 40+ countries",
+    "as_of": "2025",
+    "source": "Amcor plc Form 10-K (SEC CIK 0001748790)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001748790&type=10-K",
+    "approx": true
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 175,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      1
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      1
+    ],
+    [
+      "Glass Molders Pottery Plastics & Allied Workers International Union AFL-CIO, CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 173,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 6450
+}

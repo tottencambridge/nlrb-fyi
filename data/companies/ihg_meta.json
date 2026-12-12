@@ -1,0 +1,64 @@
+{
+  "slug": "ihg",
+  "company": "IHG Hotels & Resorts (Holiday Inn)",
+  "unit_noun": "hotels",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4301,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 102,
+  "mapped_r_cases": 95,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      19
+    ],
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "UNITE HERE",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "B_street_match": 11,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 15,
+    "D_city_centroid_fallback": 63,
+    "E_unmapped_no_city": 7,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 27,
+    "city_approx:voted_yes": 14,
+    "open:no_election": 4276,
+    "open:voted_no_or_decert": 15,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 133781
+}

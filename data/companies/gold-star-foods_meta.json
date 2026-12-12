@@ -1,0 +1,31 @@
+{
+  "slug": "gold-star-foods",
+  "company": "Gold Star Foods",
+  "unit_noun": "distribution centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 2,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 637
+}

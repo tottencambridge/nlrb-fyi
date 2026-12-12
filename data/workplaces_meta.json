@@ -1,0 +1,105 @@
+{
+  "built_at": "2026-12-12",
+  "chain_count": 3732,
+  "total_r_cases": 85277,
+  "chain_r_cases": 45518,
+  "non_chain_r_cases": 39759,
+  "mapped_non_chain_r_cases": 39033,
+  "unmapped_non_chain_r_cases": 726,
+  "non_chain_mapped_pct": 98.17,
+  "combined_mapped_r_cases": 84551,
+  "combined_mapped_pct": 99.15,
+  "total_o_cases": 6308,
+  "chain_o_cases": 2864,
+  "non_chain_o_cases": 3444,
+  "mapped_non_chain_o_cases": 3279,
+  "unmapped_non_chain_o_cases": 165,
+  "workplace_count": 35175,
+  "chain_shop_count": 1539,
+  "chain_shop_chains": 196,
+  "chain_shop_voted_yes": 1453,
+  "chain_shop_pending": 86,
+  "chain_shop_exact": 1167,
+  "fmcs_shop_count": 2602,
+  "fmcs_chain_count": 3346,
+  "vr_shop_count": 24,
+  "total_map_pins": 42686,
+  "unmapped_count": 891,
+  "street_level_workplaces": 13645,
+  "place_level_workplaces": 6431,
+  "exact_pin_workplaces": 20076,
+  "non_chain_shop_local_voted_yes": 1041,
+  "shop_local_voted_yes": 2494,
+  "shop_local_exact_voted_yes": 2029,
+  "category_voted_yes": {
+    "arts": 431,
+    "care": 2355,
+    "food": 1271,
+    "lodging": 288,
+    "retail": 674
+  },
+  "pin_states": {
+    "no_tally": 14652,
+    "pending": 282,
+    "voted_no_or_decert": 6703,
+    "voted_yes": 13538
+  },
+  "non_chain_majority_for_mapped": 14456,
+  "non_chain_majority_for_total": 14457,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4489
+    ],
+    [
+      "SEIU",
+      1736
+    ],
+    [
+      "UFCW",
+      1274
+    ],
+    [
+      "IBEW",
+      1035
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1016
+    ],
+    [
+      "IAMAW (Machinists)",
+      931
+    ],
+    [
+      "USW (Steelworkers)",
+      893
+    ],
+    [
+      "UAW",
+      698
+    ],
+    [
+      "Local Independent Union",
+      662
+    ],
+    [
+      "CWA",
+      476
+    ],
+    [
+      "LIUNA (Laborers)",
+      434
+    ],
+    [
+      "AFSCME",
+      418
+    ]
+  ],
+  "shop_json_bytes": 3166069,
+  "shop_json_gzip_bytes": 614645,
+  "all_json_bytes": 10632438,
+  "all_json_gzip_bytes": 2435592,
+  "json_bytes": 3166069,
+  "json_gzip_bytes": 614645
+}

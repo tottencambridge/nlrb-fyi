@@ -1,0 +1,43 @@
+{
+  "slug": "nordstrom",
+  "company": "Nordstrom",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 443,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Journeyman Tailors' Union Local 71, UNITE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 441,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 14728
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "performance-contracting",
+  "company": "Performance Contracting Group (PCG)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 54,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "Plasterer's Union Local #82",
+      1
+    ],
+    [
+      "International Association of Heat & Frost Insulators & Asbestos Workers, Local 18",
+      1
+    ],
+    [
+      "Southeast Laborers' District Council",
+      1
+    ],
+    [
+      "SOUTHEAST LABORERS' DISTRICT COUNCIL",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 52,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2699
+}

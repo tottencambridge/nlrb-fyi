@@ -1,0 +1,48 @@
+{
+  "slug": "siemens-industry",
+  "company": "Siemens Industry",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 19,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 18,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2022
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "anheuser-busch",
+  "company": "Anheuser-Busch",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 62,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 27,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      17
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 53,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 3077
+}

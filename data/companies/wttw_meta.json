@@ -1,0 +1,38 @@
+{
+  "slug": "wttw",
+  "company": "WTTW / WFMT (Window to the World Communications)",
+  "unit_noun": "organizations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      5
+    ],
+    [
+      "SAG-AFTRA",
+      2
+    ],
+    [
+      "Directors Guild of America, Inc.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 447
+}

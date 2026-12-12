@@ -1,0 +1,76 @@
+{
+  "slug": "kroger",
+  "company": "Kroger",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2697,
+    "label": "US supermarkets across Kroger banners",
+    "as_of": "2026-01-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3615,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 375,
+  "mapped_r_cases": 331,
+  "unmapped_r_cases": 44,
+  "union_breakdown": [
+    [
+      "UFCW",
+      178
+    ],
+    [
+      "Teamsters",
+      21
+    ],
+    [
+      "Local Independent Union",
+      4
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      3
+    ],
+    [
+      "BCTGM",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 14,
+    "A_coord_snap": 27,
+    "B2_zip_match": 2,
+    "B_street_match": 18,
+    "C2_campus_city_match": 13,
+    "C_unique_city_match": 66,
+    "D_city_centroid_fallback": 189,
+    "E_unmapped_no_city": 44,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 49,
+    "city_approx:voted_yes": 24,
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "closed_or_unlisted:voted_yes": 7,
+    "open:no_election": 3538,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 43,
+    "open:voted_yes": 33
+  },
+  "json_gzip_bytes": 113216
+}

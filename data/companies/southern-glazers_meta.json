@@ -1,0 +1,43 @@
+{
+  "slug": "southern-glazers",
+  "company": "Southern Glazer's Wine and Spirits",
+  "unit_noun": "markets",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 84,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 50,
+  "mapped_r_cases": 50,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      22
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "Southern Glazer's Wine and Spirits of Upstate New York",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 10,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 16,
+    "D_city_centroid_fallback": 20,
+    "M2_multi_city_match": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 67,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 4728
+}

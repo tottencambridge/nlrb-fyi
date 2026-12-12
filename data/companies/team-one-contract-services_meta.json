@@ -1,0 +1,33 @@
+{
+  "slug": "team-one-contract-services",
+  "company": "Team One Contract Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Davenport, IA multi-state contract carrier",
+    "as_of": "2026-01-01",
+    "source": "NLRB Case 33-CA-015525",
+    "url": "https://www.nlrb.gov/case/33-CA-015525"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 381
+}

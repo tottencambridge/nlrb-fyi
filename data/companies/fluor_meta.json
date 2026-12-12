@@ -1,0 +1,53 @@
+{
+  "slug": "fluor",
+  "company": "Fluor Corporation",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 35,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 43,
+  "mapped_r_cases": 39,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      12
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "Union code 086",
+      1
+    ],
+    [
+      "HAMTC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 12,
+    "D_city_centroid_fallback": 23,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 32,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2915
+}

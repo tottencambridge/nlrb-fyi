@@ -1,0 +1,58 @@
+{
+  "slug": "northrop-grumman",
+  "company": "Northrop Grumman",
+  "unit_noun": "sectors",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 4,
+    "label": "operating sectors with major US aerospace and defense facilities",
+    "as_of": "2026-01-26",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000008/noc-2025_arsa.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 111,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 34,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      7
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers, AFL-CIO",
+      1
+    ],
+    [
+      "United Federation of Security Officers, Inc.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 30,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 8,
+    "open:no_election": 109,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 5104
+}

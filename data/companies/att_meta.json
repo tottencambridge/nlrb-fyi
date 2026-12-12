@@ -1,0 +1,56 @@
+{
+  "slug": "att",
+  "company": "AT&T",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6665,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 115,
+  "mapped_r_cases": 101,
+  "unmapped_r_cases": 14,
+  "union_breakdown": [
+    [
+      "CWA",
+      44
+    ],
+    [
+      "IBEW",
+      16
+    ],
+    [
+      "Local Independent Union",
+      5
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 29,
+    "D_city_centroid_fallback": 64,
+    "E_unmapped_no_city": 14,
+    "M1_multi_street_match": 2,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 28,
+    "city_approx:voted_yes": 13,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 6643,
+    "open:pending": 5,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 9
+  },
+  "json_gzip_bytes": 206328
+}

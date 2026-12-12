@@ -1,0 +1,62 @@
+{
+  "slug": "boeing",
+  "company": "Boeing",
+  "unit_noun": "countries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 169,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 91,
+  "mapped_r_cases": 73,
+  "unmapped_r_cases": 18,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      8
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "IFPTE (Professional & Technical)",
+      4
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "IAFF (Fire Fighters)",
+      2
+    ],
+    [
+      "Fairbanks Joint Crafts Council",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 65,
+    "E_unmapped_no_city": 18
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 24,
+    "city_approx:voted_yes": 9,
+    "open:no_election": 163,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 7879
+}

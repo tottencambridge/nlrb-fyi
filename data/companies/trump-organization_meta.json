@@ -1,0 +1,51 @@
+{
+  "slug": "trump-organization",
+  "company": "The Trump Organization",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 50,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 31,
+  "mapped_r_cases": 30,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "LIUNA (Laborers)",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 27,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 49,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 2329
+}

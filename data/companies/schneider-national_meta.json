@@ -1,0 +1,31 @@
+{
+  "slug": "schneider-national",
+  "company": "Schneider National",
+  "unit_noun": "segments",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "North American freight operating segments (Truckload, Intermodal, and Logistics)",
+    "as_of": "2025",
+    "source": "Schneider National, Inc. SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001692063"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 58,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 2,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 56,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 2350
+}

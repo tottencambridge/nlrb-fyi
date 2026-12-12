@@ -1,0 +1,49 @@
+{
+  "slug": "turner-construction",
+  "company": "Turner Construction",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 115,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UBC (Carpenters)",
+      5
+    ],
+    [
+      "LIUNA (Laborers)",
+      2
+    ],
+    [
+      "Cement Masons and Plasterers' Local 528",
+      1
+    ],
+    [
+      "Kroll Heineman Carton LLC",
+      1
+    ],
+    [
+      "Western Missouri and Kansas Laborers District Council",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 107,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 4734
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "semper-fi-express",
+  "company": "Semper Fi Express",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Oak Creek, WI-headquartered regional delivery carrier",
+    "as_of": "2025-07-31",
+    "source": "FMCS F-7 Notices",
+    "url": "https://www.fmcs.gov/wp-content/uploads/2025/07/FOIA-Received-Notices-May2025.xlsx"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 363
+}

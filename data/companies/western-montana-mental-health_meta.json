@@ -1,0 +1,41 @@
+{
+  "slug": "western-montana-mental-health",
+  "company": "Western Montana Mental Health Center",
+  "unit_noun": "counties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      2
+    ],
+    [
+      "Montana Federation of Public Employees",
+      1
+    ],
+    [
+      "Montana Federation of Public Employees, AFL-CIO",
+      1
+    ],
+    [
+      "AFT (Teachers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 7,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 651
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "sysco",
+  "company": "Sysco",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 333,
+    "label": "distribution facilities",
+    "as_of": "2026-06-27",
+    "source": "FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 136,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 131,
+  "mapped_r_cases": 129,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      81
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "SYSCO SAN FRANCISCO, INC.",
+      1
+    ],
+    [
+      "SYGMA Network, Inc.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 6,
+    "A_coord_snap": 15,
+    "B_street_match": 2,
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 59,
+    "D_city_centroid_fallback": 38,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 4,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 16,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 90,
+    "open:pending": 2,
+    "open:voted_no_or_decert": 25,
+    "open:voted_yes": 19
+  },
+  "json_gzip_bytes": 8470
+}

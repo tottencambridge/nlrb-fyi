@@ -1,0 +1,74 @@
+{
+  "slug": "marriott",
+  "company": "Marriott International",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 9805,
+    "label": "properties worldwide",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001048286"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5959,
+  "historical_unlisted_pins": 7,
+  "total_r_cases": 265,
+  "mapped_r_cases": 251,
+  "unmapped_r_cases": 14,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      47
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      21
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      20
+    ],
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "Local Independent Union",
+      7
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      6
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "LIUNA (Laborers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 21,
+    "B2_zip_match": 2,
+    "B_street_match": 4,
+    "C2_campus_city_match": 12,
+    "C_unique_city_match": 23,
+    "D_city_centroid_fallback": 181,
+    "E_unmapped_no_city": 14
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 46,
+    "city_approx:voted_yes": 35,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 5916,
+    "open:voted_no_or_decert": 28,
+    "open:voted_yes": 15
+  },
+  "json_gzip_bytes": 184880
+}

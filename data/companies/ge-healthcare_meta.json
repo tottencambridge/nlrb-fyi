@@ -1,0 +1,39 @@
+{
+  "slug": "ge-healthcare",
+  "company": "GE HealthCare",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 54000,
+    "approx": true,
+    "label": "global medical imaging and diagnostics employees",
+    "as_of": "2025-12-31",
+    "source": "GE HealthCare FY2025 Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001932393"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2
+  },
+  "pin_states": {
+    "open:no_election": 46,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1905
+}

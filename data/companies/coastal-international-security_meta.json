@@ -1,0 +1,65 @@
+{
+  "slug": "coastal-international-security",
+  "company": "Coastal International Security",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 14,
+    "label": "NASA protective services locations (plus DHS/ICE contracts)",
+    "as_of": "2026-04-29",
+    "source": "U.S. GAO / GovTribe",
+    "url": "https://www.gao.gov/products/b-400240.3%2Cb-400240.4%2Cb-400240.5"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 89,
+  "mapped_r_cases": 83,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      12
+    ],
+    [
+      "URSO (Security Officers)",
+      6
+    ],
+    [
+      "UGSOA (Government Security)",
+      4
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      2
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      2
+    ],
+    [
+      "National Alliance of Law Enforcement Officers (NALEO)",
+      2
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "D_city_centroid_fallback": 75,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 11,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 3
+  },
+  "json_gzip_bytes": 2674
+}

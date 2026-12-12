@@ -1,0 +1,62 @@
+{
+  "slug": "angelica-textile",
+  "company": "Angelica Textile Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 43,
+  "mapped_r_cases": 39,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "Service Employees Int'l. Union Local 47",
+      2
+    ],
+    [
+      "Textile Processors, Service Trades, Health Care, Professional and Technical Employees International Union, Local No. 108",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Local 218, Textile Processors, Service Trades, Health Care, Profesional & Technical Employees International Union",
+      1
+    ],
+    [
+      "Local 218, Textile Processors, Service Trades, Healthcare, Professional & Technical Employees International Union",
+      1
+    ],
+    [
+      "UNITE!",
+      1
+    ],
+    [
+      "Area Trades Council",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "B_street_match": 3,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 30,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 3,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 2024
+}

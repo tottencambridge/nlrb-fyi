@@ -1,0 +1,59 @@
+{
+  "slug": "gssc",
+  "company": "General Security Services Corporation (GSSC)",
+  "unit_noun": "firms",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 58,
+  "mapped_r_cases": 51,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      26
+    ],
+    [
+      "Union code 086",
+      3
+    ],
+    [
+      "Union code 943",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "Union code 947",
+      1
+    ],
+    [
+      "Union code 366",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 50,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 12,
+    "open:no_election": 6,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2253
+}

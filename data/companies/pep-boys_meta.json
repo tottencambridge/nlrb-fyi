@@ -1,0 +1,41 @@
+{
+  "slug": "pep-boys",
+  "company": "Pep Boys",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1067,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 21,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      10
+    ],
+    [
+      "Local Independent Union",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1057,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 32401
+}

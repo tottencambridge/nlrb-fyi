@@ -1,0 +1,28 @@
+{
+  "slug": "childrens-minnesota",
+  "company": "Children's Minnesota",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 4
+  },
+  "pin_states": {
+    "open:no_election": 10,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 650
+}

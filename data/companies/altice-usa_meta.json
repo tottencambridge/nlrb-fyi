@@ -1,0 +1,56 @@
+{
+  "slug": "altice-usa",
+  "company": "Altice USA (Optimum)",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1337,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 41,
+  "mapped_r_cases": 38,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "CWA",
+      11
+    ],
+    [
+      "IBEW",
+      7
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "LOCAL 827, I.B.E.W.",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Altice Technical Service, a business division of CSC Holdings, LLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 4,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 26,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 6,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1327,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 43017
+}

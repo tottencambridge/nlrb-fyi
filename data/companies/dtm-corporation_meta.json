@@ -1,0 +1,43 @@
+{
+  "slug": "dtm-corporation",
+  "company": "DTM Corporation",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Silver Spring, Maryland federal security contractor",
+    "as_of": "2019-09-12",
+    "source": "U.S. ICE FOIA Library",
+    "url": "https://www.ice.gov/foia/dtm-corporation-and-international-union-security-police-and-fire-professionals-america-spfpa"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "National Union of Protective Services Associations",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "International Union of Security Police, Fire Professionals of America",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 21,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 871
+}

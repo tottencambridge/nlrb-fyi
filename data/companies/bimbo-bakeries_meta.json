@@ -1,0 +1,66 @@
+{
+  "slug": "bimbo-bakeries",
+  "company": "Bimbo Bakeries USA",
+  "unit_noun": "bakeries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 224,
+  "historical_unlisted_pins": 5,
+  "total_r_cases": 76,
+  "mapped_r_cases": 61,
+  "unmapped_r_cases": 15,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      24
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      8
+    ],
+    [
+      "BCTGM",
+      8
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Bakery Confectionery & Tobacco Workers, Local 6",
+      1
+    ],
+    [
+      "Bakery, Confectionery, Tobacco & Grain Wkrs. Local 280",
+      1
+    ],
+    [
+      "Bakery Drivers Local 550, I.B.T.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 6,
+    "A_coord_snap": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 23,
+    "D_city_centroid_fallback": 29,
+    "E_unmapped_no_city": 15,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 11,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 204,
+    "open:voted_no_or_decert": 14,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 10399
+}

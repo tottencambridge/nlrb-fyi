@@ -1,0 +1,40 @@
+{
+  "slug": "lowes",
+  "company": "Lowe's",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1759,
+    "label": "US stores and outlets",
+    "as_of": "2026-01-30",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2256,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 2255,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 70366
+}

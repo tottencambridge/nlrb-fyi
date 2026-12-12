@@ -1,0 +1,48 @@
+{
+  "slug": "ranger-american",
+  "company": "Ranger American",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Sindicato de Guardias de Seguridad y Camiones Blindados de P.R.",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Sindicato de Operadores de Camiones Blindados y Guardias de Seguridad de Puerto Rico",
+      1
+    ],
+    [
+      "Uni\u00f3n de Profesionales de la Seguridad Privada y el Transporte de Valores",
+      1
+    ],
+    [
+      "Uni\u00f3n de Profesionales de la Seguridad Privada y Transporte de Valores",
+      1
+    ],
+    [
+      "Sindicato de Guardias de Seguridad y Operadores de Camiones Blindados de Puerto Rico Inc.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 15
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 852
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "chipotle",
+  "company": "Chipotle",
+  "unit_noun": "restaurants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3938,
+    "label": "US company-owned restaurants",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4555,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C_unique_city_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 4553,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 130143
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "montefiore",
+  "company": "Montefiore Einstein Medical Center",
+  "unit_noun": "beds",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 128,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 43,
+  "mapped_r_cases": 40,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      6
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "SSOBA (Special & Superior Officers)",
+      4
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "NUHHCE (District 1199)",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Special Patrolman's Benevolent Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 23,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 117,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 9
+  },
+  "json_gzip_bytes": 4335
+}

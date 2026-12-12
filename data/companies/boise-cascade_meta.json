@@ -1,0 +1,53 @@
+{
+  "slug": "boise-cascade",
+  "company": "Boise Cascade",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 66,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UBC (Carpenters)",
+      5
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "Association of Western Pulp and Paper Workers Local 700",
+      2
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      1
+    ],
+    [
+      "Paper Allied-Industrial, Chemical & Energy Workers International Union",
+      1
+    ],
+    [
+      "Association of Western Pulp and Paper Workers Union, Local #700",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 59,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3464
+}

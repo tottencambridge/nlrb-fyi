@@ -1,0 +1,68 @@
+{
+  "slug": "unifirst",
+  "company": "UniFirst",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Wilmington, MA corporate headquarters (North America uniform and facility services)",
+    "as_of": "2025-08-30",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/717954/000119312525256222/unf-20250830.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 238,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 69,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      28
+    ],
+    [
+      "USW (Steelworkers)",
+      7
+    ],
+    [
+      "Laundry and Dry Cleaning International Union (LDC)",
+      5
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "Workers United (SEIU)",
+      2
+    ],
+    [
+      "United Textile Workers of America (UTWA)",
+      1
+    ],
+    [
+      "Union code 323",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 47,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 209,
+    "open:voted_no_or_decert": 25,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 10096
+}

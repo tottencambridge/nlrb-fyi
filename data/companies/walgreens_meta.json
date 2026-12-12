@@ -1,0 +1,72 @@
+{
+  "slug": "walgreens",
+  "company": "Walgreens",
+  "unit_noun": "pharmacies",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 8160,
+    "approx": true,
+    "label": "US retail pharmacy locations (Q3 FY25)",
+    "as_of": "2025-05-31",
+    "source": "Q3 FY2025 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618921/000161892125000056/wba-20250531.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9321,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 47,
+  "mapped_r_cases": 46,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UFCW",
+      15
+    ],
+    [
+      "Pharmacy Workers United",
+      7
+    ],
+    [
+      "IAMAW (Machinists)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "Pharmacy Guild / IAMAW",
+      2
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "Incumbent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "A_coord_snap": 12,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 20,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "open:no_election": 9285,
+    "open:pending": 11,
+    "open:voted_no_or_decert": 20,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 249711
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "certainteed",
+  "company": "CertainTeed",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 56,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "United Furniture Workers of America (UFW)",
+      1
+    ],
+    [
+      "American Flint Glass Workers Union (AFGW)",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 52,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2732
+}

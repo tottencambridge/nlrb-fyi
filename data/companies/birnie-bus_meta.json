@@ -1,0 +1,35 @@
+{
+  "slug": "birnie-bus",
+  "company": "Birnie Bus Service",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "SEIU",
+      4
+    ],
+    [
+      "AFSCME",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "open:no_election": 7,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 984
+}

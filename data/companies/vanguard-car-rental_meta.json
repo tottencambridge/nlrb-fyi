@@ -1,0 +1,60 @@
+{
+  "slug": "vanguard-car-rental",
+  "company": "Vanguard Car Rental (National / Alamo)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 733,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 153,
+  "mapped_r_cases": 140,
+  "unmapped_r_cases": 13,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      85
+    ],
+    [
+      "SEIU",
+      7
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      2
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      1
+    ],
+    [
+      "Airline, Airspace and Allied Employees Local 19",
+      1
+    ],
+    [
+      "Peninsula Auto Mechanics Local Lodge No. 1414",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 3,
+    "C2_campus_city_match": 8,
+    "C_unique_city_match": 16,
+    "D_city_centroid_fallback": 108,
+    "E_unmapped_no_city": 13,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 21,
+    "city_approx:voted_yes": 24,
+    "open:no_election": 713,
+    "open:voted_no_or_decert": 19,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 25290
+}

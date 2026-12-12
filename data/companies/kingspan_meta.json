@@ -1,0 +1,41 @@
+{
+  "slug": "kingspan",
+  "company": "Kingspan Insulated Panels",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SHEET METAL WORKERS INTERNATIONAL ASSOCIATION LOCAL UNION NO. 24, AFL-CIO (SMWIA)",
+      2
+    ],
+    [
+      "SHEET METAL WORKERS INTERNATIONAL ASSOCIATION, LOCAL UNION 24",
+      1
+    ],
+    [
+      "SHEET METAL WORKERS INTERNATIONAL ASSOCIATION, LOCAL UNION NO. 24",
+      1
+    ],
+    [
+      "SMART (Sheet Metal)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 808
+}

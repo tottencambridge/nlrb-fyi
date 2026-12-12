@@ -1,0 +1,49 @@
+{
+  "slug": "dominos",
+  "company": "Domino's Pizza",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 7000,
+    "approx": true,
+    "label": "US franchised and company stores (approx.)",
+    "as_of": "2025-12-28",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8214,
+  "historical_unlisted_pins": 3,
+  "total_r_cases": 22,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local 91, United Crafts and Industrial Workers Union",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 3,
+    "A_coord_snap": 3,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 13
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 8209,
+    "open:voted_no_or_decert": 5
+  },
+  "json_gzip_bytes": 247738
+}

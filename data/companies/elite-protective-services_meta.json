@@ -1,0 +1,57 @@
+{
+  "slug": "elite-protective-services",
+  "company": "Elite Protective Services",
+  "unit_noun": "clients",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 39,
+  "mapped_r_cases": 35,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      3
+    ],
+    [
+      "UNITED UNION OF SECURITY GUARDS",
+      3
+    ],
+    [
+      "Federation of Police, Security and Correction Officers - AFSPA",
+      2
+    ],
+    [
+      "URSO (Security Officers)",
+      2
+    ],
+    [
+      "Protective Service Officers United (PSOs United)",
+      2
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      1
+    ],
+    [
+      "National Association of Special Police & Security Officers (NASPSO)",
+      1
+    ],
+    [
+      "NATIONAL ASSOCIATION SPECIAL POLICE AND SECURITY OFFICERS",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 35,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 1536
+}

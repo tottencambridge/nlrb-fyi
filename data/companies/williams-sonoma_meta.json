@@ -1,0 +1,28 @@
+{
+  "slug": "williams-sonoma",
+  "company": "Williams-Sonoma (Pottery Barn / West Elm)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 506,
+    "label": "retail stores across Williams Sonoma, Pottery Barn, and West Elm",
+    "as_of": "2026-02-01",
+    "source": "Williams-Sonoma, Inc. Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000719955"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 667,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 667
+  },
+  "json_gzip_bytes": 19493
+}

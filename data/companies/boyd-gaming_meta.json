@@ -1,0 +1,59 @@
+{
+  "slug": "boyd-gaming",
+  "company": "Boyd Gaming",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 19,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 32,
+  "mapped_r_cases": 32,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      3
+    ],
+    [
+      "IATSE (Stage Employees)",
+      2
+    ],
+    [
+      "National Maritime Union of America (NMU)",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "Hotel Employees Restaurant Employees Union Local 1",
+      1
+    ],
+    [
+      "American Maritime Officers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "D_city_centroid_fallback": 29
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 17,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1784
+}

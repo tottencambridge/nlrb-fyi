@@ -1,0 +1,37 @@
+{
+  "slug": "encore-event-technologies",
+  "company": "Encore (PSAV)",
+  "unit_noun": "venues",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2324,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IATSE (Stage Employees)",
+      4
+    ],
+    [
+      "International Alliance of Theatrical and Stage Employees, Moving Picture Technicians, Artists and Allied Crafts Local 22, a/w International Alliance of Theatrical and Stage Employees, Moving Picture Technicians, Artists and Allied Crafts, United States, its Territories, and Canada, AFL-CIO, CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "D_city_centroid_fallback": 6,
+    "M1_multi_street_match": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 2315,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 7
+  },
+  "json_gzip_bytes": 69409
+}

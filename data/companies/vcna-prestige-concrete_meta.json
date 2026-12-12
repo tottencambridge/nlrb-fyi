@@ -1,0 +1,40 @@
+{
+  "slug": "vcna-prestige-concrete",
+  "company": "VCNA Prestige Concrete Products",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 30,
+    "label": "fixed ready-mix and block concrete plants across FL, GA, and NC (Votorantim Cimentos North America)",
+    "as_of": "2013-04-01",
+    "source": "Votorantim Cimentos Form F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1565347/000119312513159012/d463062df1.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "LIUNA (Laborers)",
+      4
+    ],
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 21,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1307
+}

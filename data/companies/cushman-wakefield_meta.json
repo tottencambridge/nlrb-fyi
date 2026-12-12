@@ -1,0 +1,62 @@
+{
+  "slug": "cushman-wakefield",
+  "company": "Cushman & Wakefield",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 205,
+    "label": "Americas offices (372 globally)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1628369/000162836926000008/cwk-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 209,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 58,
+  "mapped_r_cases": 55,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      25
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 9,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 26,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 8,
+    "open:no_election": 196,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 9271
+}

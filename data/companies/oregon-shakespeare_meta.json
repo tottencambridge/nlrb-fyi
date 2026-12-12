@@ -1,0 +1,27 @@
+{
+  "slug": "oregon-shakespeare",
+  "company": "Oregon Shakespeare Festival",
+  "unit_noun": "theatres",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IATSE (Stage Employees)",
+      11
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 10
+  },
+  "pin_states": {
+    "open:no_election": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 504
+}

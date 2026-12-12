@@ -1,0 +1,31 @@
+{
+  "slug": "gvc-limited",
+  "company": "GVC Ltd.",
+  "unit_noun": "depots",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IBTU (Brotherhood of Trade Unions)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 394
+}

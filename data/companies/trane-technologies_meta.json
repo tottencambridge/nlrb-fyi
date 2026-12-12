@@ -1,0 +1,53 @@
+{
+  "slug": "trane-technologies",
+  "company": "Trane Technologies",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 365,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 29,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "UA (Plumbers & Pipefitters)",
+      4
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Congreso de Uniones industriale de Puerto Rico",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 6,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 8,
+    "open:no_election": 358,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 13199
+}

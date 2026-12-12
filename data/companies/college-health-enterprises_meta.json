@@ -1,0 +1,51 @@
+{
+  "slug": "college-health-enterprises",
+  "company": "College Health Enterprises",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "Local 1199 National Health & Human Service Employees Union",
+      3
+    ],
+    [
+      "American Nurses' Association (ANA)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Local 2 United Federation of Teachers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C2_campus_city_match": 11,
+    "C_unique_city_match": 1,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 17,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 1423
+}

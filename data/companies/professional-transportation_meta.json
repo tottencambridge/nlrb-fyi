@@ -1,0 +1,56 @@
+{
+  "slug": "professional-transportation",
+  "company": "Professional Transportation, Inc. (PTI)",
+  "unit_noun": "associates",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 33,
+  "mapped_r_cases": 30,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "UE (United Electrical)",
+      5
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "United Transportation Union (UTU)",
+      1
+    ],
+    [
+      "United Service Employees Union, Local 1222, TCU, AFL-CIO",
+      1
+    ],
+    [
+      "Truck Drivers, Warehousemen & Helpers, Local Union No. 512",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 26,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 9,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1945
+}

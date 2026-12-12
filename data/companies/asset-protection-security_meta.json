@@ -1,0 +1,43 @@
+{
+  "slug": "asset-protection-security",
+  "company": "Asset Protection & Security Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Corpus Christi, TX headquarters (federal GSA security guard contractor)",
+    "as_of": "2026-01-01",
+    "source": "GSA eLibrary",
+    "url": "https://www.gsaelibrary.gsa.gov/ElibMain/home.do/contractorInfo.do?contractNumber=47QSWA22D006E&contractorName=ASSET+PROTECTION+%26+SECURITY+SERVICES%2C+L.P.&executeQuery=YES"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "FCGOA (Contract Guards)",
+      4
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      4
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 7,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 904
+}

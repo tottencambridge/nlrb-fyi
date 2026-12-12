@@ -1,0 +1,55 @@
+{
+  "slug": "hornblower-city-experiences",
+  "company": "City Experiences (Hornblower / NYC Ferry)",
+  "unit_noun": "markets",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 64,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "TWU (Transport Workers)",
+      3
+    ],
+    [
+      "American Maritime Officers",
+      2
+    ],
+    [
+      "INLANDBOATMEN'S UNION OF THE PACIFIC",
+      1
+    ],
+    [
+      "New York New Jersey Rail, LLC.",
+      1
+    ],
+    [
+      "MARINE ENGINEERS BENEFICIAL ASSOCIATION, AFL-CIO, DISTRICT 1 - PCD",
+      1
+    ],
+    [
+      "Inlandboatmen's Union of the Pacific",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "D_city_centroid_fallback": 10
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 63,
+    "open:pending": 1
+  },
+  "json_gzip_bytes": 2591
+}

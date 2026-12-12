@@ -1,0 +1,53 @@
+{
+  "slug": "ruan",
+  "company": "Ruan Transportation",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 22,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 43,
+  "mapped_r_cases": 40,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      22
+    ],
+    [
+      "IAMAW (Machinists)",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN AND HELPERS, LOCAL UNION NO. 509",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 38,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 15,
+    "city_approx:voted_yes": 16,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 21,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2898
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "whitestone-group",
+  "company": "The Whitestone Group",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 29,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      4
+    ],
+    [
+      "UGSOA (Government Security)",
+      3
+    ],
+    [
+      "USPOA (Security & Police Officers)",
+      2
+    ],
+    [
+      "The Protection & Response Officers of America, Inc. (PROA)",
+      2
+    ],
+    [
+      "NASPSO (Special Police & Security)",
+      1
+    ],
+    [
+      "Committee for Fair and Equal Representation",
+      1
+    ],
+    [
+      "INDUSTRIAL, TECHNICAL, PROFESSIONAL EMPLOYEES UNION",
+      1
+    ],
+    [
+      "Union Security Guards Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 28
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 8,
+    "city_approx:voted_yes": 13,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 5
+  },
+  "json_gzip_bytes": 1894
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "sco-family-of-services",
+  "company": "SCO Family of Services",
+  "unit_noun": "hubs",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 13,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SCO Family of Services",
+      1
+    ],
+    [
+      "DISTRICT 6, INTERNATIONAL UNION OF INDUSTRIAL, SERVICE, TRANSPORT & HEALTH EMPLOYEES",
+      1
+    ],
+    [
+      "Civil Service Employees Association Inc",
+      1
+    ],
+    [
+      "District 6, International Union of Industrial, Service, Transport and Health Employees",
+      1
+    ],
+    [
+      "Civil Service Employees Association, Inc., Local 1000",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 12,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 868
+}

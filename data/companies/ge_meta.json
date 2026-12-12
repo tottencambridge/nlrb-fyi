@@ -1,0 +1,62 @@
+{
+  "slug": "ge",
+  "company": "General Electric (GE Aerospace)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 148,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 78,
+  "mapped_r_cases": 71,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      17
+    ],
+    [
+      "IBEW",
+      14
+    ],
+    [
+      "UE (United Electrical)",
+      5
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 11,
+    "D_city_centroid_fallback": 58,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 24,
+    "city_approx:voted_yes": 10,
+    "open:no_election": 138,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 7567
+}

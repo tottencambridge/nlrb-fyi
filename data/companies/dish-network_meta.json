@@ -1,0 +1,49 @@
+{
+  "slug": "dish-network",
+  "company": "DISH Network (EchoStar)",
+  "unit_noun": "subscribers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 739000,
+    "label": "Broadband subscribers (EchoStar / DISH Network)",
+    "as_of": "2025-12-31",
+    "source": "EchoStar FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 385,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "CWA",
+      9
+    ],
+    [
+      "IBEW",
+      4
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 17,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 384,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 14219
+}

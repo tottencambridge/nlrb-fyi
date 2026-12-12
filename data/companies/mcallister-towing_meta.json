@@ -1,0 +1,52 @@
+{
+  "slug": "mcallister-towing",
+  "company": "McAllister Towing and Transportation",
+  "unit_noun": "ports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "International Organization of Master, Mates and Pilots, ILA-AFL-CIO",
+      2
+    ],
+    [
+      "International Organization of Masters, Mates and Pilots (MMP)",
+      1
+    ],
+    [
+      "Seafarers International Union of North America, AFL-CIO",
+      1
+    ],
+    [
+      "LOCAL 333 UNITED MARINE DIVISION ILA AFL-CIO",
+      1
+    ],
+    [
+      "International Organization of Masters, Mates and Pilots, ILA, AFL-CIO",
+      1
+    ],
+    [
+      "International Organization of Masters, Mates & Pilots ( ILA), AFL - CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 2,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 812
+}

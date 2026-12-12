@@ -1,0 +1,47 @@
+{
+  "slug": "yellow-yrc",
+  "company": "Yellow / YRC / Roadway / Holland",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 308,
+    "label": "North America LTL terminals prior to 2023 shutdown",
+    "as_of": "2022-12-31",
+    "source": "Yellow Investor Presentation",
+    "url": "https://www.sec.gov/Archives/edgar/data/716006/000095017023023055/yell-ex99_1.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 108,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 92,
+  "mapped_r_cases": 84,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      61
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 27,
+    "D_city_centroid_fallback": 56,
+    "E_unmapped_no_city": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 22,
+    "open:no_election": 90,
+    "open:voted_no_or_decert": 12,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 6882
+}

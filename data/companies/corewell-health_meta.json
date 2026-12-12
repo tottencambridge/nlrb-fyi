@@ -1,0 +1,62 @@
+{
+  "slug": "corewell-health",
+  "company": "Corewell Health (Beaumont / Spectrum Health)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 28,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 27,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      3
+    ],
+    [
+      "Michigan Association of Police (MAP)",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Gerber Memorial Hospital Employees Association",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 4,
+    "D_city_centroid_fallback": 18,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 22,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1969
+}

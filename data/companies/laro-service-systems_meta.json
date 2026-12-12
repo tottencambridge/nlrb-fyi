@@ -1,0 +1,36 @@
+{
+  "slug": "laro-service-systems",
+  "company": "Laro Service Systems",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "National Organization of Industrial Trade Unions",
+      1
+    ],
+    [
+      "Region 9A Int' Union WAW",
+      1
+    ],
+    [
+      "International Union of Journeymen & Allied Trades",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 3
+  },
+  "json_gzip_bytes": 564
+}

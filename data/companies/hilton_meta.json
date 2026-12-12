@@ -1,0 +1,73 @@
+{
+  "slug": "hilton",
+  "company": "Hilton Worldwide",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 9453,
+    "label": "properties worldwide",
+    "as_of": "2026-06-30",
+    "source": "Q2 2026 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000043/hlt-20260630.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 8460,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 211,
+  "mapped_r_cases": 201,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      25
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      23
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      16
+    ],
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      5
+    ],
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 19,
+    "B2_zip_match": 1,
+    "B_street_match": 25,
+    "C2_campus_city_match": 12,
+    "C_unique_city_match": 25,
+    "D_city_centroid_fallback": 114,
+    "E_unmapped_no_city": 10,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 41,
+    "city_approx:voted_yes": 18,
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "open:no_election": 8409,
+    "open:voted_no_or_decert": 21,
+    "open:voted_yes": 30
+  },
+  "json_gzip_bytes": 249854
+}

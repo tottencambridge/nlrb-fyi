@@ -1,0 +1,41 @@
+{
+  "slug": "alan-ritchey",
+  "company": "Alan Ritchey, Inc.",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "APWU (Postal Workers)",
+      2
+    ],
+    [
+      "Warehouse Union Local 6",
+      1
+    ],
+    [
+      "United Service Employees Union, Local 1222, TCIU, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 892
+}

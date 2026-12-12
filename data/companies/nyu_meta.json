@@ -1,0 +1,60 @@
+{
+  "slug": "nyu",
+  "company": "New York University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 267,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 31,
+  "mapped_r_cases": 27,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "UAW",
+      4
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "Local 1 Security Officers",
+      1
+    ],
+    [
+      "Local 1 Security Officers Union",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "1199SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 25,
+    "E_unmapped_no_city": 4,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 261,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 6725
+}

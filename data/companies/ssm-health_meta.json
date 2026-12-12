@@ -1,0 +1,35 @@
+{
+  "slug": "ssm-health",
+  "company": "SSM Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 347,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "National Nurses United",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 2,
+    "M1_multi_street_match": 5
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 332,
+    "open:pending": 12,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 9236
+}

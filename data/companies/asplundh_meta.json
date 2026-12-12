@@ -1,0 +1,61 @@
+{
+  "slug": "asplundh",
+  "company": "Asplundh Tree Expert",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 35,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 204,
+  "mapped_r_cases": 187,
+  "unmapped_r_cases": 17,
+  "union_breakdown": [
+    [
+      "IBEW",
+      126
+    ],
+    [
+      "LIUNA (Laborers)",
+      8
+    ],
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "UWUA (Utility Workers)",
+      6
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "International Union of Electronic, Electrical, Salaried, Machine & Furniture Workers (IUE)",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "United Mine Workers of America (UMWA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 19,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 159,
+    "E_unmapped_no_city": 17
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 56,
+    "city_approx:voted_yes": 71,
+    "open:no_election": 28,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 8433
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "dfw-security-protective-force",
+  "company": "DFW Security Protective Force",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      4
+    ],
+    [
+      "United Security Forces of America, International Union and its Local No. 3",
+      1
+    ],
+    [
+      "UNITED SECURITY FORCES OF AMERICA INTERNATIONAL UNION AND ITS LOCAL 217",
+      1
+    ],
+    [
+      "Illinois Council of Police Union on behalf of DFW Security Protective Force Employees",
+      1
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      1
+    ],
+    [
+      "LEOS-PBA (Law Enforcement Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 7,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 951
+}

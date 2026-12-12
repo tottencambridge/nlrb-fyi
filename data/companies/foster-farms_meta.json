@@ -1,0 +1,55 @@
+{
+  "slug": "foster-farms",
+  "company": "Foster Poultry Farms",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 48,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "League of Independent Workers of the San Joaquin Valley Local 2004",
+      1
+    ],
+    [
+      "League of Independent Workers of the San Joaquin Valley, Local 2004",
+      1
+    ],
+    [
+      "NOITU / IUJAT",
+      1
+    ],
+    [
+      "UNITED FARM WORKERS OF AMERICA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 2,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 7,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 40,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2454
+}

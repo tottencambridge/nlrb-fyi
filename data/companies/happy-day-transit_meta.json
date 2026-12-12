@@ -1,0 +1,35 @@
+{
+  "slug": "happy-day-transit",
+  "company": "Happy Day Transit",
+  "unit_noun": "depots",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "approx": true,
+    "label": "Brooklyn and Queens student transportation and ambulette yards",
+    "as_of": "2026-01-01",
+    "source": "NYC DOE Bus Contractors",
+    "url": "https://schools.nyc.gov"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "ATU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 318
+}

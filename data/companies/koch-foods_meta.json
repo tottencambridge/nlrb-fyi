@@ -1,0 +1,45 @@
+{
+  "slug": "koch-foods",
+  "company": "Koch Foods",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 36,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Independent Union of National Amalgamated Workers, Local 711",
+      2
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Truck Drivers, Chauffeurs, Warehousemen & Helpers Union, Local 707, National Production Workers Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 32,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 1713
+}

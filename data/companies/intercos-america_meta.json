@@ -1,0 +1,40 @@
+{
+  "slug": "intercos-america",
+  "company": "Intercos America",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "PRODUCTION WORKERS LOCAL UNION 148",
+      1
+    ],
+    [
+      "AMALGAMATED LOCAL 298, I.U.A.N.P.W., AFL-CIO",
+      1
+    ],
+    [
+      "IBTU (Brotherhood of Trade Unions)",
+      1
+    ],
+    [
+      "Local 713 IBOTU, UMD, ILA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 573
+}

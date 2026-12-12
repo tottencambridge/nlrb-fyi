@@ -1,0 +1,29 @@
+{
+  "slug": "steiner-electric",
+  "company": "Steiner Electric Company",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 11,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 679
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "sun-chemical",
+  "company": "Sun Chemical",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 23,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 25,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "Graphic Communications International Union (GCIU)",
+      5
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "Local 507-S, GCIU, AFL-CIO",
+      1
+    ],
+    [
+      "Chicago Ink Workers, Local 8",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 21,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2054
+}

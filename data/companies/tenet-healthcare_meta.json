@@ -1,0 +1,75 @@
+{
+  "slug": "tenet-healthcare",
+  "company": "Tenet Healthcare",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 741,
+    "label": "US hospitals, outpatient facilities, and surgery centers",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/70318/000007031826000012/thc-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 85,
+  "historical_unlisted_pins": 12,
+  "total_r_cases": 184,
+  "mapped_r_cases": 178,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "SEIU",
+      41
+    ],
+    [
+      "National Nurses United",
+      19
+    ],
+    [
+      "1199SEIU",
+      9
+    ],
+    [
+      "AFSCME",
+      6
+    ],
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "Local Independent Union",
+      5
+    ],
+    [
+      "UFCW",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 25,
+    "A_coord_snap": 5,
+    "B2_zip_match": 4,
+    "B_street_match": 4,
+    "C_unique_city_match": 18,
+    "D_city_centroid_fallback": 121,
+    "E_unmapped_no_city": 6,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 16,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 10,
+    "open:no_election": 77,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 8280
+}

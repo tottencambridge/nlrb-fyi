@@ -1,0 +1,65 @@
+{
+  "slug": "jll",
+  "company": "JLL (Jones Lang LaSalle)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 183,
+  "historical_unlisted_pins": 40,
+  "total_r_cases": 114,
+  "mapped_r_cases": 114,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      71
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Jones Lang LaSalle, Inc.",
+      1
+    ],
+    [
+      "UWUA (Utility Workers)",
+      1
+    ],
+    [
+      "AREA TRADES COUNCIL",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 49,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 14,
+    "D_city_centroid_fallback": 43
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 15,
+    "city_approx:voted_yes": 13,
+    "closed_or_unlisted:voted_no_or_decert": 12,
+    "closed_or_unlisted:voted_yes": 28,
+    "open:no_election": 173,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 10258
+}

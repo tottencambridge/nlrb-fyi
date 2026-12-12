@@ -1,0 +1,65 @@
+{
+  "slug": "veolia",
+  "company": "Veolia North America",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 155,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 83,
+  "mapped_r_cases": 80,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      16
+    ],
+    [
+      "Teamsters",
+      13
+    ],
+    [
+      "UWUA (Utility Workers)",
+      10
+    ],
+    [
+      "AFSCME",
+      4
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "ATU",
+      1
+    ],
+    [
+      "UTLITY WORKERS UNION OF AMERICA AFL-CIO",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "B_street_match": 7,
+    "C_unique_city_match": 11,
+    "D_city_centroid_fallback": 60,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 23,
+    "city_approx:voted_yes": 21,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 141,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 8437
+}

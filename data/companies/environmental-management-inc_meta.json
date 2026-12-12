@@ -1,0 +1,28 @@
+{
+  "slug": "environmental-management-inc",
+  "company": "Environmental Management Inc.",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Guthrie, OK hazardous waste remediation contractor",
+    "as_of": "2007-07-23",
+    "source": "US DOT OIG",
+    "url": "https://www.oig.dot.gov/sites/default/files/trans4_SAR1H_09_072307_508_compliant.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 51,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 51
+  },
+  "json_gzip_bytes": 2172
+}

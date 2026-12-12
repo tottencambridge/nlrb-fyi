@@ -1,0 +1,47 @@
+{
+  "slug": "olin-corp",
+  "company": "Olin Corporation (Winchester)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 8,
+    "label": "principal US chemical and Winchester ammunition manufacturing plants across TX, LA, AL, IL, MS, MO, and WI",
+    "as_of": "2025-12-31",
+    "source": "Olin Corporation Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000074303"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 17,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      6
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 17
+  },
+  "json_gzip_bytes": 1341
+}

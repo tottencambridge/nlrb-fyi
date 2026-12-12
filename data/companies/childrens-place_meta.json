@@ -1,0 +1,28 @@
+{
+  "slug": "childrens-place",
+  "company": "The Children's Place",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 442,
+    "label": "US and Puerto Rico retail stores",
+    "as_of": "2026-01-31",
+    "source": "The Children's Place FY2025 Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001041859"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1003,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 1,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "C_unique_city_match": 1
+  },
+  "pin_states": {
+    "open:no_election": 1002,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 32478
+}

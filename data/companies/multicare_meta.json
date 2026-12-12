@@ -1,0 +1,65 @@
+{
+  "slug": "multicare",
+  "company": "MultiCare Health System",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 229,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 73,
+  "mapped_r_cases": 73,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      16
+    ],
+    [
+      "SEIU",
+      16
+    ],
+    [
+      "AFT (Teachers)",
+      6
+    ],
+    [
+      "UAPD (Physicians & Dentists)",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      5
+    ],
+    [
+      "AFSCME",
+      5
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "1199SEIU",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 21,
+    "B_street_match": 5,
+    "D_city_centroid_fallback": 34,
+    "M1_multi_street_match": 12
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 175,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 13,
+    "open:voted_yes": 40
+  },
+  "json_gzip_bytes": 8171
+}

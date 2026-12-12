@@ -1,0 +1,30 @@
+{
+  "slug": "pace-southeast-michigan",
+  "company": "PACE Southeast Michigan",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 610
+}

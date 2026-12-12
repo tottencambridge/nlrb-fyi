@@ -1,0 +1,70 @@
+{
+  "slug": "first-student",
+  "company": "First Student",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 491,
+  "historical_unlisted_pins": 57,
+  "total_r_cases": 798,
+  "mapped_r_cases": 786,
+  "unmapped_r_cases": 12,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      267
+    ],
+    [
+      "ATU",
+      35
+    ],
+    [
+      "IAMAW (Machinists)",
+      19
+    ],
+    [
+      "USW (Steelworkers)",
+      8
+    ],
+    [
+      "AFSCME",
+      8
+    ],
+    [
+      "UFCW",
+      6
+    ],
+    [
+      "SEIU",
+      6
+    ],
+    [
+      "NOITU / IUJAT",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 67,
+    "A_coord_snap": 99,
+    "B_street_match": 12,
+    "C2_campus_city_match": 25,
+    "C_unique_city_match": 305,
+    "D_city_centroid_fallback": 252,
+    "E_unmapped_no_city": 12,
+    "M1_multi_street_match": 18,
+    "M2_multi_city_match": 8
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 105,
+    "city_approx:voted_yes": 63,
+    "closed_or_unlisted:voted_no_or_decert": 13,
+    "closed_or_unlisted:voted_yes": 44,
+    "open:no_election": 244,
+    "open:pending": 2,
+    "open:voted_no_or_decert": 117,
+    "open:voted_yes": 128
+  },
+  "json_gzip_bytes": 35057
+}

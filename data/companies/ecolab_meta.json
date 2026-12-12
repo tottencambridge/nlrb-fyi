@@ -1,0 +1,56 @@
+{
+  "slug": "ecolab",
+  "company": "Ecolab",
+  "unit_noun": "countries",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "International Brotherhood of Teamster, Local 641",
+      1
+    ],
+    [
+      "BCTGM",
+      1
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN AND HELPERS LOCAL UNION 745",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 16,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 42,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2558
+}

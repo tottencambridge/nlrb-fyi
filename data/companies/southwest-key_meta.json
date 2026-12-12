@@ -1,0 +1,27 @@
+{
+  "slug": "southwest-key",
+  "company": "Southwest Key Programs",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 26,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6
+  },
+  "pin_states": {
+    "open:no_election": 25,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1234
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "dxc-technology",
+  "company": "DXC Technology",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 33,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 63,
+  "mapped_r_cases": 61,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      31
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "IBEW",
+      2
+    ],
+    [
+      "TWU (Transport Workers)",
+      2
+    ],
+    [
+      "KENTUCKY LABORERS DISTRICT COUNCIL",
+      1
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "International Association of Mechinists and Aerospace Workers, AFL-CIO, Local Lodge 698",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 52,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 14,
+    "city_approx:voted_yes": 28,
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 29,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3946
+}

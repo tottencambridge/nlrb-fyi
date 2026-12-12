@@ -1,0 +1,49 @@
+{
+  "slug": "unfi",
+  "company": "UNFI (United Natural Foods)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 46,
+    "label": "distribution centers and warehouses",
+    "as_of": "2026-08-01",
+    "source": "FY2026 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 42,
+  "historical_unlisted_pins": 13,
+  "total_r_cases": 72,
+  "mapped_r_cases": 72,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      58
+    ],
+    [
+      "UFCW",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 20,
+    "A_coord_snap": 12,
+    "B_street_match": 3,
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 14,
+    "M1_multi_street_match": 8
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 4,
+    "closed_or_unlisted:voted_no_or_decert": 4,
+    "closed_or_unlisted:voted_yes": 9,
+    "open:no_election": 22,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 13
+  },
+  "json_gzip_bytes": 3915
+}

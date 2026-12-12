@@ -1,0 +1,50 @@
+{
+  "slug": "brunswick-corp",
+  "company": "Brunswick Corporation",
+  "unit_noun": "divisions",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "core marine divisions (Mercury Marine, Navico Group, and Brunswick Boat Group) with plants across multiple US states",
+    "as_of": "2025",
+    "source": "Brunswick Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000014930"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 18,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "ILA (Longshoremen)",
+      1
+    ],
+    [
+      "Metal Polishers, Buffers, Platers and Helpers International Union (MPBP)",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 16,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1269
+}

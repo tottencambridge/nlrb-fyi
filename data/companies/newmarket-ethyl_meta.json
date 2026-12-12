@@ -1,0 +1,40 @@
+{
+  "slug": "newmarket-ethyl",
+  "company": "NewMarket Corporation (Ethyl / Afton)",
+  "unit_noun": "subsidiaries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "primary specialty chemical operating subsidiaries (Afton Chemical and Ethyl Corporation)",
+    "as_of": "2025",
+    "source": "NewMarket Corporation SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001282637"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 10,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 733
+}

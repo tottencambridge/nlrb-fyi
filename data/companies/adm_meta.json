@@ -1,0 +1,63 @@
+{
+  "slug": "adm",
+  "company": "ADM (Archer Daniels Midland)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 359,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 73,
+  "mapped_r_cases": 71,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "BCTGM",
+      18
+    ],
+    [
+      "Teamsters",
+      10
+    ],
+    [
+      "American Federation of Grain Millers (AFGM)",
+      5
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "International Brotherhood of Firemen and Oilers (IBFO)",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ],
+    [
+      "Grain Millers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 51,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 345,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 13535
+}

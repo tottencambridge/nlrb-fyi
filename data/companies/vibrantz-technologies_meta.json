@@ -1,0 +1,52 @@
+{
+  "slug": "vibrantz-technologies",
+  "company": "Vibrantz Technologies (Ferro / Prince Minerals)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 19,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "Union code 186",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "UE (United Electrical)",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical & Energy Workers International Union, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 17,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1581
+}

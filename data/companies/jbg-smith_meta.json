@@ -1,0 +1,29 @@
+{
+  "slug": "jbg-smith",
+  "company": "JBG SMITH Properties",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 38,
+    "approx": true,
+    "label": "operating commercial and multifamily properties in the Washington, DC metro area",
+    "as_of": "2025-12-31",
+    "source": "JBG SMITH Properties Form 10-K (SEC)",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001689796"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 3
+  },
+  "json_gzip_bytes": 375
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "upmc",
+  "company": "UPMC (University of Pittsburgh Medical Center)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 757,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 46,
+  "mapped_r_cases": 46,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      5
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      5
+    ],
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      4
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "NUHHCE (District 1199)",
+      1
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "Somerset Professional Nurses Association/Healthcare-PSEA/PSEA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 38,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 749,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 19277
+}

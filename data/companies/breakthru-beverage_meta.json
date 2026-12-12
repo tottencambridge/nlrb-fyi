@@ -1,0 +1,38 @@
+{
+  "slug": "breakthru-beverage",
+  "company": "Breakthru Beverage Group",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "UFCW",
+      5
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 16,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 1858
+}

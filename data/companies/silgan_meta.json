@@ -1,0 +1,57 @@
+{
+  "slug": "silgan",
+  "company": "Silgan Containers",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 65,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "SMART (Sheet Metal)",
+      3
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Glass, Molders, Pottery, Plastics & Allied Workers International Union",
+      1
+    ],
+    [
+      "GLASS, MOLDERS, POTTERY, PLASTICS AND ALLIED WORKERS INTERNATIONAL UNION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 9,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 58,
+    "open:voted_no_or_decert": 6,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3434
+}

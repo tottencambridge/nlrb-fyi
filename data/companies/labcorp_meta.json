@@ -1,0 +1,62 @@
+{
+  "slug": "labcorp",
+  "company": "Labcorp",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2000,
+    "approx": true,
+    "label": "US patient service centers (2,000+)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000111/lh-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3487,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 47,
+  "mapped_r_cases": 45,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "UFCW",
+      16
+    ],
+    [
+      "AFT (Teachers)",
+      11
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "IUPAT (Painters)",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 7,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 13,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 23
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 3408,
+    "open:voted_no_or_decert": 62,
+    "open:voted_yes": 17
+  },
+  "json_gzip_bytes": 110665
+}

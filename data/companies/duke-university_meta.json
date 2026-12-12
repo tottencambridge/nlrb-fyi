@@ -1,0 +1,46 @@
+{
+  "slug": "duke-university",
+  "company": "Duke University",
+  "unit_noun": "sub-campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 91,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ],
+    [
+      "ATU",
+      3
+    ],
+    [
+      "NewsGuild (CWA)",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "Workers United (SEIU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 90,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2511
+}

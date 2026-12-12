@@ -1,0 +1,32 @@
+{
+  "slug": "forty-niner-shops",
+  "company": "Forty Niner Shops (CSULB Beach Shops)",
+  "unit_noun": "organizations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CALIFORNIA STATE UNIVERSITY EMPLOYEES UNION",
+      3
+    ],
+    [
+      "California State University Employees Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C_unique_city_match": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 376
+}

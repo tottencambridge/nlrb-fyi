@@ -1,0 +1,45 @@
+{
+  "slug": "united-site-services",
+  "company": "United Site Services",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 197,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "INTERNATIONAL CHEMICAL WORKERS UNION CONCIL, AFL-CIO, CLC",
+      1
+    ],
+    [
+      "SMART (Sheet Metal)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 194,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 7202
+}

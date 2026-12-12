@@ -1,0 +1,72 @@
+{
+  "slug": "lockheed-martin",
+  "company": "Lockheed Martin",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 333,
+    "label": "locations primarily in the US",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 114,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 128,
+  "mapped_r_cases": 116,
+  "unmapped_r_cases": 12,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      47
+    ],
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "IBEW",
+      4
+    ],
+    [
+      "CWA",
+      3
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      2
+    ],
+    [
+      "Metal Trades Department, AFL-CIO",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "International Brotherhood of Electrical",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 9,
+    "B_street_match": 1,
+    "C_unique_city_match": 12,
+    "D_city_centroid_fallback": 94,
+    "E_unmapped_no_city": 12
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 27,
+    "city_approx:voted_yes": 29,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 106,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 8336
+}

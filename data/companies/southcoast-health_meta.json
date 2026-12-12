@@ -1,0 +1,55 @@
+{
+  "slug": "southcoast-health",
+  "company": "Southcoast Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 77,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "Massachusetts Nurses Association",
+      3
+    ],
+    [
+      "American Nurses' Association (ANA)",
+      2
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "D_city_centroid_fallback": 14,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 75,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 2873
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "asi-operations",
+  "company": "ASI Operations",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 2,
+    "label": "Solana (Arizona) and Mojave (California) solar plants operated",
+    "as_of": "2020-01-01",
+    "source": "SEC Form 20-F (Atlantica)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1601072/000114036120017254/R8.htm"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 2,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 285
+}

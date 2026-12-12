@@ -1,0 +1,42 @@
+{
+  "slug": "gfl-environmental",
+  "company": "GFL Environmental",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 155,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "Chemical & Production Workers Union Local No. 30, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 10,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 148,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 6009
+}

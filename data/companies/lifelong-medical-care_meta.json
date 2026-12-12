@@ -1,0 +1,31 @@
+{
+  "slug": "lifelong-medical-care",
+  "company": "LifeLong Medical Care",
+  "unit_noun": "centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "AFSCME",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "open:voted_yes": 12
+  },
+  "json_gzip_bytes": 616
+}

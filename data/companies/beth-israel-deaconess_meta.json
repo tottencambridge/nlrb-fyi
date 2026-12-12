@@ -1,0 +1,47 @@
+{
+  "slug": "beth-israel-deaconess",
+  "company": "Beth Israel Deaconess Medical Center",
+  "unit_noun": "beds",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 35,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 10,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFSPSO (Special Police & Security)",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ],
+    [
+      "NEW ENGLAND COALITION OF PUBLIC SAFETY",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 33,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1484
+}

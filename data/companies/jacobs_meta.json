@@ -1,0 +1,66 @@
+{
+  "slug": "jacobs",
+  "company": "Jacobs Solutions",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Dallas headquarters and global engineering offices",
+    "as_of": "2026-02-02",
+    "source": "SEC Form 424B5",
+    "url": "https://www.sec.gov/Archives/edgar/data/52988/000119312526076571/d71399d424b5.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 59,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 53,
+  "mapped_r_cases": 51,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      11
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "Ironworkers",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "International Association of Mechinists and Aerospace Workers, AFL-CIO, Local Lodge 698",
+      1
+    ],
+    [
+      "International Union, U.A.W.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 44,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 57,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4028
+}

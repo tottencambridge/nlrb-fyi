@@ -1,0 +1,70 @@
+{
+  "slug": "hyatt",
+  "company": "Hyatt Hotels",
+  "unit_noun": "properties",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1500,
+    "approx": true,
+    "label": "hotels and all-inclusive properties worldwide (1,500+)",
+    "as_of": "2025-12-31",
+    "source": "Q4 2025 Earnings Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000004/q42025earningsrelease.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1470,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 74,
+  "mapped_r_cases": 67,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      15
+    ],
+    [
+      "UNITE HERE",
+      7
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      2
+    ],
+    [
+      "CWA",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "A_coord_snap": 10,
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 46,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 17,
+    "city_approx:voted_yes": 10,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1455,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 43922
+}

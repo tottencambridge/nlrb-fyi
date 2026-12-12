@@ -1,0 +1,42 @@
+{
+  "slug": "cook-illinois",
+  "company": "Cook-Illinois Corporation",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 12,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      7
+    ],
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "Local Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 6,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1191
+}

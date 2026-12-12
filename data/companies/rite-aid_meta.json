@@ -1,0 +1,63 @@
+{
+  "slug": "rite-aid",
+  "company": "Rite Aid",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4392,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 147,
+  "mapped_r_cases": 131,
+  "unmapped_r_cases": 16,
+  "union_breakdown": [
+    [
+      "UFCW",
+      64
+    ],
+    [
+      "RWDSU (UFCW)",
+      5
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "CWA",
+      2
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 19,
+    "C_unique_city_match": 40,
+    "D_city_centroid_fallback": 67,
+    "E_unmapped_no_city": 16,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 34,
+    "city_approx:voted_yes": 18,
+    "open:no_election": 4331,
+    "open:voted_no_or_decert": 39,
+    "open:voted_yes": 22
+  },
+  "json_gzip_bytes": 117930
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "ges-exposition",
+  "company": "GES Exposition Services",
+  "unit_noun": "US offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 78,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 21,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "International Alliance of Theatrical and Stage Employees, Local 835, AFL-CIO",
+      3
+    ],
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "IUPAT (Painters)",
+      1
+    ],
+    [
+      "IATSE (Stage Employees)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 15,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 75,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3658
+}

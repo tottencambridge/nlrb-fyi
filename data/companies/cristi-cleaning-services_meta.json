@@ -1,0 +1,46 @@
+{
+  "slug": "cristi-cleaning-services",
+  "company": "Cristi Cleaning Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Hackensack, New Jersey commercial cleaning contractor",
+    "as_of": "2026-01-01",
+    "source": "Port Authority NY NJ",
+    "url": "https://www.panynj.gov/port-authority/en/business-opportunities/prequalified-lists.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "LOCAL 74 USWU",
+      1
+    ],
+    [
+      "LOCAL 73, I.B.O.T.U.",
+      1
+    ],
+    [
+      "Local 713, IBOTU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 501
+}

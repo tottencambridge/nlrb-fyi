@@ -1,0 +1,36 @@
+{
+  "slug": "hawaii-pacific-health",
+  "company": "Hawaii Pacific Health",
+  "unit_noun": "medical centers",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 13,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "ILWU (Longshore & Warehouse)",
+      3
+    ],
+    [
+      "Hawaii Nurses' Association - Office of Professional Employees International Union Local 50",
+      1
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 13
+  },
+  "json_gzip_bytes": 879
+}

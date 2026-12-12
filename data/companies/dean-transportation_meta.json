@@ -1,0 +1,53 @@
+{
+  "slug": "dean-transportation",
+  "company": "Dean Transportation",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 10,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 12,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Dean Transportation Employee's Union",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Int'l Union of Operating Eng. Local 547, A,B,C,E,H",
+      1
+    ],
+    [
+      "Local 547 Operating Eng.",
+      1
+    ],
+    [
+      "Troy Transportation Association (TTA), Michigan Education Association (MEA), National Education Association (NEA)",
+      1
+    ],
+    [
+      "Dean Transportation Employees Union (DTEU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 2,
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1221
+}

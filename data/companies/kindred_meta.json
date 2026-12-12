@@ -1,0 +1,63 @@
+{
+  "slug": "kindred",
+  "company": "Kindred Hospitals (ScionHealth)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 112,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 60,
+  "mapped_r_cases": 60,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      18
+    ],
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      11
+    ],
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "National Nurses United",
+      5
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "AFSCME",
+      1
+    ],
+    [
+      "1199SEIU",
+      1
+    ],
+    [
+      "Washington State Nurses Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "B_street_match": 22,
+    "C_unique_city_match": 18,
+    "D_city_centroid_fallback": 17,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 6,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 93,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 16
+  },
+  "json_gzip_bytes": 5833
+}

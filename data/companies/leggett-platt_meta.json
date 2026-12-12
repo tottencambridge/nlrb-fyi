@@ -1,0 +1,51 @@
+{
+  "slug": "leggett-platt",
+  "company": "Leggett & Platt",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 34,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 33,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      8
+    ],
+    [
+      "United Furniture Workers of America (UFW)",
+      7
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Union of Needletrades, Industrial and Textile Employees - Southern Region Joint Board, AFL-CIO",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 19,
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 29,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 2509
+}

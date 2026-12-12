@@ -1,0 +1,44 @@
+{
+  "slug": "north-shore-linen",
+  "company": "North Shore Linen",
+  "unit_noun": "operators",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Long Island commercial linen service (Freeport / Copiague, NY)",
+    "as_of": "2026-01-01",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/29-CB-076051"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 12,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "United Workers of America",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "NOITU / IUJAT",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 522
+}

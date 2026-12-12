@@ -1,0 +1,35 @@
+{
+  "slug": "carpenter-technology",
+  "company": "Carpenter Technology",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 15,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      4
+    ],
+    [
+      "Glass, Molders, Pottery, Plastics and Allied Workers International Union (GMP)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 1088
+}

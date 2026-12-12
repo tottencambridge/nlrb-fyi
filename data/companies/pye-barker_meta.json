@@ -1,0 +1,33 @@
+{
+  "slug": "pye-barker",
+  "company": "Pye-Barker Fire & Safety",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 132,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UA (Plumbers & Pipefitters)",
+      2
+    ],
+    [
+      "Sprinkler Fitters and Apprentices Local 696",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 9
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 132
+  },
+  "json_gzip_bytes": 5180
+}

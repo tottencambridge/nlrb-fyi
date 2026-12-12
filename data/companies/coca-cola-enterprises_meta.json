@@ -1,0 +1,63 @@
+{
+  "slug": "coca-cola-enterprises",
+  "company": "Coca-Cola Enterprises",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 437,
+    "label": "production (76) and distribution (361) facilities prior to US split",
+    "as_of": "1999-12-31",
+    "source": "FY1999 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/804055/000095014400003351/0000950144-00-003351-d1.html"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 147,
+  "mapped_r_cases": 139,
+  "unmapped_r_cases": 8,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      53
+    ],
+    [
+      "IAMAW (Machinists)",
+      4
+    ],
+    [
+      "Wholesale Delivery Drivers, Salespersons, Industrial and Allied Workers, Local 848",
+      2
+    ],
+    [
+      "National Maritime Union of America (NMU)",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      1
+    ],
+    [
+      "United Mine Workers of America (UMWA)",
+      1
+    ],
+    [
+      "United Industrial Workers",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 139,
+    "E_unmapped_no_city": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 73,
+    "city_approx:voted_yes": 20,
+    "open:no_election": 9
+  },
+  "json_gzip_bytes": 5859
+}

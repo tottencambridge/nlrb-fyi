@@ -1,0 +1,41 @@
+{
+  "slug": "robinson-aviation",
+  "company": "Robinson Aviation (RVA)",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "PROFESSIONAL AIR TRAFFIC CONTROLLERS ORGANIZATION, INC. (PATCO)",
+      2
+    ],
+    [
+      "*",
+      2
+    ],
+    [
+      "Professional Air Traffic Controllers Organization, Inc. (PATCO Inc.)",
+      1
+    ],
+    [
+      "PATCO [Professional Air Traffic Controllers Organization]",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 23,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 1113
+}

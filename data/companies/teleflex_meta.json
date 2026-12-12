@@ -1,0 +1,38 @@
+{
+  "slug": "teleflex",
+  "company": "Teleflex",
+  "unit_noun": "regions",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 6,
+    "approx": true,
+    "label": "major global medical device manufacturing hubs including the US, Ireland, Malaysia, Mexico, Belgium, and Czech Republic",
+    "as_of": "2025",
+    "source": "Teleflex Incorporated SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000096943"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 23,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UAW",
+      2
+    ],
+    [
+      "UFCW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 23
+  },
+  "json_gzip_bytes": 1172
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "asarco",
+  "company": "ASARCO (Grupo Mexico)",
+  "unit_noun": "operations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "United Mine Workers of America (UMWA)",
+      2
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "International Union of District 50, Allied and Technical Workers",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 729
+}

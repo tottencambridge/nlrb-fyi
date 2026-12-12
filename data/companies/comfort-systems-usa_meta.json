@@ -1,0 +1,36 @@
+{
+  "slug": "comfort-systems-usa",
+  "company": "Comfort Systems USA",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 190,
+    "approx": true,
+    "label": "US mechanical and electrical contracting locations across 27 states",
+    "as_of": "2025",
+    "source": "Comfort Systems USA, Inc. SEC Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001035983"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UA Local 469",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 29,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1486
+}

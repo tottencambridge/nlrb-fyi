@@ -1,0 +1,35 @@
+{
+  "slug": "saic",
+  "company": "SAIC (Science Applications International)",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 112,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      10
+    ],
+    [
+      "IBEW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 111,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 4784
+}

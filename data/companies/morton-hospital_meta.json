@@ -1,0 +1,50 @@
+{
+  "slug": "morton-hospital",
+  "company": "Morton Hospital (Brown University Health)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 11,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      3
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "American Nurses' Association (ANA)",
+      1
+    ],
+    [
+      "Hospital Workers Union, Local 767, a/w S",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "UFSPSO (Special Police & Security)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 3,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 9,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 806
+}

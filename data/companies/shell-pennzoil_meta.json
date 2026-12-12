@@ -1,0 +1,51 @@
+{
+  "slug": "shell-pennzoil",
+  "company": "Shell / Pennzoil-Quaker State",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 85000,
+    "approx": true,
+    "label": "global employees across energy and petrochemicals (approx.)",
+    "as_of": "2025-12-31",
+    "source": "Shell FY2025 Form 20-F",
+    "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 138,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical and E",
+      1
+    ],
+    [
+      "Paper, Allied-Industrial, Chemical & Energy Workers International Union (PACE)",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 11
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 138
+  },
+  "json_gzip_bytes": 5232
+}

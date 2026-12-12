@@ -1,0 +1,56 @@
+{
+  "slug": "conocophillips",
+  "company": "ConocoPhillips",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 9900,
+    "approx": true,
+    "label": "global employees (approx.)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 24,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 20,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ],
+    [
+      "ROCKY MOUNTAIN UNITED INDEPENDANT UNION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 24
+  },
+  "json_gzip_bytes": 1866
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "genesis-healthcare",
+  "company": "Genesis HealthCare",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 110,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 70,
+  "mapped_r_cases": 69,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "SEIU",
+      23
+    ],
+    [
+      "UFCW",
+      6
+    ],
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "1199SEIU",
+      4
+    ],
+    [
+      "NUHHCE (District 1199)",
+      3
+    ],
+    [
+      "LIUNA (Laborers)",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 51,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 18,
+    "city_approx:voted_yes": 15,
+    "open:no_election": 100,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 6375
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "cbre",
+  "company": "CBRE",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 159,
+  "historical_unlisted_pins": 48,
+  "total_r_cases": 86,
+  "mapped_r_cases": 86,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      64
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      2
+    ],
+    [
+      "LOCAL 324 OPERATING ENG.",
+      1
+    ],
+    [
+      "STATIONARY ENGINEERS UNION LOCAL 39, AFL-CIO",
+      1
+    ],
+    [
+      "STATIONARY ENGINEERS LOCAL 39, AFL-CIO",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 48,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 32
+  },
+  "pin_states": {
+    "city_approx:pending": 3,
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 15,
+    "closed_or_unlisted:voted_no_or_decert": 8,
+    "closed_or_unlisted:voted_yes": 40,
+    "open:no_election": 153,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 9830
+}

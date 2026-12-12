@@ -1,0 +1,57 @@
+{
+  "slug": "united-rentals",
+  "company": "United Rentals",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1768,
+    "label": "rental locations (US, Canada, Europe, Australia)",
+    "as_of": "2026-01-01",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1067701/000106770126000007/uri-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1576,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 103,
+  "mapped_r_cases": 93,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      41
+    ],
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "International Union of Operating Enginners, Local 825, AFL-CIO",
+      2
+    ],
+    [
+      "LABORERS' LOCAL UNION 886",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 15,
+    "B2_zip_match": 1,
+    "B_street_match": 5,
+    "C_unique_city_match": 25,
+    "D_city_centroid_fallback": 42,
+    "E_unmapped_no_city": 10,
+    "M2_multi_city_match": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 22,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "open:no_election": 1532,
+    "open:voted_no_or_decert": 28,
+    "open:voted_yes": 16
+  },
+  "json_gzip_bytes": 50116
+}

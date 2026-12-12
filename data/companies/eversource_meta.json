@@ -1,0 +1,40 @@
+{
+  "slug": "eversource",
+  "company": "Eversource Energy (CL&P / NSTAR)",
+  "unit_noun": "communities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 30,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 95,
+  "mapped_r_cases": 91,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "IBEW",
+      56
+    ],
+    [
+      "USW (Steelworkers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 38,
+    "C_venue_city_match": 1,
+    "D_city_centroid_fallback": 39,
+    "E_unmapped_no_city": 4,
+    "M2_multi_city_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 16,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 9
+  },
+  "json_gzip_bytes": 3062
+}

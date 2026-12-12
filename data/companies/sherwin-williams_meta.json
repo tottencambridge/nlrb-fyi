@@ -1,0 +1,63 @@
+{
+  "slug": "sherwin-williams",
+  "company": "Sherwin-Williams",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 4700,
+    "approx": true,
+    "label": "US and Canada paint stores (approx.)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5185,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 24,
+  "mapped_r_cases": 24,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUPAT (Painters)",
+      6
+    ],
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Laborers Local Union No. 681",
+      1
+    ],
+    [
+      "International Union of Painters & Allied Trade, Local 1961",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 4,
+    "B_street_match": 2,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 11
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 5179,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 149435
+}

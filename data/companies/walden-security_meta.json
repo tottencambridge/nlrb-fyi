@@ -1,0 +1,63 @@
+{
+  "slug": "walden-security",
+  "company": "Walden Security",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 17,
+  "historical_unlisted_pins": 18,
+  "total_r_cases": 34,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "USCSO (Court Security)",
+      11
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "UGSOA (Government Security)",
+      2
+    ],
+    [
+      "Government Security Guards Association",
+      2
+    ],
+    [
+      "Uni\u00f3n de Profesionales de la Seguridad Privada y el Transporte de Valores",
+      1
+    ],
+    [
+      "Northeast Alabama Court Security Officers Benevolent Association",
+      1
+    ],
+    [
+      "Ohio Patrolmen's Benevolent Association",
+      1
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 19,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 4,
+    "closed_or_unlisted:voted_no_or_decert": 7,
+    "closed_or_unlisted:voted_yes": 11,
+    "open:no_election": 15,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2631
+}

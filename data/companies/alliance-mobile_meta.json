@@ -1,0 +1,27 @@
+{
+  "slug": "alliance-mobile",
+  "company": "Alliance Mobile",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 4,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CWA",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4
+  },
+  "pin_states": {
+    "closed_or_unlisted:voted_yes": 4,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 547
+}

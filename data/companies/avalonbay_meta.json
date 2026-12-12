@@ -1,0 +1,40 @@
+{
+  "slug": "avalonbay",
+  "company": "AvalonBay Communities",
+  "unit_noun": "companies",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "publicly traded US multifamily REIT operating Avalon, AVA, eaves, and Kanso apartment communities",
+    "as_of": "2025-12-31",
+    "source": "AvalonBay Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/915912/000091591226000004/avb-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "Brotherhood of Amalgamated Trades, Local Union 514",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 7,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 771
+}

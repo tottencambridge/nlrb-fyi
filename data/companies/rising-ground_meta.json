@@ -1,0 +1,59 @@
+{
+  "slug": "rising-ground",
+  "company": "Rising Ground",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 18,
+  "mapped_r_cases": 18,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Warehouse Production Sales and Allied Service Employees Union Local 811 AFL-CIO",
+      5
+    ],
+    [
+      "AFT (Teachers)",
+      4
+    ],
+    [
+      "Workers Essential at Leake and Watts (WELAW), New York State United Teachers (NUSUT",
+      2
+    ],
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "New York State United Teachers (NYSUT) Regional Office",
+      1
+    ],
+    [
+      "Warehouse Production sales and allied service employees union local 811 AFL-CIO",
+      1
+    ],
+    [
+      "Warehouse Production Sales and Allied Service Employees",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 5,
+    "D_city_centroid_fallback": 9,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 2,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 963
+}

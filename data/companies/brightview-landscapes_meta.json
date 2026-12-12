@@ -1,0 +1,44 @@
+{
+  "slug": "brightview-landscapes",
+  "company": "BrightView Landscapes",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 481,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 10,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Construction Council Local Union 175, Utility Workers of America, AFL-CIO",
+      1
+    ],
+    [
+      "Local 1922",
+      1
+    ],
+    [
+      "Laborers Union Local 324",
+      1
+    ],
+    [
+      "Progressive Workers Union Local 311",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 478,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 15371
+}

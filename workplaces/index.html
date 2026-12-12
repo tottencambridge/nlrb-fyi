@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Unionized Businesses | The Labor Board FYI</title>
+<meta name="description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Find Unionized Businesses | The Labor Board FYI">
+<meta property="og:description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Find Unionized Businesses | The Labor Board FYI">
+<meta name="twitter:description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css?v=20261210z">
+</head>
+<body>
+<header class="phero-sub">
+  <img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><span class="here">Workplaces</span><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a href="../unions/index.html">Unions</a></nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="page-head">
+    <h1>Find unionized businesses</h1>
+    <span id="dateline" hidden></span>
+    <div class="lookup">
+      <div class="lookup-row">
+        <input id="q" type="text" placeholder="City, state, ZIP, or shop name" aria-label="City, state, ZIP, or shop name">
+        <button id="near-me" type="button" class="near-btn">Near me</button>
+        <button id="go" type="button">Find</button>
+        <button id="reset" type="button" hidden></button>
+      </div>
+      <p class="meta geo-note" id="geo-note" hidden></p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="filter-strip">
+      <span class="sector-cats" role="group" aria-label="Workplace category filter">
+        <button class="cbtn" type="button" data-cat="all" aria-pressed="true">All workplaces</button>
+        <button class="cbtn" type="button" data-cat="shop" aria-pressed="false">All shops</button>
+        <button class="cbtn" type="button" data-cat="food" aria-pressed="false">Food &amp; coffee</button>
+        <button class="cbtn" type="button" data-cat="retail" aria-pressed="false">Retail</button>
+        <button class="cbtn" type="button" data-cat="lodging" aria-pressed="false">Hotels</button>
+        <button class="cbtn" type="button" data-cat="arts" aria-pressed="false">Arts &amp; venues</button>
+        <button class="cbtn" type="button" data-cat="care" aria-pressed="false">Health &amp; schools</button>
+      </span>
+      <button id="pending-btn" class="preset-btn" type="button" aria-pressed="true">Pending votes</button>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="mapbox">
+      <div class="map-legend" aria-label="Map pin key">
+        <span class="leg-title">Map key</span>
+        <span class="leg-item" data-tip="Unionized consumer storefront (voted yes or contract on file)."><span class="dot yes"></span>Unionized shop</span>
+        <span class="leg-item" data-tip="Workers filed to unionize; the vote or ballot count is still pending."><span class="dot pending"></span>Vote pending</span>
+        <span class="leg-item" data-tip="Consumer-facing unionized services (hospitals, clinics, auto/tire shops, schools, dispensaries)."><span class="dot nonshop"></span>Consumer services</span>
+        <span class="leg-item" data-tip="Industrial, manufacturing, warehouse, logistics, and B2B unionized workplaces."><span class="dot industrial"></span>Industrial / B2B</span>
+      </div>
+      <div id="map" aria-label="Interactive street map of unionized US businesses"></div>
+    </div>
+    <div class="panel" id="results-panel" hidden><div class="sheet-handle" id="sheet-handle" role="button" tabindex="0" aria-label="Resize results panel"><span></span></div><div class="panel-head"><h3 id="panel-title">Results</h3><button type="button" id="panel-close" class="panel-close" aria-label="Close panel">&times;</button></div><div id="nearest-list"></div></div>
+  </div>
+  <details class="unmapped-wrap" hidden>
+    <summary id="unmapped-summary">Petitions without a matched city or state on file</summary>
+    <p class="meta" style="margin-top:8px">These NLRB filings name a neighborhood, military base, or unincorporated place outside the Census Gazetteer list. Sorted newest first.</p>
+    <div class="unmapped-bar"><input id="unmapped-q" type="search" placeholder="Filter by employer, city, state, or case #"></div>
+    <div class="tw"><table><thead><tr><th>Case</th><th>Employer</th><th>Type</th><th>City, State</th><th>Filed</th><th>Latest tally</th></tr></thead><tbody id="unmapped-body"></tbody></table></div>
+  </details>
+  <div class="colophon">
+    <p><b>Not a government site.</b> The Labor Board FYI (nlrb.fyi) is an independent project and is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>) or any government agency. Where a number here disagrees with the Board's, the Board is right: tell us at corrections@nlrb.fyi · <a href="../sources.html">Sources</a>.</p>
+  </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="map.js?v=20261210za" defer></script>
+</body>
+</html>

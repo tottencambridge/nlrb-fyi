@@ -1,0 +1,47 @@
+{
+  "slug": "syracuse-university",
+  "company": "Syracuse University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 56,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "American Nurses' Association (ANA)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "SEIU",
+      2
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "SYRACUSE UNIVERSITY DEPARTMENT OF PUBLIC SAFETY OFFICERS",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 14
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 56
+  },
+  "json_gzip_bytes": 1922
+}

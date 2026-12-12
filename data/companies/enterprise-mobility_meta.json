@@ -1,0 +1,50 @@
+{
+  "slug": "enterprise-mobility",
+  "company": "Enterprise Mobility (Enterprise / National / Alamo)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6264,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 31,
+  "mapped_r_cases": 29,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      21
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Peninsula Auto Mechanics Local Lodge No. 1414",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 2,
+    "B_street_match": 4,
+    "D_city_centroid_fallback": 18,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 6254,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 182077
+}

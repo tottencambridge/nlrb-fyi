@@ -1,0 +1,62 @@
+{
+  "slug": "jamaica-hospital",
+  "company": "Jamaica Hospital Medical Center (MediSys)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 28,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 37,
+  "mapped_r_cases": 34,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "1199SEIU",
+      7
+    ],
+    [
+      "SEIU",
+      4
+    ],
+    [
+      "Local 1199 National Health & Human Service Employees Union",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "Local 1199 National Health & Human Servi",
+      1
+    ],
+    [
+      "1199 National Health & Human Service Emp",
+      1
+    ],
+    [
+      "Health & Human Servcie Local 1199",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 5,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 27,
+    "E_unmapped_no_city": 3,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 25,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 1921
+}

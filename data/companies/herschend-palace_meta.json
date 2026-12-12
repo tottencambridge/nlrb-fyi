@@ -1,0 +1,33 @@
+{
+  "slug": "herschend-palace",
+  "company": "Herschend Family Entertainment (Palace Entertainment)",
+  "unit_noun": "parks",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 76,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "BCTGM",
+      2
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 74,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 2011
+}

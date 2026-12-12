@@ -1,0 +1,48 @@
+{
+  "slug": "ford",
+  "company": "Ford Motor Company",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 42,
+    "label": "manufacturing and assembly plants globally (409+ operations facilities)",
+    "as_of": "2025-12-31",
+    "source": "2025 Annual Report",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000166/e26003_f-ars.pdf"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2522,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 60,
+  "mapped_r_cases": 59,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "UAW",
+      37
+    ],
+    [
+      "Local Independent Union",
+      11
+    ],
+    [
+      "Independent Union of Plant Protection Employees",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 49,
+    "E_unmapped_no_city": 1,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 14,
+    "open:no_election": 2514,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 78846
+}

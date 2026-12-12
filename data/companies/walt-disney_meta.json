@@ -1,0 +1,64 @@
+{
+  "slug": "walt-disney",
+  "company": "Walt Disney Parks and Resorts",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 200,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 43,
+  "mapped_r_cases": 38,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "IATSE (Stage Employees)",
+      7
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "UBC (Carpenters)",
+      2
+    ],
+    [
+      "UNITE HERE",
+      2
+    ],
+    [
+      "Actors' Equity Association (AEA)",
+      1
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "INTERNATIONAL CINEMATOGRPHERS GUILD, LOCAL 600 OF THE INTERNATIONAL ALLIANCE OF STAGE AND THEATRICAL EMPLOYEES, MOVING PICTURE TECHNICIANS, ARTISTS AND ALLIED CRAFTS",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 7,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 26,
+    "E_unmapped_no_city": 5,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 195,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 5854
+}

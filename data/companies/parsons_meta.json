@@ -1,0 +1,50 @@
+{
+  "slug": "parsons",
+  "company": "Parsons Corporation",
+  "unit_noun": "employees",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 620,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 14,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "AFT (Teachers)",
+      4
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IATSE (Stage Employees)",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "Workers United (SEIU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 617,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 18662
+}

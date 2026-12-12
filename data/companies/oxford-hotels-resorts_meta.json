@@ -1,0 +1,27 @@
+{
+  "slug": "oxford-hotels-resorts",
+  "company": "Oxford Hotels & Resorts",
+  "unit_noun": "rooms",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "C_unique_city_match": 5
+  },
+  "pin_states": {
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 334
+}

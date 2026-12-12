@@ -1,0 +1,53 @@
+{
+  "slug": "dominion-energy",
+  "company": "Dominion Energy (Virginia Power / South Carolina Electric & Gas)",
+  "unit_noun": "states",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 3,
+    "label": "core regulated utility states (VA, NC, SC) serving millions of electric and gas customers",
+    "as_of": "2025-12-31",
+    "source": "Dominion Energy, Inc. Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0000715957"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 65,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 22,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      10
+    ],
+    [
+      "National Union of Nuclear Security Officers (NUNSO)",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "open:no_election": 62,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 3167
+}

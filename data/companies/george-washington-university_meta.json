@@ -1,0 +1,36 @@
+{
+  "slug": "george-washington-university",
+  "company": "George Washington University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 46,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SEIU",
+      5
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "Local 621, UCTIE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 13,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 46
+  },
+  "json_gzip_bytes": 1534
+}

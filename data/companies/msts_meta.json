@@ -1,0 +1,27 @@
+{
+  "slug": "msts",
+  "company": "Mission Support and Test Services (MSTS)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 7,
+    "label": "Nevada National Security Site and regional offices across NV, NM, CA, DC, and NY",
+    "as_of": "2026-01-01",
+    "source": "National Nuclear Security Administration",
+    "url": "https://www.nnss.gov"
+  },
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 1,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1
+  },
+  "json_gzip_bytes": 191
+}

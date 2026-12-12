@@ -1,0 +1,64 @@
+{
+  "slug": "sodexo",
+  "company": "Sodexo",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 132,
+  "historical_unlisted_pins": 41,
+  "total_r_cases": 227,
+  "mapped_r_cases": 212,
+  "unmapped_r_cases": 15,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      27
+    ],
+    [
+      "SEIU",
+      19
+    ],
+    [
+      "UFCW",
+      15
+    ],
+    [
+      "Workers United (SEIU)",
+      14
+    ],
+    [
+      "Teamsters",
+      13
+    ],
+    [
+      "AFSCME",
+      10
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      8
+    ],
+    [
+      "NUHHCE (District 1199)",
+      7
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 45,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 21,
+    "D_city_centroid_fallback": 145,
+    "E_unmapped_no_city": 15
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 49,
+    "city_approx:voted_yes": 55,
+    "closed_or_unlisted:voted_no_or_decert": 10,
+    "closed_or_unlisted:voted_yes": 31,
+    "open:no_election": 121,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 8
+  },
+  "json_gzip_bytes": 13247
+}

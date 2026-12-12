@@ -1,0 +1,30 @@
+{
+  "slug": "alliance-ground-international",
+  "company": "Alliance Ground International",
+  "unit_noun": "airports",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 2,
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 4,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 795
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "livfree-wellness",
+  "company": "LivFree Wellness (The Dispensary / Ayr)",
+  "unit_noun": "dispensaries",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Las Vegas and Henderson, Nevada cannabis dispensary operator",
+    "as_of": "2023-10-20",
+    "source": "NLRB",
+    "url": "https://www.nlrb.gov/case/28-RC-324429"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 54,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "B2_zip_match": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 52,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 2193
+}

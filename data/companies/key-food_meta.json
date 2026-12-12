@@ -1,0 +1,37 @@
+{
+  "slug": "key-food",
+  "company": "Key Food",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 285,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "RWDSU (UFCW)",
+      3
+    ],
+    [
+      "UFCW",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 5,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 279,
+    "open:voted_no_or_decert": 4,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 8041
+}

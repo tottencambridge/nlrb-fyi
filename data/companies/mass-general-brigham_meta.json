@@ -1,0 +1,63 @@
+{
+  "slug": "mass-general-brigham",
+  "company": "Mass General Brigham",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 137,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 39,
+  "mapped_r_cases": 39,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      6
+    ],
+    [
+      "1199SEIU",
+      6
+    ],
+    [
+      "Massachusetts Nurses Association",
+      6
+    ],
+    [
+      "AFSCME",
+      5
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "B_street_match": 6,
+    "C2_campus_city_match": 7,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 20,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 121,
+    "open:voted_yes": 16
+  },
+  "json_gzip_bytes": 4758
+}

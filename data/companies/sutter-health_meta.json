@@ -1,0 +1,67 @@
+{
+  "slug": "sutter-health",
+  "company": "Sutter Health",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 629,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 111,
+  "mapped_r_cases": 106,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      18
+    ],
+    [
+      "SEIU",
+      17
+    ],
+    [
+      "National Nurses United",
+      11
+    ],
+    [
+      "IFPTE (Professional & Technical)",
+      11
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      10
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Hawaii Nurses' Association, Collective Bargaining Organization",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 5,
+    "A_coord_snap": 34,
+    "B_street_match": 2,
+    "C2_campus_city_match": 12,
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 43,
+    "E_unmapped_no_city": 5,
+    "M1_multi_street_match": 9
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 11,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 578,
+    "open:voted_no_or_decert": 9,
+    "open:voted_yes": 42
+  },
+  "json_gzip_bytes": 18940
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "bobs-discount-furniture",
+  "company": "Bob's Discount Furniture",
+  "unit_noun": "showrooms",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 255,
+  "historical_unlisted_pins": 6,
+  "total_r_cases": 43,
+  "mapped_r_cases": 43,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      35
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 8,
+    "A_coord_snap": 18,
+    "B_street_match": 2,
+    "C2_campus_city_match": 4,
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 3,
+    "open:no_election": 237,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 9925
+}

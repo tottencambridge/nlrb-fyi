@@ -1,0 +1,44 @@
+{
+  "slug": "yale-university",
+  "company": "Yale University",
+  "unit_noun": "campuses",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 64,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 16,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UNITE HERE",
+      10
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ],
+    [
+      "Yale University Security Officers Association",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 16
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 64
+  },
+  "json_gzip_bytes": 1775
+}

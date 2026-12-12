@@ -1,0 +1,31 @@
+{
+  "slug": "mille-lacs-health",
+  "company": "Mille Lacs Health System",
+  "unit_noun": "clinics",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      6
+    ],
+    [
+      "NAGE / IAEP",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 8
+  },
+  "pin_states": {
+    "open:no_election": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 497
+}

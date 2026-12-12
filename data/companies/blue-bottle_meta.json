@@ -1,0 +1,40 @@
+{
+  "slug": "blue-bottle",
+  "company": "Blue Bottle Coffee",
+  "unit_noun": "cafes",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 99,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Blue Bottle Independent Union (B.B.I.U.)",
+      1
+    ],
+    [
+      "Blue Bottle Independent Union - East Bay",
+      1
+    ],
+    [
+      "Blue Bottle Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 4,
+    "M1_multi_street_match": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "open:no_election": 89,
+    "open:pending": 1,
+    "open:voted_yes": 9
+  },
+  "json_gzip_bytes": 3220
+}

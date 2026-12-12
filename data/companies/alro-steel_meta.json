@@ -1,0 +1,47 @@
+{
+  "slug": "alro-steel",
+  "company": "Alro Steel",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 87,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 20,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      6
+    ],
+    [
+      "Ironworkers",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Miscellaneous Drivers, Helpers, Health Care and Public Employees Local Union No. 610",
+      1
+    ],
+    [
+      "Sheet Metal Workers, Local Union #32",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "open:no_election": 78,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3928
+}

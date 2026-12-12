@@ -1,0 +1,60 @@
+{
+  "slug": "morgan-services",
+  "company": "Morgan Services",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 37,
+  "mapped_r_cases": 35,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      20
+    ],
+    [
+      "Laundry and Dry Cleaning International Union (LDC)",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      1
+    ],
+    [
+      "Union of Needletrades, Industrial & Textile Employees (UNITE)",
+      1
+    ],
+    [
+      "Textile Processors Local 46",
+      1
+    ],
+    [
+      "Local 969, Chicago and Central States Joint Board, UNITE, AFL-CIO",
+      1
+    ],
+    [
+      "UNITE HERE",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 10,
+    "D_city_centroid_fallback": 25,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1839
+}

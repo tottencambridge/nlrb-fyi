@@ -1,0 +1,34 @@
+{
+  "slug": "southeastern-protective-services",
+  "company": "Southeastern Protective Services",
+  "unit_noun": "contractors",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Rock Hill, SC federal security guard contractor",
+    "as_of": "2006-01-17",
+    "source": "SEC Exhibit 10.5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1304901/000110465906035122/a06-9625_1ex10d5.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 579
+}

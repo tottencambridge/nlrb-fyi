@@ -1,0 +1,54 @@
+{
+  "slug": "clear-channel-outdoor",
+  "company": "Clear Channel Outdoor",
+  "unit_noun": "markets",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 81,
+    "label": "US Designated Market Areas (DMAs) with 61,000+ displays",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Earnings Release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1334978/000133497826000006/exhibit991-ccohearningsrel.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 20,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 14,
+  "mapped_r_cases": 13,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUPAT (Painters)",
+      3
+    ],
+    [
+      "Sheet Metal Workers International Association, Local Union 137",
+      2
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "LABORERS' LOCAL 304",
+      1
+    ],
+    [
+      "NORTHERN CALIFORNIA DISTRICT COUNCIL OF LABORERS AND LABORERS' LOCAL UNION NO. 304",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 11,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 18,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1674
+}

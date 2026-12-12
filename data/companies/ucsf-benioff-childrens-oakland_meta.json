@@ -1,0 +1,37 @@
+{
+  "slug": "ucsf-benioff-childrens-oakland",
+  "company": "UCSF Benioff Children's Hospital Oakland",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 6,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "National Union of Healthcare Workers (NUHW)",
+      5
+    ],
+    [
+      "National Nurses United",
+      3
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 4,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "open:no_election": 4,
+    "open:pending": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 676
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "marine-spill-response",
+  "company": "Marine Spill Response Corporation",
+  "unit_noun": "sites",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IBU of the Pacific, Marine Division",
+      1
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ],
+    [
+      "Inlandboatmen's Union of the Pacific",
+      1
+    ],
+    [
+      "Inland Boatmen's Union of the Pacific",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 715
+}

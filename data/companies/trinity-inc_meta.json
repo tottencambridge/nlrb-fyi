@@ -1,0 +1,39 @@
+{
+  "slug": "trinity-inc",
+  "company": "Trinity, Inc. (National Express)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Michigan passenger motor carrier acquired by National Express",
+    "as_of": "2016-11-04",
+    "source": "Federal Register",
+    "url": "https://www.federalregister.gov/documents/2016/11/04/2016-26724/national-express-llc-acquisition-of-control-trinity-inc-trinity-cars-inc-and-trinity-student"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 14,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 5,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "AFSCME",
+      2
+    ],
+    [
+      "Teamsters",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "open:no_election": 12,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 903
+}

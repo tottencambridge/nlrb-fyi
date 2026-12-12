@@ -1,0 +1,39 @@
+{
+  "slug": "target",
+  "company": "Target",
+  "unit_noun": "stores",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1995,
+    "label": "US retail stores",
+    "as_of": "2026-01-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2125,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "A_coord_snap": 1,
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 2123,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 73551
+}

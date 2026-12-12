@@ -1,0 +1,69 @@
+{
+  "slug": "allied-universal",
+  "company": "Allied Universal (AlliedBarton / G4S)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 372,
+  "historical_unlisted_pins": 116,
+  "total_r_cases": 563,
+  "mapped_r_cases": 503,
+  "unmapped_r_cases": 60,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      75
+    ],
+    [
+      "UGSOA (Government Security)",
+      25
+    ],
+    [
+      "Local Independent Union",
+      19
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      17
+    ],
+    [
+      "United Security Officers of America, Local 821",
+      15
+    ],
+    [
+      "FCGOA (Contract Guards)",
+      14
+    ],
+    [
+      "URSO (Security Officers)",
+      12
+    ],
+    [
+      "IGUA (Guards Union)",
+      8
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 127,
+    "B2_zip_match": 2,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 118,
+    "D_city_centroid_fallback": 253,
+    "E_unmapped_no_city": 60,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 65,
+    "city_approx:voted_yes": 52,
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 44,
+    "closed_or_unlisted:voted_yes": 71,
+    "open:no_election": 334,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 22,
+    "open:voted_yes": 15
+  },
+  "json_gzip_bytes": 29949
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "compass-group",
+  "company": "Compass Group North America",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 253,
+  "historical_unlisted_pins": 45,
+  "total_r_cases": 278,
+  "mapped_r_cases": 268,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      49
+    ],
+    [
+      "SEIU",
+      21
+    ],
+    [
+      "UNITE HERE",
+      15
+    ],
+    [
+      "UFCW",
+      14
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      9
+    ],
+    [
+      "Workers United (SEIU)",
+      9
+    ],
+    [
+      "RWDSU (UFCW)",
+      6
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 53,
+    "A_coord_snap": 1,
+    "B_street_match": 1,
+    "C_unique_city_match": 31,
+    "D_city_centroid_fallback": 181,
+    "E_unmapped_no_city": 10,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 75,
+    "city_approx:voted_yes": 46,
+    "closed_or_unlisted:voted_no_or_decert": 19,
+    "closed_or_unlisted:voted_yes": 26,
+    "open:no_election": 229,
+    "open:voted_no_or_decert": 10,
+    "open:voted_yes": 14
+  },
+  "json_gzip_bytes": 18264
+}

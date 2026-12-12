@@ -1,0 +1,41 @@
+{
+  "slug": "busken-bakery",
+  "company": "Busken Bakery",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Bakery, Confectionery, Tobacco Workers, and Grain Millers International Union, Local No. 57",
+      4
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      2
+    ],
+    [
+      "BCTGM",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 4,
+    "D_city_centroid_fallback": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 8,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 884
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "carrier-corp",
+  "company": "Carrier Corporation",
+  "unit_noun": "offices",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "global HVAC manufacturer",
+    "as_of": "2013-02-28",
+    "source": "SEC Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/105016/000119312513084635/d451869d10k.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 467,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 466,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 14953
+}

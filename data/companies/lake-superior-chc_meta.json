@@ -1,0 +1,27 @@
+{
+  "slug": "lake-superior-chc",
+  "company": "Lake Superior Community Health Center",
+  "unit_noun": "clinics",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 5,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "M2_multi_city_match": 3
+  },
+  "pin_states": {
+    "open:no_election": 3,
+    "open:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 413
+}

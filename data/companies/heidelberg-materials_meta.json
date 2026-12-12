@@ -1,0 +1,59 @@
+{
+  "slug": "heidelberg-materials",
+  "company": "Heidelberg Materials (Hanson Aggregates)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 489,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 43,
+  "mapped_r_cases": 41,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      12
+    ],
+    [
+      "Teamsters",
+      7
+    ],
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "ILWU (Longshore & Warehouse)",
+      1
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 2,
+    "C2_campus_city_match": 2,
+    "C_unique_city_match": 18,
+    "D_city_centroid_fallback": 17,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 469,
+    "open:voted_no_or_decert": 11,
+    "open:voted_yes": 9
+  },
+  "json_gzip_bytes": 15616
+}

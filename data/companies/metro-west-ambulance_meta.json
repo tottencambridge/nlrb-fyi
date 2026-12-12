@@ -1,0 +1,61 @@
+{
+  "slug": "metro-west-ambulance",
+  "company": "Metro West Ambulance (Medix / Olympic Ambulance)",
+  "unit_noun": "companies",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      5
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "Intl. Assn. of EMT's and Paramedics",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Miscellaneous Warehousemen, Drivers & He",
+      1
+    ],
+    [
+      "Int'l Assn. of EMT's & Paramedics",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 3,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 1393
+}

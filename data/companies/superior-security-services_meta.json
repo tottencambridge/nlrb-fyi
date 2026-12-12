@@ -1,0 +1,28 @@
+{
+  "slug": "superior-security-services",
+  "company": "Superior Security Services",
+  "unit_noun": "locations",
+  "built_at": "2026-12-12",
+  "denominator": {
+    "count": 1,
+    "label": "Texas and Oklahoma contract security provider",
+    "as_of": "2026-01-01",
+    "source": "Fort Bend County False Alarm Registration",
+    "url": "https://crywolf.fortbendcountytx.gov/RegForm/NewRegForm2.aspx"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 360
+}

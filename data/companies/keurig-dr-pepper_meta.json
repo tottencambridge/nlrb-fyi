@@ -1,0 +1,68 @@
+{
+  "slug": "keurig-dr-pepper",
+  "company": "Keurig Dr Pepper (American Bottling)",
+  "unit_noun": "facilities",
+  "built_at": "2026-12-12",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 99,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 98,
+  "mapped_r_cases": 96,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      54
+    ],
+    [
+      "UAW",
+      3
+    ],
+    [
+      "UFCW",
+      3
+    ],
+    [
+      "LIUNA (Laborers)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "LOCAL UNION NO. 125 I.B.T.",
+      1
+    ],
+    [
+      "Unlisted",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 13,
+    "A_coord_snap": 8,
+    "B_street_match": 3,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 20,
+    "D_city_centroid_fallback": 48,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 3
+  },
+  "pin_states": {
+    "city_approx:pending": 2,
+    "city_approx:voted_no_or_decert": 24,
+    "city_approx:voted_yes": 7,
+    "closed_or_unlisted:voted_no_or_decert": 5,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 78,
+    "open:voted_no_or_decert": 10,
+    "open:voted_yes": 11
+  },
+  "json_gzip_bytes": 6961
+}
