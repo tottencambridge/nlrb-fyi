@@ -1,0 +1,34 @@
+{
+  "slug": "wabash-alloys",
+  "company": "Wabash Alloys",
+  "unit_noun": "plants",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Boilermakers",
+      2
+    ],
+    [
+      "Aluminum, Brick and Glass Workers International Union (ABGW)",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 3
+  },
+  "json_gzip_bytes": 429
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "wvu-medicine",
+  "company": "WVU Medicine (WVU Health System)",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 44,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 35,
+  "mapped_r_cases": 33,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "SEIU",
+      6
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "PASNAP (PA Nurses)",
+      2
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ],
+    [
+      "United Mine Workers of America (UMWA)",
+      1
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 30,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 43,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 2534
+}

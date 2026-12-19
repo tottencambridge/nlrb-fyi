@@ -1,0 +1,69 @@
+{
+  "slug": "amentum",
+  "company": "Amentum (URS / DynCorp)",
+  "unit_noun": "locations",
+  "built_at": "2026-12-19",
+  "denominator": {
+    "count": 317,
+    "label": "leased and owned locations",
+    "as_of": "2025-10-03",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011286/000162828025053993/amtm-20251003.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 14,
+  "total_r_cases": 247,
+  "mapped_r_cases": 204,
+  "unmapped_r_cases": 43,
+  "union_breakdown": [
+    [
+      "IAMAW (Machinists)",
+      93
+    ],
+    [
+      "Teamsters",
+      19
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      10
+    ],
+    [
+      "CWA",
+      8
+    ],
+    [
+      "LIUNA (Laborers)",
+      4
+    ],
+    [
+      "IBEW",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Local Independent Union",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 15,
+    "C_unique_city_match": 25,
+    "D_city_centroid_fallback": 164,
+    "E_unmapped_no_city": 43
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 40,
+    "city_approx:voted_yes": 71,
+    "closed_or_unlisted:voted_no_or_decert": 3,
+    "closed_or_unlisted:voted_yes": 11,
+    "open:no_election": 15,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 5
+  },
+  "json_gzip_bytes": 9322
+}

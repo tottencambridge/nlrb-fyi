@@ -1,0 +1,53 @@
+{
+  "slug": "rescare",
+  "company": "ResCare",
+  "unit_noun": "states",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 390,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 94,
+  "mapped_r_cases": 90,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "SEIU",
+      29
+    ],
+    [
+      "NUHHCE (District 1199)",
+      5
+    ],
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "District 1199, The Health Care and Socia",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 13,
+    "D_city_centroid_fallback": 76,
+    "E_unmapped_no_city": 4,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 13,
+    "open:no_election": 381,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 14774
+}

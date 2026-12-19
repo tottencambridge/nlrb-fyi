@@ -1,0 +1,40 @@
+{
+  "slug": "southwestern-security-services",
+  "company": "Southwestern Security Services",
+  "unit_noun": "sites",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 13,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 6,
+  "union_breakdown": [
+    [
+      "UGSOA (Government Security)",
+      3
+    ],
+    [
+      "International Union, United Plant Guard",
+      1
+    ],
+    [
+      "UPGWA",
+      1
+    ],
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 7,
+    "E_unmapped_no_city": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 4
+  },
+  "json_gzip_bytes": 733
+}

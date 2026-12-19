@@ -1,0 +1,45 @@
+{
+  "slug": "pony-express-courier",
+  "company": "Pony Express Courier Corp. (historical)",
+  "unit_noun": "terminals",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 67,
+  "mapped_r_cases": 60,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      34
+    ],
+    [
+      "Local Independent Union",
+      6
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      2
+    ],
+    [
+      "Plant Guard Organizing Committee",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 60,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 31,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 2610
+}

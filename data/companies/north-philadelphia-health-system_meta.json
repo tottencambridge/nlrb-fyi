@@ -1,0 +1,31 @@
+{
+  "slug": "north-philadelphia-health-system",
+  "company": "North Philadelphia Health System",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SPFPA (Security, Police & Fire)",
+      1
+    ],
+    [
+      "NUHHCE (District 1199)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 337
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "keebler",
+  "company": "Keebler Company (historical, now Kellogg)",
+  "unit_noun": "bakeries",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 22,
+  "mapped_r_cases": 20,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      14
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 1,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 7,
+    "city_approx:voted_yes": 8,
+    "open:no_election": 20,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1994
+}

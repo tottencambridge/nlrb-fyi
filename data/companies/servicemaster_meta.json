@@ -1,0 +1,48 @@
+{
+  "slug": "servicemaster",
+  "company": "ServiceMaster",
+  "unit_noun": "franchises",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2322,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 15,
+  "mapped_r_cases": 15,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      5
+    ],
+    [
+      "RWDSU (UFCW)",
+      2
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Texas Laborers' District Council and Laborers' Union of N.A. AFL-CIO, Local 1168",
+      1
+    ],
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 11
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 2320,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 70686
+}

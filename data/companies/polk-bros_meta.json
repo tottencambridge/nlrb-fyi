@@ -1,0 +1,42 @@
+{
+  "slug": "polk-bros",
+  "company": "Polk Bros.",
+  "unit_noun": "stores",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 3,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 9,
+  "mapped_r_cases": 9,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "Union code 707",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 6
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 2,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 607
+}

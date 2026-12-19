@@ -1,0 +1,43 @@
+{
+  "slug": "brooks-brothers",
+  "company": "Brooks Brothers",
+  "unit_noun": "stores",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 354,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 11,
+  "mapped_r_cases": 11,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Amalgamated Clothing & Textile Workers Union (ACTWU)",
+      5
+    ],
+    [
+      "Amalgamated Clothing Workers of America (ACWA)",
+      2
+    ],
+    [
+      "ATU",
+      1
+    ],
+    [
+      "Union of Needletrades, Industrial & Textile Employees, AFL-CIO, CLC",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 5
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 351,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 13007
+}

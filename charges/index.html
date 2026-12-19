@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All US Unfair Labor Practice Charges | The Labor Board FYI</title>
+<meta name="description" content="Map and search National Labor Relations Board unfair labor practice charges across US cities. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="All US Unfair Labor Practice Charges | The Labor Board FYI">
+<meta property="og:description" content="Map and search National Labor Relations Board unfair labor practice charges across US cities. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="All US Unfair Labor Practice Charges | The Labor Board FYI">
+<meta name="twitter:description" content="Map and search National Labor Relations Board unfair labor practice charges across US cities. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="style.css?v=20261207">
+</head>
+<body>
+<div class="wrap">
+  <div class="notice"><b>Not a government site</b>nlrb.fyi is an independent project. It is not affiliated with, endorsed by, or operated by the National Labor Relations Board or any government agency. The Board's own site is at <a href="https://www.nlrb.gov">nlrb.gov</a>.</div>
+  <div class="runhead"><a href="../index.html">The Labor Board FYI</a><nav><a href="../index.html">Front</a><a href="../employers/index.html">Employers</a><a href="../companies/starbucks/index.html">Chain maps</a><a href="../unions/index.html">Unions</a><a href="../workplaces/index.html">All workplaces</a><span class="here">All charges</span><a href="../sources.html">Sources</a></nav></div>
+  <div class="rule1"></div>
+  <h1>Every unfair labor practice charge on a map</h1>
+  <div class="dateline" id="dateline">Loading coverage...</div>
+  <div class="headline-stat">
+    <span class="big" id="st-tot">...</span>
+    <span class="pend" id="st-open">...</span>
+    <span class="denom" id="st-denom"></span>
+  </div>
+  <p class="union-note" id="charge-note">A charge is an allegation filed with the Board, not a finding of wrongdoing. Most charges are withdrawn or dismissed before a formal complaint is issued. Individual names are withheld.</p>
+  <div class="lookup">
+    <div class="lookup-row">
+      <input id="q" type="text" placeholder="Search city, state (New York, NY) or party name (after picking a city/state)" aria-label="City, state, or party name">
+      <button id="go" type="button">Find</button>
+      <button id="reset" type="button" class="sec">Reset US view</button>
+    </div>
+    <div class="examples"><span>Try:</span><button type="button" data-q="New York, NY">New York, NY</button><button type="button" data-q="Los Angeles, CA">Los Angeles, CA</button><button type="button" data-q="Chicago, IL">Chicago, IL</button><button type="button" data-q="Detroit, MI">Detroit, MI</button><button type="button" data-q="Seattle, WA">Seattle, WA</button></div>
+  </div>
+  <div class="controls">
+    <div class="filters">
+      <button class="fbtn" data-type="ca" aria-pressed="true"><span class="dot yes"></span>CA: Against employer</button>
+      <button class="fbtn" data-type="cb" aria-pressed="true"><span class="dot pending"></span>CB: Against union</button>
+      <button class="fbtn" data-type="oth" aria-pressed="true"><span class="dot none"></span>CC/CD/CE/CG/CP: Boycott &amp; picketing</button>
+      <button class="fbtn" data-type="open_only" aria-pressed="false"><span class="dot no"></span>Open cases only</button>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="mapbox">
+      <canvas id="map-canvas" aria-label="Interactive city map of US NLRB unfair labor practice charges"></canvas>
+      <div class="zoombar"><button id="z-in" type="button">+</button><button id="z-out" type="button">-</button><button id="z-reset" type="button">R</button></div>
+      <div class="mapnote">Scroll to zoom · Drag to pan · Click any city to load employers &amp; unions</div>
+    </div>
+    <div class="panel"><h3 id="panel-title">Top cities by charge volume</h3><div id="nearest-list"><p class="meta">Loading 12,500+ cities...</p></div></div>
+  </div>
+  <details class="unmapped-wrap">
+    <summary id="unmapped-summary">Charges without a matched city or state on file</summary>
+    <p class="meta" style="margin-top:8px">These NLRB filings name a place outside the Census Gazetteer and OpenStreetMap city lists. Sorted newest first.</p>
+    <div class="unmapped-bar"><input id="unmapped-q" type="search" placeholder="Filter by party, city, state, or case #"></div>
+    <div class="tw"><table><thead><tr><th>Case</th><th>Party</th><th>Type</th><th>City, State</th><th>Filed</th><th>Status</th></tr></thead><tbody id="unmapped-body"></tbody></table></div>
+  </details>
+  <div class="colophon">
+    <p>The Labor Board FYI is independent, and is not the Board or any government agency. Where a number here disagrees with the Board's, the Board is right: tell us at corrections@nlrb.fyi. <a href="../sources.html">Where this comes from</a>.</p>
+  </div>
+</div>
+<script src="map.js?v=20261211m" defer></script>
+</body>
+</html>

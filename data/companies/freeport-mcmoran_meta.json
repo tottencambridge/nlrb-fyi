@@ -1,0 +1,65 @@
+{
+  "slug": "freeport-mcmoran",
+  "company": "Freeport-McMoRan",
+  "unit_noun": "mines",
+  "built_at": "2026-12-19",
+  "denominator": {
+    "count": 7,
+    "label": "producing North American open-pit copper mines in Arizona and New Mexico",
+    "as_of": "2025",
+    "source": "Freeport-McMoRan Inc. Form 10-K (SEC CIK 0000831259)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000831259&type=10-K"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 33,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 21,
+  "mapped_r_cases": 19,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "Boilermakers",
+      4
+    ],
+    [
+      "IBEW",
+      4
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      3
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      3
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "Sheet Metal Workers' International Association (SMW)",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 16,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "open:no_election": 31,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1941
+}

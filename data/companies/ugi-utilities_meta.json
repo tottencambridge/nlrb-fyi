@@ -1,0 +1,44 @@
+{
+  "slug": "ugi-utilities",
+  "company": "UGI Utilities",
+  "unit_noun": "counties",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 9,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 26,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      12
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      3
+    ],
+    [
+      "Utility Workers Local Union No. 2799",
+      3
+    ],
+    [
+      "Local Independent Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 9,
+    "D_city_centroid_fallback": 15,
+    "M1_multi_street_match": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 3,
+    "city_approx:voted_yes": 5,
+    "open:no_election": 4,
+    "open:voted_no_or_decert": 2,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 1339
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "stanley-smith-security",
+  "company": "Stanley Smith Security",
+  "unit_noun": "sites",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      2
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 2,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 403
+}

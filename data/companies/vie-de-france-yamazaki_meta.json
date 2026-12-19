@@ -1,0 +1,29 @@
+{
+  "slug": "vie-de-france-yamazaki",
+  "company": "Vie de France / Yamazaki",
+  "unit_noun": "plants",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 13,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Bakery, Confectionery & Tobacco Workers International Union (BCTW)",
+      6
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 10,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 992
+}

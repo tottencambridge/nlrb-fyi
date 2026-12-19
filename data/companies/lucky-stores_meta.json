@@ -1,0 +1,32 @@
+{
+  "slug": "lucky-stores",
+  "company": "Lucky Stores (historical)",
+  "unit_noun": "stores",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "UFCW",
+      4
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 17
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 727
+}

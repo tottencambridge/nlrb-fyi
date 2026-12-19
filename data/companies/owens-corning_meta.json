@@ -1,0 +1,62 @@
+{
+  "slug": "owens-corning",
+  "company": "Owens Corning",
+  "unit_noun": "plants",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 75,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 24,
+  "mapped_r_cases": 22,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "UNITE, Southwest Joint Board",
+      2
+    ],
+    [
+      "Aluminum, Brick and Glass Workers International Union (ABGW)",
+      1
+    ],
+    [
+      "Sheet Metal Workers' International Association (SMW)",
+      1
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      1
+    ],
+    [
+      "United Rubber, Cork, Linoleum & Plastic Workers of America (URW)",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 14,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 9,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 69,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 3859
+}

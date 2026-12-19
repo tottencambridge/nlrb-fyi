@@ -1,0 +1,31 @@
+{
+  "slug": "north-janitorial-services",
+  "company": "North Janitorial Services",
+  "unit_noun": "sites",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 6,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "Seafarers' International Union of North America (SIU)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 6,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1
+  },
+  "json_gzip_bytes": 392
+}

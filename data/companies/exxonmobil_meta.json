@@ -1,0 +1,68 @@
+{
+  "slug": "exxonmobil",
+  "company": "ExxonMobil",
+  "unit_noun": "complexes",
+  "built_at": "2026-12-19",
+  "denominator": {
+    "count": 3,
+    "label": "major integrated US refining and petrochemical complexes (Baytown, Beaumont, Baton Rouge)",
+    "as_of": "2025",
+    "source": "Exxon Mobil Corporation Form 10-K (SEC CIK 0000034088)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000034088&type=10-K"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 273,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 28,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      4
+    ],
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "UFCW",
+      2
+    ],
+    [
+      "United Mine Workers of America (UMWA)",
+      1
+    ],
+    [
+      "Boilermakers",
+      1
+    ],
+    [
+      "United Paperworkers International Union (UPIU)",
+      1
+    ],
+    [
+      "Association of the PA/NY Pipeline System",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 1,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 18,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 6,
+    "open:no_election": 266,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 9315
+}

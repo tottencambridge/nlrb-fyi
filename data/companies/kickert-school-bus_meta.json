@@ -1,0 +1,27 @@
+{
+  "slug": "kickert-school-bus",
+  "company": "Kickert School Bus Lines",
+  "unit_noun": "yards",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 329
+}

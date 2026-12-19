@@ -1,0 +1,38 @@
+{
+  "slug": "adelphia-communications",
+  "company": "Adelphia Communications",
+  "unit_noun": "subscribers",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 41,
+  "mapped_r_cases": 34,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "CWA",
+      15
+    ],
+    [
+      "IBEW",
+      4
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 33,
+    "E_unmapped_no_city": 7
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 24,
+    "city_approx:voted_yes": 5,
+    "closed_or_unlisted:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 1802
+}

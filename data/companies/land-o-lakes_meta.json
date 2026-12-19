@@ -1,0 +1,57 @@
+{
+  "slug": "land-o-lakes",
+  "company": "Land O'Lakes",
+  "unit_noun": "states",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 51,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 35,
+  "mapped_r_cases": 34,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      12
+    ],
+    [
+      "American Federation of Grain Millers (AFGM)",
+      4
+    ],
+    [
+      "BCTGM",
+      2
+    ],
+    [
+      "United Rubber, Cork, Linoleum & Plastic Workers of America (URW)",
+      1
+    ],
+    [
+      "OPEIU (Office & Professional)",
+      1
+    ],
+    [
+      "American Confederation of Grain Millers, AFL-CIO, Local No. 394",
+      1
+    ],
+    [
+      "UFCW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 5,
+    "C_unique_city_match": 6,
+    "D_city_centroid_fallback": 23,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 44,
+    "open:voted_no_or_decert": 5,
+    "open:voted_yes": 2
+  },
+  "json_gzip_bytes": 3352
+}

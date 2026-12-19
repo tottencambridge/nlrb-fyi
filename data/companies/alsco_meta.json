@@ -1,0 +1,50 @@
+{
+  "slug": "alsco",
+  "company": "Alsco Uniforms",
+  "unit_noun": "branches",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 190,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 38,
+  "mapped_r_cases": 31,
+  "unmapped_r_cases": 7,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      13
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "Laundry and Dry Cleaning International Union (LDC)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "GENERAL DRIVERS, WAREHOUSEMEN, AND HELPERS LOCAL UNION NO. 509",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "B_street_match": 3,
+    "C_unique_city_match": 17,
+    "D_city_centroid_fallback": 8,
+    "E_unmapped_no_city": 7,
+    "M1_multi_street_match": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 3,
+    "open:no_election": 171,
+    "open:voted_no_or_decert": 7,
+    "open:voted_yes": 12
+  },
+  "json_gzip_bytes": 7911
+}

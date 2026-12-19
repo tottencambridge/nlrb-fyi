@@ -1,0 +1,43 @@
+{
+  "slug": "gateway-group-one",
+  "company": "Gateway Group One (Gateway Security)",
+  "unit_noun": "airports",
+  "built_at": "2026-12-19",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "CWA",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Allied Services Division, Transportation Communication International Union, AFL-CIO, CLC",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "RWDSU (UFCW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 8
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 2,
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 693
+}
