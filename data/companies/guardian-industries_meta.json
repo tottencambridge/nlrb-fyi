@@ -1,0 +1,32 @@
+{
+  "slug": "guardian-industries",
+  "company": "Guardian Industries",
+  "unit_noun": "plants",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Aluminum, Brick and Glass Workers International Union (ABGW)",
+      3
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 7
+  },
+  "json_gzip_bytes": 706
+}

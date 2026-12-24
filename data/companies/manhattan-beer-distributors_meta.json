@@ -1,0 +1,32 @@
+{
+  "slug": "manhattan-beer-distributors",
+  "company": "Manhattan Beer Distributors",
+  "unit_noun": "depots",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 2,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "Union of Needletrades, Industrial & Textile Employees (UNITE)",
+      1
+    ],
+    [
+      "United Workers of America",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "open:no_election": 3,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 562
+}

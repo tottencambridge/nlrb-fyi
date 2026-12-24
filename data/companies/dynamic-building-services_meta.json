@@ -1,0 +1,30 @@
+{
+  "slug": "dynamic-building-services",
+  "company": "Dynamic Building Services",
+  "unit_noun": "buildings",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 1
+  },
+  "json_gzip_bytes": 397
+}

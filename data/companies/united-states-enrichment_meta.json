@@ -1,0 +1,19 @@
+{
+  "slug": "united-states-enrichment",
+  "company": "United States Enrichment Corporation",
+  "unit_noun": "plants",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 0,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [],
+  "match_tiers": {
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {},
+  "json_gzip_bytes": 190
+}

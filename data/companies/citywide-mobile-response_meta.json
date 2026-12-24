@@ -1,0 +1,32 @@
+{
+  "slug": "citywide-mobile-response",
+  "company": "Citywide Mobile Response",
+  "unit_noun": "sites",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 4,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "United Production Workers Union - Local 17-18",
+      1
+    ],
+    [
+      "1199SEIU",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "closed_or_unlisted:voted_yes": 1
+  },
+  "json_gzip_bytes": 360
+}

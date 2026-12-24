@@ -1,0 +1,64 @@
+{
+  "slug": "conocophillips",
+  "company": "ConocoPhillips",
+  "unit_noun": "employees",
+  "built_at": "2026-12-24",
+  "denominator": {
+    "count": 9900,
+    "approx": true,
+    "label": "global employees (approx.)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 24,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 57,
+  "mapped_r_cases": 56,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      6
+    ],
+    [
+      "USW (Steelworkers)",
+      5
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      4
+    ],
+    [
+      "Local Independent Union",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ],
+    [
+      "International Chemical Workers Union (ICW)",
+      1
+    ],
+    [
+      "UBC (Carpenters)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 56,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 20,
+    "city_approx:voted_yes": 11,
+    "open:no_election": 24
+  },
+  "json_gzip_bytes": 3065
+}

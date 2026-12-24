@@ -1,0 +1,37 @@
+{
+  "slug": "oneal-steel",
+  "company": "O'Neal Steel",
+  "unit_noun": "service centers",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 26,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 7,
+  "mapped_r_cases": 7,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "Union code 363",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 5,
+    "D_city_centroid_fallback": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "open:no_election": 23,
+    "open:voted_no_or_decert": 3
+  },
+  "json_gzip_bytes": 1394
+}

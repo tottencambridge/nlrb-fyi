@@ -1,0 +1,28 @@
+{
+  "slug": "pioneer-natural-resources",
+  "company": "Pioneer Natural Resources",
+  "unit_noun": "fields",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 21,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 4,
+  "mapped_r_cases": 1,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Paper, Allied Industrial, Chemical, and Energy Workers International Union Local 4-487",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 1,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 21
+  },
+  "json_gzip_bytes": 1033
+}

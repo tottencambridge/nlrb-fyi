@@ -1,0 +1,51 @@
+{
+  "slug": "armored-transport",
+  "company": "Armored Transport (historical)",
+  "unit_noun": "branches",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 29,
+  "mapped_r_cases": 26,
+  "unmapped_r_cases": 3,
+  "union_breakdown": [
+    [
+      "Local Independent Union",
+      10
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "United Plant Guard Workers of America (UPGWA)",
+      2
+    ],
+    [
+      "Plant Guard Organizing Committee",
+      1
+    ],
+    [
+      "Armored Transport",
+      1
+    ],
+    [
+      "Security Police Fire Professionals of America, Local 100, Cash Divsion",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 2,
+    "D_city_centroid_fallback": 24,
+    "E_unmapped_no_city": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 11,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1292
+}

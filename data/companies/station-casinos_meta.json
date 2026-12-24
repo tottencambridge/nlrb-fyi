@@ -1,0 +1,52 @@
+{
+  "slug": "station-casinos",
+  "company": "Station Casinos (Red Rock Resorts)",
+  "unit_noun": "casinos",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 86,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 23,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      7
+    ],
+    [
+      "UNITE HERE",
+      5
+    ],
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ],
+    [
+      "Palace Station",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ],
+    [
+      "Local Joint Executive Board of Las Vegas",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 23
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "city_approx:voted_yes": 1,
+    "open:no_election": 86
+  },
+  "json_gzip_bytes": 2851
+}

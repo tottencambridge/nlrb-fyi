@@ -1,0 +1,30 @@
+{
+  "slug": "cerro-wire",
+  "company": "Cerro Wire & Cable",
+  "unit_noun": "plants",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "PACE, International Union, Paper, Allied Industrial, Chemical & Energy Workers, AFL-CIO",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C_unique_city_match": 3
+  },
+  "pin_states": {
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 352
+}

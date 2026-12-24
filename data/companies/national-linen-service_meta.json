@@ -1,0 +1,33 @@
+{
+  "slug": "national-linen-service",
+  "company": "National Linen Service (historical)",
+  "unit_noun": "plants",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 2,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 19,
+  "mapped_r_cases": 17,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      16
+    ],
+    [
+      "United Textile Workers of America (UTWA)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 17,
+    "E_unmapped_no_city": 2
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 4,
+    "city_approx:voted_yes": 7,
+    "open:no_election": 2
+  },
+  "json_gzip_bytes": 1079
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "toys-r-us",
+  "company": "Toys \"R\" Us",
+  "unit_noun": "stores",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 1317,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 17,
+  "mapped_r_cases": 16,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      11
+    ],
+    [
+      "UFCW",
+      1
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Local 560, I.B.T.",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 12,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 6,
+    "city_approx:voted_yes": 2,
+    "open:no_election": 1313,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 40184
+}

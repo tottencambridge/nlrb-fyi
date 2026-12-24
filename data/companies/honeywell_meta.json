@@ -1,0 +1,59 @@
+{
+  "slug": "honeywell",
+  "company": "Honeywell",
+  "unit_noun": "corporations",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 171,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 31,
+  "mapped_r_cases": 27,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "USW (Steelworkers)",
+      3
+    ],
+    [
+      "Teamsters",
+      2
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "UA (Plumbers & Pipefitters)",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "IGUA (Guards Union)",
+      1
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "C2_campus_city_match": 3,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 19,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 11,
+    "city_approx:voted_yes": 2,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 167,
+    "open:voted_no_or_decert": 4
+  },
+  "json_gzip_bytes": 6797
+}

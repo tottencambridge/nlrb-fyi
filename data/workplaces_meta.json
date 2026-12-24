@@ -1,0 +1,106 @@
+{
+  "built_at": "2026-12-24",
+  "chain_count": 4046,
+  "total_r_cases": 85354,
+  "chain_r_cases": 45710,
+  "chain_r_cases_regex_only": 3108,
+  "non_chain_r_cases": 39644,
+  "mapped_non_chain_r_cases": 37814,
+  "unmapped_non_chain_r_cases": 1830,
+  "non_chain_mapped_pct": 95.38,
+  "combined_mapped_r_cases": 83524,
+  "combined_mapped_pct": 97.86,
+  "total_o_cases": 6310,
+  "chain_o_cases": 2162,
+  "non_chain_o_cases": 4148,
+  "mapped_non_chain_o_cases": 3923,
+  "unmapped_non_chain_o_cases": 225,
+  "workplace_count": 35192,
+  "chain_shop_count": 1590,
+  "chain_shop_chains": 202,
+  "chain_shop_voted_yes": 1503,
+  "chain_shop_pending": 87,
+  "chain_shop_exact": 1181,
+  "fmcs_shop_count": 2606,
+  "fmcs_chain_count": 3346,
+  "vr_shop_count": 24,
+  "total_map_pins": 42758,
+  "unmapped_count": 2055,
+  "street_level_workplaces": 12587,
+  "place_level_workplaces": 6303,
+  "exact_pin_workplaces": 18890,
+  "non_chain_shop_local_voted_yes": 990,
+  "shop_local_voted_yes": 2493,
+  "shop_local_exact_voted_yes": 1995,
+  "category_voted_yes": {
+    "arts": 429,
+    "care": 2332,
+    "food": 1266,
+    "lodging": 293,
+    "retail": 670
+  },
+  "pin_states": {
+    "no_tally": 15527,
+    "pending": 305,
+    "voted_no_or_decert": 6298,
+    "voted_yes": 13062
+  },
+  "non_chain_majority_for_mapped": 13831,
+  "non_chain_majority_for_total": 13934,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      4160
+    ],
+    [
+      "SEIU",
+      1726
+    ],
+    [
+      "UFCW",
+      1244
+    ],
+    [
+      "IBEW",
+      1029
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      989
+    ],
+    [
+      "IAMAW (Machinists)",
+      958
+    ],
+    [
+      "USW (Steelworkers)",
+      816
+    ],
+    [
+      "UAW",
+      612
+    ],
+    [
+      "Local Independent Union",
+      593
+    ],
+    [
+      "LIUNA (Laborers)",
+      430
+    ],
+    [
+      "CWA",
+      423
+    ],
+    [
+      "AFSCME",
+      409
+    ]
+  ],
+  "shop_json_bytes": 3161264,
+  "shop_json_gzip_bytes": 613420,
+  "all_json_bytes": 10771799,
+  "all_json_gzip_bytes": 2449707,
+  "json_bytes": 3161264,
+  "json_gzip_bytes": 613420
+}

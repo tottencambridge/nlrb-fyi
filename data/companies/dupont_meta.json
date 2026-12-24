@@ -1,0 +1,69 @@
+{
+  "slug": "dupont",
+  "company": "DuPont",
+  "unit_noun": "sites",
+  "built_at": "2026-12-24",
+  "denominator": {
+    "count": 110,
+    "label": "manufacturing sites globally",
+    "as_of": "2025",
+    "source": "DuPont de Nemours Form 10-K",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001666700",
+    "approx": true
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 723,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 29,
+  "mapped_r_cases": 28,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IBEW",
+      6
+    ],
+    [
+      "Oil, Chemical and Atomic Workers International Union (OCAW)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      2
+    ],
+    [
+      "SEIU",
+      1
+    ],
+    [
+      "IAMAW (Machinists)",
+      1
+    ],
+    [
+      "International Chemical Workers Union (ICW)",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 8,
+    "D_city_centroid_fallback": 18,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 10,
+    "city_approx:voted_yes": 4,
+    "open:no_election": 717,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 3
+  },
+  "json_gzip_bytes": 20005
+}

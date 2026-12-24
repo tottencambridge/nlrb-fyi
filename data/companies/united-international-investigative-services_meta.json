@@ -1,0 +1,36 @@
+{
+  "slug": "united-international-investigative-services",
+  "company": "United International Investigative Services",
+  "unit_noun": "contracts",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 8,
+  "mapped_r_cases": 4,
+  "unmapped_r_cases": 4,
+  "union_breakdown": [
+    [
+      "International Security Officers, Police",
+      1
+    ],
+    [
+      "International Union of Court Security Of",
+      1
+    ],
+    [
+      "Federation of Police-Security and Correction Officers, AFSPA",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 4,
+    "E_unmapped_no_city": 4
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "city_approx:voted_yes": 2
+  },
+  "json_gzip_bytes": 579
+}

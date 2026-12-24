@@ -1,0 +1,66 @@
+{
+  "slug": "dte-energy",
+  "company": "DTE Energy",
+  "unit_noun": "substations",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 76,
+  "historical_unlisted_pins": 2,
+  "total_r_cases": 91,
+  "mapped_r_cases": 80,
+  "unmapped_r_cases": 11,
+  "union_breakdown": [
+    [
+      "UWUA (Utility Workers)",
+      33
+    ],
+    [
+      "IBEW",
+      5
+    ],
+    [
+      "Unlisted",
+      3
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "International Chemical Workers Union (ICW)",
+      2
+    ],
+    [
+      "USW (Steelworkers)",
+      2
+    ],
+    [
+      "Local Independent Union",
+      1
+    ],
+    [
+      "Gas Workers Local 80, Service Emp. Int'l Union",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 4,
+    "A_coord_snap": 3,
+    "B_street_match": 1,
+    "C_unique_city_match": 4,
+    "D_city_centroid_fallback": 64,
+    "E_unmapped_no_city": 11,
+    "M1_multi_street_match": 4
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 5,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_yes": 2,
+    "open:no_election": 60,
+    "open:voted_no_or_decert": 3,
+    "open:voted_yes": 13
+  },
+  "json_gzip_bytes": 4653
+}

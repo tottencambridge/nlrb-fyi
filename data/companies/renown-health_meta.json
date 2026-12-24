@@ -1,0 +1,30 @@
+{
+  "slug": "renown-health",
+  "company": "Renown Health",
+  "unit_noun": "hospitals",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 7,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 6,
+  "mapped_r_cases": 5,
+  "unmapped_r_cases": 1,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      4
+    ]
+  ],
+  "match_tiers": {
+    "A_coord_snap": 2,
+    "D_city_centroid_fallback": 3,
+    "E_unmapped_no_city": 1
+  },
+  "pin_states": {
+    "city_approx:voted_yes": 1,
+    "open:no_election": 6,
+    "open:voted_no_or_decert": 1
+  },
+  "json_gzip_bytes": 589
+}

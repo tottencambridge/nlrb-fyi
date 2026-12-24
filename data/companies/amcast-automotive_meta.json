@@ -1,0 +1,30 @@
+{
+  "slug": "amcast-automotive",
+  "company": "Amcast Industrial / Amcast Automotive",
+  "unit_noun": "plants",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "",
+  "overture_retail_pins": 0,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 3,
+  "mapped_r_cases": 3,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "Glass, Molders, Pottery, Plastics & Allied Workers International Union, AFL-CIO-CLC",
+      1
+    ],
+    [
+      "UAW",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2
+  },
+  "json_gzip_bytes": 360
+}

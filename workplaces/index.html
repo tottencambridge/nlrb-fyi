@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Unionized Businesses | The Labor Board FYI</title>
+<meta name="description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Find Unionized Businesses | The Labor Board FYI">
+<meta property="og:description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Find Unionized Businesses | The Labor Board FYI">
+<meta name="twitter:description" content="Search and browse mapped unionized shops, cafes, groceries, and workplaces across the United States. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css?v=20261221a">
+</head>
+<body>
+<header class="phero-sub">
+  <img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt="">
+  <div class="fade" aria-hidden="true"></div>
+  <div class="phero-sub-inner">
+    <a class="sub-brand" href="../index.html">The Labor Board FYI</a>
+    <nav class="sub-nav" aria-label="Site"><span class="here">Workplaces</span><a href="../chains/index.html">Chains</a><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a href="../unions/index.html">Unions</a><a href="../employers/index.html">Filings</a><a href="../explore.html">Explore</a><a href="../explainers/index.html">How it works</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-head">
+    <h1>Find unionized businesses</h1>
+    <span id="dateline" hidden></span>
+    <div class="lookup">
+      <div class="lookup-row">
+        <input id="q" type="text" placeholder="City, state, ZIP, or shop name" aria-label="City, state, ZIP, or shop name">
+        <button id="near-me" type="button" class="near-btn">Near me</button>
+        <button id="go" type="button">Find</button>
+        <button id="reset" type="button" hidden></button>
+      </div>
+      <p class="meta geo-note" id="geo-note" hidden></p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="filter-strip">
+      <span class="sector-cats" role="group" aria-label="Workplace category filter">
+        <button class="cbtn" type="button" data-cat="all" aria-pressed="true">All workplaces</button>
+        <button class="cbtn" type="button" data-cat="shop" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5L5 4.5h14l1.5 5c0 1.5-1.2 2.5-2.6 2.5-1.3 0-2.4-.9-2.6-2.1-.2 1.2-1.3 2.1-2.6 2.1s-2.4-.9-2.6-2.1c-.2 1.2-1.3 2.1-2.6 2.1-1.4 0-2.6-1-2.6-2.5z M5.5 12v8h13v-8"/></svg>All shops</button>
+        <button class="cbtn" type="button" data-cat="food" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h10v5a5 5 0 0 1-10 0V8z M15 9h2a2.5 2.5 0 0 1 0 5h-2 M4 20h12 M8 4v2 M12 4v2"/></svg>Food &amp; coffee</button>
+        <button class="cbtn" type="button" data-cat="retail" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8h13l-1.2 12.5H6.7L5.5 8z M9 8V6a3 3 0 0 1 6 0v2"/></svg>Retail</button>
+        <button class="cbtn" type="button" data-cat="lodging" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v13 M3 14h18v5 M21 14v-3a2 2 0 0 0-2-2h-8v5 M6.5 10.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0"/></svg>Hotels</button>
+        <button class="cbtn" type="button" data-cat="arts" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v2.5a2 2 0 0 0 0 3V16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2.5a2 2 0 0 0 0-3V8z M15 7v10"/></svg>Arts &amp; venues</button>
+        <button class="cbtn" type="button" data-cat="care" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5V4z"/></svg>Health &amp; schools</button>
+      </span>
+      <button id="pending-btn" class="preset-btn" type="button" aria-pressed="true">Pending votes</button>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="mapbox">
+      <div class="map-legend" aria-label="Map pin key">
+        <span class="leg-title">Map key</span>
+        <span class="leg-item" data-tip="Unionized consumer storefront (voted yes or contract on file). Icon inside each pin shows what it offers (coffee, grocery, dining, books, pharmacy, retail, auto, hotel, venue)."><span class="leg-pin yes" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h10v5a5 5 0 0 1-10 0V8z M15 9h2a2.5 2.5 0 0 1 0 5h-2 M4 20h12"/></svg></span>Unionized shop</span>
+        <span class="leg-item" data-tip="Workers filed to unionize; the vote or ballot count is still pending."><span class="leg-pin pending" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1.2 12.5H6.7L5.5 8z M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>Vote pending</span>
+        <span class="leg-item" data-tip="Consumer-facing unionized services (hospitals, clinics, schools, colleges, child care)."><span class="leg-pin nonshop" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5V4z"/></svg></span>Consumer services</span>
+        <span class="leg-item" data-tip="Industrial, manufacturing, warehouse, logistics, and B2B unionized workplaces."><span class="leg-pin industrial" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 20V10.5l5 3v-3l5 3V6.5h7V20h-17z"/></svg></span>Industrial / B2B</span>
+        <span class="leg-hint">Pin icons show what each place offers</span>
+      </div>
+      <div id="map" aria-label="Interactive street map of unionized US businesses"></div>
+    </div>
+    <div class="panel" id="results-panel" hidden><div class="sheet-handle" id="sheet-handle" role="button" tabindex="0" aria-label="Resize results panel"><span></span></div><div class="panel-head"><h3 id="panel-title">Results</h3><button type="button" id="panel-close" class="panel-close" aria-label="Close panel">&times;</button></div><div id="nearest-list"></div></div>
+  </div>
+  <details class="unmapped-wrap" hidden>
+    <summary id="unmapped-summary">Petitions without a matched city or state on file</summary>
+    <p class="meta" style="margin-top:8px">These NLRB filings name a neighborhood, military base, or unincorporated place outside the Census Gazetteer list. Sorted newest first.</p>
+    <div class="unmapped-bar"><input id="unmapped-q" type="search" placeholder="Filter by employer, city, state, or case #"></div>
+    <div class="tw"><table><thead><tr><th>Case</th><th>Employer</th><th>Type</th><th>City, State</th><th>Filed</th><th>Latest tally</th></tr></thead><tbody id="unmapped-body"></tbody></table></div>
+  </details>
+  <footer class="site-footer">
+    <p class="sf-disc"><b>Not a government site.</b><br>Independent public-record index; nlrb.fyi is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>).</p>
+    <div class="sf-links"><a href="../sources.html">Sources &amp; credits</a><span class="sf-sep">&middot;</span><!--email_off--><a href="mailto:corrections@nlrb.fyi">corrections@nlrb.fyi</a><!--/email_off--></div>
+  </footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="map.js?v=20261221c" defer></script>
+</body>
+</html>

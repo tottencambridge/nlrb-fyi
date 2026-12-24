@@ -1,0 +1,65 @@
+{
+  "slug": "cargill",
+  "company": "Cargill",
+  "unit_noun": "countries",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 373,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 116,
+  "mapped_r_cases": 106,
+  "unmapped_r_cases": 10,
+  "union_breakdown": [
+    [
+      "UFCW",
+      27
+    ],
+    [
+      "Teamsters",
+      15
+    ],
+    [
+      "American Federation of Grain Millers (AFGM)",
+      13
+    ],
+    [
+      "USW (Steelworkers)",
+      9
+    ],
+    [
+      "BCTGM",
+      6
+    ],
+    [
+      "RWDSU (UFCW)",
+      4
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "IAMAW (Machinists)",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 1,
+    "B_street_match": 8,
+    "C2_campus_city_match": 8,
+    "C_unique_city_match": 38,
+    "D_city_centroid_fallback": 51,
+    "E_unmapped_no_city": 10
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 21,
+    "city_approx:voted_yes": 8,
+    "closed_or_unlisted:voted_yes": 1,
+    "open:no_election": 339,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 23,
+    "open:voted_yes": 10
+  },
+  "json_gzip_bytes": 15218
+}

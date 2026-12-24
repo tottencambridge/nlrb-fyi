@@ -1,0 +1,74 @@
+{
+  "slug": "cushman-wakefield",
+  "company": "Cushman & Wakefield",
+  "unit_noun": "offices",
+  "built_at": "2026-12-24",
+  "denominator": {
+    "count": 205,
+    "label": "Americas offices (372 globally)",
+    "as_of": "2025-12-31",
+    "source": "FY2025 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1628369/000162836926000008/cwk-20251231.htm"
+  },
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 209,
+  "historical_unlisted_pins": 11,
+  "total_r_cases": 68,
+  "mapped_r_cases": 63,
+  "unmapped_r_cases": 5,
+  "union_breakdown": [
+    [
+      "IUOE (Operating Engineers)",
+      26
+    ],
+    [
+      "SEIU",
+      3
+    ],
+    [
+      "Union code 999",
+      1
+    ],
+    [
+      "USW (Steelworkers)",
+      1
+    ],
+    [
+      "Window Glass Cutters League of America (WGCL)",
+      1
+    ],
+    [
+      "National Local 1700, Amalgamated Trnsit Union, AFL-CIO",
+      1
+    ],
+    [
+      "IBEW",
+      1
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 11,
+    "A_coord_snap": 1,
+    "C2_campus_city_match": 11,
+    "C_unique_city_match": 7,
+    "D_city_centroid_fallback": 31,
+    "E_unmapped_no_city": 5,
+    "M1_multi_street_match": 1,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 12,
+    "city_approx:voted_yes": 9,
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_yes": 8,
+    "open:no_election": 195,
+    "open:voted_no_or_decert": 8,
+    "open:voted_yes": 6
+  },
+  "json_gzip_bytes": 9754
+}

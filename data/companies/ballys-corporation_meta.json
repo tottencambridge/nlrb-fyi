@@ -1,0 +1,56 @@
+{
+  "slug": "ballys-corporation",
+  "company": "Bally's Corporation (Twin River)",
+  "unit_noun": "properties",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 59,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 23,
+  "mapped_r_cases": 21,
+  "unmapped_r_cases": 2,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      3
+    ],
+    [
+      "LIUNA (Laborers)",
+      3
+    ],
+    [
+      "UAW",
+      2
+    ],
+    [
+      "Hotel & Restaurant Employees & Bartenders International Union (HREU)",
+      1
+    ],
+    [
+      "HERE Local 54",
+      1
+    ],
+    [
+      "United Federation of Security Officers Inc.",
+      1
+    ],
+    [
+      "TWIN RIVER SECURITY OFFICER'S UNION",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "C2_campus_city_match": 10,
+    "D_city_centroid_fallback": 10,
+    "E_unmapped_no_city": 2,
+    "M1_multi_street_match": 1
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 1,
+    "open:no_election": 54,
+    "open:voted_no_or_decert": 1,
+    "open:voted_yes": 4
+  },
+  "json_gzip_bytes": 2618
+}

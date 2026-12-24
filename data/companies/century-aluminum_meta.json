@@ -1,0 +1,19 @@
+{
+  "slug": "century-aluminum",
+  "company": "Century Aluminum",
+  "unit_noun": "smelters",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 4,
+  "historical_unlisted_pins": 0,
+  "total_r_cases": 0,
+  "mapped_r_cases": 0,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [],
+  "match_tiers": {},
+  "pin_states": {
+    "open:no_election": 4
+  },
+  "json_gzip_bytes": 280
+}

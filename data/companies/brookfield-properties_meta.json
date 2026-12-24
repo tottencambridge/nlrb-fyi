@@ -1,0 +1,35 @@
+{
+  "slug": "brookfield-properties",
+  "company": "Brookfield Properties (Forest City)",
+  "unit_noun": "offices",
+  "built_at": "2026-12-24",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 46,
+  "historical_unlisted_pins": 1,
+  "total_r_cases": 8,
+  "mapped_r_cases": 8,
+  "unmapped_r_cases": 0,
+  "union_breakdown": [
+    [
+      "IBEW",
+      6
+    ],
+    [
+      "Teamsters",
+      1
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 2,
+    "C_unique_city_match": 3,
+    "D_city_centroid_fallback": 3
+  },
+  "pin_states": {
+    "city_approx:voted_no_or_decert": 2,
+    "closed_or_unlisted:voted_no_or_decert": 1,
+    "open:no_election": 45,
+    "open:voted_yes": 1
+  },
+  "json_gzip_bytes": 1874
+}
