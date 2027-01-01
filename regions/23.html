@@ -77,10 +77,11 @@
   padding:4px 10px;border-radius:999px;font:600 12px/1.25 var(--sans);cursor:pointer}
 .rg-outbar button:hover{border-color:var(--ink);color:var(--ink)}
 .rg-outbar button.on{border-color:var(--ink);background:#0c0e11;color:#faf9f6}
-.rg-pet-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px;
+.rg-pet-bar{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:0 0 10px;
   font:500 12px/1.3 var(--sans);color:var(--ink-soft)}
+.rg-pet-lbl{flex:0 0 100%;font:700 10.5px/1.2 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-faint)}
 .rg-pet-chip{appearance:none;border:1px solid var(--rule);background:var(--paper-2);color:var(--ink);
-  padding:3px 9px;border-radius:999px;font:600 11.5px/1.25 var(--sans);cursor:pointer}
+  padding:2px 8px;border-radius:999px;font:600 11.5px/1.3 var(--sans);cursor:pointer}
 .rg-pet-chip:hover{filter:brightness(.95);border-color:var(--ink)}
 .rg-pet-chip.is-pass{border-color:rgba(22,101,52,.35);background:rgba(22,101,52,.10);color:#166534}
 .rg-pet-chip.is-fail{border-color:rgba(153,27,27,.35);background:rgba(153,27,27,.09);color:#991b1b}
@@ -217,7 +218,7 @@
 </div>
 <div class="rg-meta-grid">
   <section class="rg-card"><h2>Historical region code</h2><p style="margin:0;font:400 14px/1.55 var(--sans);color:var(--ink-soft)">Cases on this page carry region code <b>23</b> from earlier NLRB records. Regions have been merged and renumbered over time, so these filings remain indexed under their original docket prefix.</p></section>
-  <section class="rg-card"><h2>Cases in this index</h2><div class="rg-stats"><div class="rg-stat"><span class="rg-stat-n">626</span><span class="rg-stat-l">Total cases</span></div><div class="rg-stat"><span class="rg-stat-n is-blue">554</span><span class="rg-stat-l">Charges</span></div><div class="rg-stat"><span class="rg-stat-n is-orange">69</span><span class="rg-stat-l">Petitions</span></div></div><div class="rg-pet-bar"><span>Recent petitions:</span><button type="button" class="rg-pet-chip is-pass" data-jump-out="passed">7 voted for union</button><button type="button" class="rg-pet-chip is-fail" data-jump-out="failed">9 against or withdrawn</button><button type="button" class="rg-pet-chip is-pend" data-jump-out="pending">2 pending</button></div><p class="rg-stat-sub">Indexed from public NLRB exports and National Archives transfers. Plus 3 other filings (unit clarifications, deauthorizations, or amendments). <a href="../sources.html">What is loaded</a>.</p></section>
+  <section class="rg-card"><h2>Cases in this index</h2><div class="rg-stats"><div class="rg-stat"><span class="rg-stat-n">626</span><span class="rg-stat-l">Total cases</span></div><div class="rg-stat"><span class="rg-stat-n is-blue">554</span><span class="rg-stat-l">Charges</span></div><div class="rg-stat"><span class="rg-stat-n is-orange">69</span><span class="rg-stat-l">Petitions</span></div></div><div class="rg-pet-bar"><span class="rg-pet-lbl">Recent petitions</span><button type="button" class="rg-pet-chip is-pass" data-jump-out="passed">7 voted for union</button><button type="button" class="rg-pet-chip is-fail" data-jump-out="failed">9 against or withdrawn</button><button type="button" class="rg-pet-chip is-pend" data-jump-out="pending">2 pending</button></div><p class="rg-stat-sub">Indexed from public NLRB exports and National Archives transfers. Plus 3 other filings (unit clarifications, deauthorizations, or amendments). <a href="../sources.html">What is loaded</a>.</p></section>
 </div>
 <h2 class="rg-sec-h">Recent filings</h2>
 <div class="viewtog" role="group" aria-label="Filter filings by type">
