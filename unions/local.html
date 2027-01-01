@@ -1,0 +1,461 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Union local | The Labor Board FYI</title>
+<meta name="description" content="An independent index of the National Labor Relations Board's public record. Not a government site.">
+<meta property="og:site_name" content="The Labor Board FYI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Union local | The Labor Board FYI">
+<meta property="og:description" content="An independent, plain English index of the National Labor Relations Board's public record. Not a government site.">
+<meta property="og:image" content="https://nlrb.fyi/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Labor Board FYI: Union elections, workplace maps, and labor charges. Built from the public record. Independent public-record index, not a government site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Union local | The Labor Board FYI">
+<meta name="twitter:description" content="An independent, plain English index of the National Labor Relations Board's public record. Not a government site.">
+<meta name="twitter:image" content="https://nlrb.fyi/og-card.png"><link rel="stylesheet" href="../style.css?v=20261231h"></head><body><header class="phero-sub"><img class="bg" src="../assets/img/hero-banner.jpg?v=20261210b" alt=""><div class="fade" aria-hidden="true"></div><div class="phero-sub-inner"><a class="sub-brand" href="../index.html">The Labor Board FYI</a><nav class="sub-nav" aria-label="Site"><a href="../workplaces/index.html">Workplaces</a><a href="../chains/index.html">Chains</a><a href="../elections/index.html">Elections</a><a href="../charges/index.html">Charges</a><a class="here" href="../unions/index.html">Unions</a><a href="../employers/index.html">Filings</a><a href="../explore.html">Explore</a><a href="../explainers/index.html">How it works</a></nav></div></header><main class="wrap"><div id="uloc-root"><p class="meta">Loading union local record...</p></div><p class="freshness">Last refreshed 1 January 2027. <a href="../sources.html">What is in it, and what is not</a>.</p><script>(function(){
+  var root=document.getElementById('uloc-root');
+  if(!root)return;
+  var IND_LABELS=["Cannabis & dispensaries","Transit & logistics","Higher education","Healthcare & care","Schools & child care","Airlines & aviation","Security","Printing & publishing","Media & journalism","Building services & facilities","Finance & insurance","Nonprofits & social services","Agriculture","Grocery, food & beverage","Retail","Hospitality & venues","Mining & energy","Utilities & telecom","Auto & equipment","Construction & trades","Manufacturing & industrial"];
+  var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function fmtDate(iso){
+    if(!iso||iso.length<10)return iso||'not recorded';
+    var p=iso.split('-');
+    return (+p[2])+' '+MONTHS[+p[1]-1]+' '+p[0];
+  }
+  function el(tag,cls,txt){
+    var n=document.createElement(tag);
+    if(cls)n.className=cls;
+    if(txt!==undefined&&txt!==null)n.textContent=String(txt);
+    return n;
+  }
+  function lnk(href,txt,cls){
+    var a=el('a',cls,txt);
+    a.href=href;
+    return a;
+  }
+  function fetchGzJson(url){
+    return fetch(url).then(function(r){
+      if(!r.ok)return {};
+      if(typeof DecompressionStream==='undefined')return {};
+      var ds=new DecompressionStream('gzip');
+      return new Response(r.body.pipeThrough(ds)).json();
+    }).catch(function(){return {};});
+  }
+  function showEmpty(msg){
+    root.innerHTML='';
+    var p=el('p','meta',msg+' ');
+    p.appendChild(lnk('index.html','Browse all unions'));
+    root.appendChild(p);
+  }
+  var sp=new URLSearchParams(location.search);
+  var famSlug=(sp.get('u')||'').trim().toLowerCase();
+  var rawLoc=(sp.get('local')||'').trim();
+  var locKey=rawLoc.toLowerCase();
+  if(!famSlug||!locKey){
+    showEmpty('Pick a union local from the unions directory or site search.');
+    return;
+  }
+  fetch('local_fams.json').then(function(r){return r.json();}).then(function(fams){
+    var meta=fams[famSlug];
+    if(!meta){
+      showEmpty('That union family was not found.');
+      return;
+    }
+    var fam=meta[0],famFull=meta[1]||'',logoFile=meta[2]||'',hasCh=!!meta[3];
+    var rowsP=fetch(encodeURIComponent(famSlug)+'.json').then(function(r){return r.ok?r.json():[];});
+    var chP=hasCh?fetchGzJson(encodeURIComponent(famSlug)+'_ch.json.gz'):Promise.resolve({});
+    return Promise.all([rowsP,chP]).then(function(res){
+      var allRows=res[0]||[],chMap=res[1]||{};
+      var rs=allRows.filter(function(r){return (r[8]||'').toLowerCase()===locKey;});
+      if(!rs.length){
+        showEmpty('No election tallies found for '+fam+' Local '+rawLoc+'.');
+        return;
+      }
+      var locDisp=rs[0][8]||rawLoc;
+      var title=fam+' Local '+locDisp;
+      document.title=title+' | The Labor Board FYI';
+      var charges=chMap[locKey]||[];
+      var elig=0,vFor=0,vAg=0,dates=[],stMap={},ctMap={},indMap={},yrMap={};
+      var myStates={};
+      rs.forEach(function(r){
+        elig+=(r[4]||0);
+        vFor+=(r[5]||0);
+        vAg+=(r[6]||0);
+        if(r[3])dates.push(r[3]);
+        var w=r[7]||'';
+        var ct='',st='';
+        if(w.indexOf(',')!==-1){
+          var idx=w.lastIndexOf(',');
+          ct=w.slice(0,idx).trim();
+          st=w.slice(idx+1).trim().toUpperCase();
+        }else if(w.length===2){
+          st=w.toUpperCase();
+        }else{
+          ct=w;
+        }
+        if(st){stMap[st]=(stMap[st]||0)+1;myStates[st]=true;}
+        if(ct){
+          var ck=ct+'|'+st;
+          ctMap[ck]={ct:ct,st:st,n:(ctMap[ck]?ctMap[ck].n:0)+1};
+        }
+        if(r.length>10&&r[10]!==''&&r[10]!==null&&r[10]!==undefined){
+          var lbl=IND_LABELS[r[10]];
+          if(lbl)indMap[lbl]=(indMap[lbl]||0)+1;
+        }
+        if(r[3]&&r[3].length>=4){
+          var yr=r[3].slice(0,4);
+          yrMap[yr]=(yrMap[yr]||0)+1;
+        }
+      });
+      dates.sort();
+      var spanYr=dates.length?(dates[0].slice(0,4)+' to '+dates[dates.length-1].slice(0,4)):'dates not recorded';
+      var spanFull=dates.length?(fmtDate(dates[0])+' to '+fmtDate(dates[dates.length-1])):'dates not recorded';
+      var stRanked=Object.keys(stMap).sort(function(a,b){return stMap[b]-stMap[a]||a.localeCompare(b);});
+      var ctRanked=Object.keys(ctMap).map(function(k){return ctMap[k];}).sort(function(a,b){return b.n-a.n||a.ct.localeCompare(b.ct);});
+
+      root.innerHTML='';
+      // Breadcrumb
+      var bc=el('p','meta');
+      bc.appendChild(lnk('index.html','All unions'));
+      bc.appendChild(document.createTextNode(' \u00b7 '));
+      bc.appendChild(lnk(famSlug+'.html',fam));
+      bc.appendChild(document.createTextNode(' \u00b7 Local '+locDisp));
+      root.appendChild(bc);
+
+      // Header
+      var subParts=[];
+      if(famFull)subParts.push(famFull);
+      if(stRanked.length)subParts.push(stRanked.join(', '));
+      subParts.push(spanYr);
+      var h1=el('h1',null,title);
+      h1.setAttribute('data-record','');
+      var subP=el('p','meta',subParts.join(' \u00b7 '));
+      if(logoFile){
+        var hd=el('div','u-head'),seal=el('div','u-seal'),img=el('img');
+        img.src='../assets/img/unions/'+logoFile;
+        img.alt=fam+' logo';img.width=64;img.height=64;img.decoding='async';
+        seal.appendChild(img);
+        var htxt=el('div','u-head-txt');
+        htxt.appendChild(h1);htxt.appendChild(subP);
+        hd.appendChild(seal);hd.appendChild(htxt);
+        root.appendChild(hd);
+      }else{
+        root.appendChild(h1);root.appendChild(subP);
+      }
+
+      // 4-stat bar
+      var openCh=charges.filter(function(c){return (c[4]||'').toLowerCase()==='open';}).length;
+      var stats=el('div','uloc-stats');
+      [
+        [rs.length.toLocaleString(),'Election tallies',spanFull],
+        [elig.toLocaleString(),'Eligible voters','Across recorded units'],
+        [vFor.toLocaleString()+' / '+vAg.toLocaleString(),'Ballots for / against','Board counts only'],
+        [charges.length.toLocaleString()+(charges.length>=50?'+':''),'Labor charges filed',openCh.toLocaleString()+' open (most recent '+charges.length+' loaded)']
+      ].forEach(function(st){
+        var bx=el('div','uloc-stat');
+        bx.appendChild(el('div','uloc-num',st[0]));
+        bx.appendChild(el('div','uloc-lbl',st[1]));
+        bx.appendChild(el('div','uloc-sub',st[2]));
+        stats.appendChild(bx);
+      });
+      root.appendChild(stats);
+
+      root.appendChild(el('p','meta','The rule for this page: every NLRB election tally in this site\u2019s copy of the record matching '+title+', plus unfair labor practice charges (CB, CC, CD, CG) filed against this local by name. Counts are from the Board\u2019s ballot tallies and do not declare winners.'));
+
+      // Places, siblings, industries
+      var places=el('section','uloc-places');
+      places.appendChild(el('h2',null,'Where '+title+' appears in NLRB elections'));
+      places.appendChild(el('p','meta','Click any city to filter the election tallies below.'));
+      if(stRanked.length){
+        var srow=el('div','uloc-chip-row');
+        srow.appendChild(el('span','uloc-row-lbl','States'));
+        stRanked.forEach(function(st){
+          var ch=el('span','uloc-chip is-static');
+          ch.appendChild(el('span','uloc-chip-n',st));
+          ch.appendChild(el('span','uloc-chip-cnt',stMap[st].toLocaleString()));
+          srow.appendChild(ch);
+        });
+        places.appendChild(srow);
+      }
+      var cityBtns=[];
+      if(ctRanked.length){
+        var crow=el('div','uloc-chip-row');
+        crow.appendChild(el('span','uloc-row-lbl','Top cities'));
+        var extraCityBtns=[],shownLimit=Math.min(15,ctRanked.length);
+        ctRanked.slice(0,shownLimit).forEach(function(item,idx){
+          var b=el('button','uloc-chip');
+          b.type='button';
+          b.setAttribute('data-city',item.ct);
+          b.appendChild(el('span','uloc-chip-n',item.ct+(item.st?', '+item.st:'')));
+          b.appendChild(el('span','uloc-chip-cnt',item.n.toLocaleString()));
+          if(idx>=5){b.style.display='none';extraCityBtns.push(b);}
+          crow.appendChild(b);
+          cityBtns.push(b);
+        });
+        var othEl=null;
+        if(ctRanked.length>shownLimit){
+          othEl=el('span','uloc-chip is-static');
+          var remAll=ctRanked.length-shownLimit;
+          othEl.appendChild(el('span','uloc-chip-cnt','+'+remAll.toLocaleString()+' other '+(remAll===1?'city':'cities')));
+          othEl.style.display='none';
+        }
+        if(extraCityBtns.length){
+          var expanded=false;
+          var moreBtn=el('button','uloc-chip is-static');
+          moreBtn.type='button';
+          moreBtn.style.cursor='pointer';
+          var remInit=ctRanked.length-5;
+          var moreLbl=el('span','uloc-chip-cnt','+'+remInit.toLocaleString()+' more');
+          moreBtn.appendChild(moreLbl);
+          moreBtn.addEventListener('click',function(){
+            expanded=!expanded;
+            extraCityBtns.forEach(function(eb){eb.style.display=expanded?'':'none';});
+            if(othEl)othEl.style.display=expanded?'':'none';
+            moreLbl.textContent=expanded?'Show fewer':('+'+remInit.toLocaleString()+' more');
+          });
+          if(othEl)crow.appendChild(othEl);
+          crow.appendChild(moreBtn);
+        }
+        places.appendChild(crow);
+      }
+      var indKeys=Object.keys(indMap).sort(function(a,b){return indMap[b]-indMap[a]||a.localeCompare(b);});
+      if(indKeys.length){
+        var irow=el('div','uloc-chip-row uloc-ind-row');
+        irow.appendChild(el('span','uloc-row-lbl','Industries'));
+        var nCls=0;
+        indKeys.forEach(function(lbl){
+          nCls+=indMap[lbl];
+          var ch=el('span','uloc-chip is-static');
+          ch.appendChild(el('span','uloc-chip-n',lbl));
+          ch.appendChild(el('span','uloc-chip-cnt',indMap[lbl].toLocaleString()));
+          irow.appendChild(ch);
+        });
+        places.appendChild(irow);
+        places.appendChild(el('p','meta uloc-ind-note','From employer names, bargaining-unit descriptions, and mapped workplace records across '+nCls.toLocaleString()+' of '+rs.length.toLocaleString()+' recorded tallies.'));
+      }
+      root.appendChild(places);
+
+      // Elections by year chart
+      var yrs=Object.keys(yrMap).map(Number).sort(function(a,b){return a-b;});
+      if(yrs.length){
+        var minY=yrs[0],maxY=yrs[yrs.length-1];
+        if(maxY-minY+1<=60){
+          var maxC=0;
+          yrs.forEach(function(y){if(yrMap[String(y)]>maxC)maxC=yrMap[String(y)];});
+          var cw=el('section','uloc-chart-wrap');
+          var ch2=el('h2',null,'Elections by year ');
+          ch2.appendChild(el('span','uloc-chart-span',minY+' to '+maxY));
+          cw.appendChild(ch2);
+          var chart=el('div','uloc-chart');
+          chart.setAttribute('role','img');
+          chart.setAttribute('aria-label','Election tallies per year from '+minY+' to '+maxY);
+          var axis=el('div','uloc-chart-axis');
+          axis.setAttribute('aria-hidden','true');
+          for(var y=minY;y<=maxY;y++){
+            var cnt=yrMap[String(y)]||0;
+            var pct=cnt&&maxC?Math.max(8,Math.round(100*cnt/maxC)):0;
+            var tip=y+': '+cnt+(cnt===1?' tally':' tallies');
+            var bar=el('div','uloc-bar');
+            bar.title=tip;bar.setAttribute('aria-label',tip);
+            if(cnt>0){
+              var fill=el('span','uloc-bar-fill');
+              fill.style.height=pct+'%';
+              bar.appendChild(fill);
+            }else{
+              bar.appendChild(el('span','uloc-bar-empty'));
+            }
+            chart.appendChild(bar);
+            var showT=(y===minY||y===maxY||(y%5===0&&y-minY>=2&&maxY-y>=2));
+            axis.appendChild(el('span',null,showT?String(y):''));
+          }
+          cw.appendChild(chart);cw.appendChild(axis);
+          root.appendChild(cw);
+        }
+      }
+
+      // Reusable Broadsheet sortable & paginated table helper (15 rows/page)
+      function makeBroadsheet(cfg){
+        var PER=15,state={sort:cfg.defSort,dir:cfg.defDir,page:1,q:''};
+        var wrap=el('section');
+        var h2=el('h2',null,cfg.title+' ('+cfg.rows.length.toLocaleString()+(cfg.plus?'+':'')+')');
+        if(cfg.headId)h2.id=cfg.headId;
+        wrap.appendChild(h2);
+        if(cfg.desc)wrap.appendChild(el('p','meta',cfg.desc));
+        var inp=null;
+        if(cfg.placeholder){
+          var bar=el('div','bs-bar');
+          inp=el('input','dx-find');
+          inp.type='search';inp.autocomplete='off';
+          inp.placeholder=cfg.placeholder;
+          inp.setAttribute('aria-label',cfg.placeholder);
+          if(cfg.inputId)inp.id=cfg.inputId;
+          bar.appendChild(inp);
+          wrap.appendChild(bar);
+        }
+        var metaBar=el('div','bs-meta'),metaTxt=el('span'),pgTop=el('div','bs-pager');
+        metaBar.appendChild(metaTxt);metaBar.appendChild(pgTop);
+        wrap.appendChild(metaBar);
+        var tblWrap=el('div','bs-tbl-wrap'),tbl=el('table','bs-tbl bs-stack'),th=el('thead'),hr=el('tr'),tb=el('tbody');
+        var thEls=[];
+        cfg.cols.forEach(function(col,ci){
+          var cell=el('th',(col.num?'num ':'')+'sortable');
+          cell.appendChild(document.createTextNode(col.label));
+          var ar=el('span','ar','\u2195');
+          cell.appendChild(ar);
+          cell.addEventListener('click',function(){
+            if(state.sort===ci){state.dir=-state.dir;}
+            else{state.sort=ci;state.dir=col.num?-1:(ci===0?-1:1);}
+            state.page=1;
+            draw();
+          });
+          hr.appendChild(cell);
+          thEls.push({el:cell,ar:ar});
+        });
+        th.appendChild(hr);tbl.appendChild(th);tbl.appendChild(tb);tblWrap.appendChild(tbl);
+        wrap.appendChild(tblWrap);
+        var pgBot=el('div','bs-pager bs-pager-bot');
+        wrap.appendChild(pgBot);
+
+        function renderPager(box,page,pages){
+          box.innerHTML='';
+          if(pages<=1)return;
+          var prev=el('button','bs-pgbtn','Prev');prev.type='button';prev.disabled=page<=1;
+          prev.addEventListener('click',function(){state.page=Math.max(1,page-1);draw();});
+          var info=el('span','bs-pgnum','Page '+page+' of '+pages);
+          var next=el('button','bs-pgbtn','Next');next.type='button';next.disabled=page>=pages;
+          next.addEventListener('click',function(){state.page=Math.min(pages,page+1);draw();});
+          box.appendChild(prev);box.appendChild(info);box.appendChild(next);
+        }
+
+        function draw(){
+          var term=(state.q||'').trim().toLowerCase();
+          var list=cfg.rows.filter(function(r){return !term||cfg.hay(r).indexOf(term)!==-1;});
+          var col=cfg.cols[state.sort],dir=state.dir;
+          list.sort(function(a,b){
+            var va=col.val(a),vb=col.val(b);
+            if(col.num)return ((va||0)-(vb||0))*dir;
+            return String(va||'').localeCompare(String(vb||''))*dir;
+          });
+          thEls.forEach(function(o,ci){
+            o.el.classList.toggle('is-sort',ci===state.sort);
+            o.ar.textContent=ci===state.sort?(dir>0?'\u25b4':'\u25be'):'\u2195';
+          });
+          var total=list.length,pages=Math.max(1,Math.ceil(total/PER));
+          if(state.page>pages)state.page=pages;
+          var start=(state.page-1)*PER,slice=list.slice(start,start+PER);
+          tb.innerHTML='';
+          if(!slice.length){
+            var tr0=el('tr'),td0=el('td','bs-empty','No rows match this filter.');
+            td0.colSpan=cfg.cols.length;tr0.appendChild(td0);tb.appendChild(tr0);
+          }else{
+            slice.forEach(function(r){
+              var tr=el('tr');
+              cfg.cols.forEach(function(c){tr.appendChild(c.render(r));});
+              tb.appendChild(tr);
+            });
+          }
+          metaTxt.textContent='';
+          if(total){
+            metaTxt.appendChild(document.createTextNode('Showing '+(start+1).toLocaleString()+' to '+(start+slice.length).toLocaleString()+' of '+total.toLocaleString()+(cfg.plus&&!term?'+':'')+(term?' matching':' rows')));
+          }else{
+            metaTxt.appendChild(document.createTextNode('0 matching rows'));
+          }
+          if(term){
+            metaTxt.appendChild(document.createTextNode(' \u00b7 '));
+            var rst=lnk('#','Show all');
+            rst.addEventListener('click',function(e){e.preventDefault();setQuery('');});
+            metaTxt.appendChild(rst);
+          }
+          renderPager(pgTop,state.page,pages);
+          renderPager(pgBot,state.page,pages);
+          if(cfg.onFilter)cfg.onFilter(term,total);
+        }
+
+        function setQuery(q){
+          state.q=q||'';
+          if(inp&&inp.value!==state.q)inp.value=state.q;
+          state.page=1;
+          draw();
+        }
+        if(inp){
+          inp.addEventListener('input',function(){state.q=inp.value;state.page=1;draw();});
+        }
+        draw();
+        return {el:wrap,setQuery:setQuery,getQuery:function(){return state.q;}};
+      }
+
+      // Election tallies Broadsheet table
+      var talliesBS=makeBroadsheet({
+        title:'Election tallies',
+        headId:'uloc-thead',
+        inputId:'uloc-q',
+        placeholder:'Filter tallies by employer, city, or case number',
+        rows:rs,
+        defSort:0,
+        defDir:-1,
+        hay:function(r){return (r[1]+' '+(r[7]||'')+' '+r[0]).toLowerCase();},
+        onFilter:function(term){
+          cityBtns.forEach(function(b){
+            b.classList.toggle('on',!!term&&(b.getAttribute('data-city')||'').toLowerCase()===term);
+          });
+        },
+        cols:[
+          {label:'Date',val:function(r){return r[3]||'';},render:function(r){var td=el('td','nw',fmtDate(r[3]));td.setAttribute('data-lbl','Date');return td;}},
+          {label:'Employer',val:function(r){return r[1]||'';},render:function(r){
+            var td=el('td','bs-sec');
+            if(r[2]){var ea=lnk('../employers/'+r[2]+'.html',r[1]);ea.setAttribute('data-record','');td.appendChild(ea);}
+            else{var spn=el('span',null,r[1]);spn.setAttribute('data-record','');td.appendChild(spn);}
+            return td;
+          }},
+          {label:'Location',val:function(r){return r[7]||'';},render:function(r){var td=el('td','nw',r[7]||'');td.setAttribute('data-lbl','Location');return td;}},
+          {label:'For',num:true,val:function(r){return r[5]||0;},render:function(r){var td=el('td','num',(r[5]||0).toLocaleString());td.setAttribute('data-lbl','For');return td;}},
+          {label:'Against',num:true,val:function(r){return r[6]||0;},render:function(r){var td=el('td','num',(r[6]||0).toLocaleString());td.setAttribute('data-lbl','Against');return td;}},
+          {label:'Eligible',num:true,val:function(r){return r[4]||0;},render:function(r){var td=el('td','num',(r[4]||0).toLocaleString());td.setAttribute('data-lbl','Eligible');return td;}},
+          {label:'Case',val:function(r){return r[0]||'';},render:function(r){var td=el('td','nw');td.setAttribute('data-lbl','Case');td.appendChild(lnk('https://www.nlrb.gov/case/'+r[0],r[0],'mono'));return td;}}
+        ]
+      });
+      root.appendChild(talliesBS.el);
+
+      cityBtns.forEach(function(b){
+        b.addEventListener('click',function(){
+          var ct=b.getAttribute('data-city')||'';
+          var next=talliesBS.getQuery().trim().toLowerCase()===ct.toLowerCase()?'':ct;
+          talliesBS.setQuery(next);
+          if(next&&talliesBS.el.scrollIntoView)talliesBS.el.scrollIntoView({behavior:'smooth',block:'start'});
+        });
+      });
+
+      // Unfair labor charges Broadsheet table
+      if(charges.length){
+        var chargesBS=makeBroadsheet({
+          title:'Unfair labor charges filed against '+title,
+          desc:'Most recent NLRB unfair labor practice charges (CB, CC, CD, CG) naming this local as the respondent in this site\u2019s record.',
+          plus:charges.length>=50,
+          rows:charges,
+          defSort:0,
+          defDir:-1,
+          hay:function(c){return (c[1]+' '+(c[5]||'')+' '+c[0]+' '+(c[4]||'')).toLowerCase();},
+          cols:[
+            {label:'Filed',val:function(c){return c[3]||'';},render:function(c){var td=el('td','nw',fmtDate(c[3]));td.setAttribute('data-lbl','Filed');return td;}},
+            {label:'Case name',val:function(c){return c[1]||'';},render:function(c){
+              var td=el('td','bs-sec');
+              if(c[2]){var ca=lnk('../employers/'+c[2]+'.html',c[1]);ca.setAttribute('data-record','');td.appendChild(ca);}
+              else{var csp=el('span',null,c[1]);csp.setAttribute('data-record','');td.appendChild(csp);}
+              return td;
+            }},
+            {label:'Location',val:function(c){return c[5]||'';},render:function(c){var td=el('td','nw',c[5]||'');td.setAttribute('data-lbl','Location');return td;}},
+            {label:'Status',val:function(c){return c[4]||'';},render:function(c){
+              var st=c[4]||'Unknown',td=el('td','nw');
+              td.setAttribute('data-lbl','Status');
+              td.appendChild(el('span',st.toLowerCase()==='open'?'uloc-st-open':'uloc-st-closed',st));
+              return td;
+            }},
+            {label:'Case',val:function(c){return c[0]||'';},render:function(c){var td=el('td','nw');td.setAttribute('data-lbl','Case');td.appendChild(lnk('https://www.nlrb.gov/case/'+c[0],c[0],'mono'));return td;}}
+          ]
+        });
+        root.appendChild(chargesBS.el);
+      }
+    });
+  }).catch(function(){
+    showEmpty('Could not load this local record.');
+  });
+}());</script><footer class="site-footer"><p class="sf-disc"><b>Not a government site.</b><br>Independent public-record index; nlrb.fyi is not affiliated with, endorsed by, or operated by the National Labor Relations Board (<a href="https://www.nlrb.gov">nlrb.gov</a>).</p><div class="sf-links"><a href="../sources.html#credits">Sources &amp; credits</a><span class="sf-sep">&middot;</span><!--email_off--><a href="mailto:corrections@nlrb.fyi">corrections@nlrb.fyi</a><!--/email_off--></div></footer></main></body></html>

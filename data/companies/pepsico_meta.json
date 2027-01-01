@@ -1,0 +1,72 @@
+{
+  "slug": "pepsico",
+  "company": "PepsiCo / Pepsi Beverages",
+  "unit_noun": "plants",
+  "built_at": "2027-01-01",
+  "denominator": null,
+  "overture_release": "2026-11-18.0",
+  "overture_retail_pins": 449,
+  "historical_unlisted_pins": 24,
+  "total_r_cases": 381,
+  "mapped_r_cases": 351,
+  "unmapped_r_cases": 30,
+  "union_breakdown": [
+    [
+      "Teamsters",
+      215
+    ],
+    [
+      "UFCW",
+      12
+    ],
+    [
+      "USW (Steelworkers)",
+      7
+    ],
+    [
+      "IAMAW (Machinists)",
+      6
+    ],
+    [
+      "BCTGM",
+      4
+    ],
+    [
+      "IUOE (Operating Engineers)",
+      3
+    ],
+    [
+      "RWDSU (UFCW)",
+      3
+    ],
+    [
+      "Local Independent Union",
+      2
+    ]
+  ],
+  "match_tiers": {
+    "A2_census_historical_pin": 40,
+    "A_coord_snap": 11,
+    "B2_zip_match": 1,
+    "B_street_match": 5,
+    "C2_campus_city_match": 1,
+    "C_unique_city_match": 82,
+    "D_city_centroid_fallback": 206,
+    "E_unmapped_no_city": 30,
+    "M1_multi_street_match": 4,
+    "M2_multi_city_match": 1
+  },
+  "pin_states": {
+    "city_approx:pending": 1,
+    "city_approx:voted_no_or_decert": 98,
+    "city_approx:voted_yes": 28,
+    "closed_or_unlisted:pending": 1,
+    "closed_or_unlisted:voted_no_or_decert": 17,
+    "closed_or_unlisted:voted_yes": 6,
+    "open:no_election": 382,
+    "open:pending": 1,
+    "open:voted_no_or_decert": 48,
+    "open:voted_yes": 18
+  },
+  "json_gzip_bytes": 26558
+}
